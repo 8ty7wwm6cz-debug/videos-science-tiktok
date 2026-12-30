@@ -1,0 +1,649 @@
+{
+ "titre": "Celui qui parle en dernier a raison",
+ "troupe": {
+  "petite": {
+   "nom": "La petite fille",
+   "peau": "#f2c5a5",
+   "haut": "#ff7fb0",
+   "bas": "#5a55b8",
+   "cheveux": "#c9782e",
+   "coiffure": "longue",
+   "chapeau": "aucun",
+   "tenue": "robe",
+   "chaussures": "#fff"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, celui qui parle en dernier",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "gros": "LE DERNIER",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "a toujours raison.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "C'est la loi.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "gros": "LA LOI",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Du coup, plus personne ne se tait.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "parle",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mes voisins se disputent depuis douze ans.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "crie",
+     "air": "fâché",
+     "x": -1.9
+    },
+    {
+     "qui": "docteur",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 1.9
+    }
+   ],
+   "gros": "12 ANS",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Ils ont oublié pourquoi.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Au restaurant, le client dit :",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "content"
+    }
+   ]
+  },
+  {
+   "texte": "« C'est gratuit ! »",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "crie",
+     "air": "rire"
+    }
+   ],
+   "gros": "GRATUIT",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et il part en courant.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "court",
+     "air": "rire",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Parce qu'un jour, le maire a perdu une dispute",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "x": -1.8
+    },
+    {
+     "qui": "petite",
+     "fait": "attend",
+     "air": "content",
+     "x": 1.8,
+     "taille": 0.7
+    }
+   ],
+   "temps": "souvenir"
+  },
+  {
+   "texte": "contre une petite fille de six ans.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "petite",
+     "fait": "attend",
+     "air": "clin",
+     "taille": 0.8
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "6 ANS",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Elle avait dit : « C'est celui qui dit qui est. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "petite",
+     "fait": "pointe",
+     "air": "rire",
+     "taille": 0.8
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Moi, ce matin, j'ai eu une amende.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "pointe",
+     "air": "fâché",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "J'ai dit non.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "gros": "NON",
+   "couleur": "rouge",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il a dit si.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "gros": "SI",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On a continué pendant trois jours.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "crie",
+     "air": "fâché",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "temps": "nuit",
+   "gros": "3 JOURS",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "On a mangé ensemble.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "parle",
+     "air": "blasé",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On a dormi ensemble.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "couché",
+     "air": "dort",
+     "x": -1.1,
+     "z": -1.7
+    },
+    {
+     "qui": "policier",
+     "fait": "couché",
+     "air": "fâché",
+     "x": 1.1,
+     "z": -1.7
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "« Non. » « Si. »",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "couché",
+     "air": "dort",
+     "x": 0.0,
+     "z": -1.7
+    }
+   ],
+   "temps": "nuit",
+   "gros": "SI !",
+   "couleur": "jaune"
+  },
+  {
+   "texte": "Alors le maire en a eu marre.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il est monté sur la plus haute colline,",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "marche",
+     "air": "content"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "tout seul,",
+   "lieu": "horizon",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "et il a crié :",
+   "lieu": "horizon",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "« C'est moi le chef ! »",
+   "lieu": "horizon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "LE CHEF !",
+   "couleur": "jaune",
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Silence.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content",
+     "vers": "dos",
+     "x": 0.0,
+     "z": 2.0
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et là, la montagne a répondu :",
+   "lieu": "horizon",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "« Moi le chef… »",
+   "lieu": "horizon",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "MOI LE CHEF…",
+   "couleur": "blanc",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il a recommencé.",
+   "lieu": "horizon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "Pendant deux semaines.",
+   "lieu": "horizon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "pluie",
+   "gros": "2 SEMAINES",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "L'écho a toujours parlé en dernier.",
+   "lieu": "horizon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tombe",
+     "air": "choqué"
+    }
+   ],
+   "temps": "jour",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Donc, c'est la loi.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Maintenant, notre maire, c'est l'écho.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "sons": [
+    "applaudissements"
+   ],
+   "panneau": "M. L'ÉCHO"
+  },
+  {
+   "texte": "Et franchement,",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "c'est le meilleur qu'on ait eu.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "C'est le premier qui répète",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ]
+  },
+  {
+   "texte": "exactement ce que les gens demandent.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  }
+ ]
+}

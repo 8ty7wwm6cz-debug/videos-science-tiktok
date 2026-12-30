@@ -92,10 +92,10 @@ function coiffure(p) {
   }
   return g;
 }
-function chapeau(type) {
+function chapeau(type, logo) {
   const g = groupe();
   switch (type) {
-    case 'casquette': g.add(doux(1.4, .5, 1.4, '#e8402a', 0, 1.22, 0), doux(1.2, .12, .7, '#c22f1c', 0, 1.06, .95), enseigne('5 MIN', .8, .32, null, '#fff', 0, 1.3, .8)); break;
+    case 'casquette': g.add(doux(1.4, .5, 1.4, '#e8402a', 0, 1.22, 0), doux(1.2, .12, .7, '#c22f1c', 0, 1.06, .95), enseigne(logo || 'EXPRESS', .8, .32, null, '#fff', 0, 1.3, .8)); break;
     case 'maire': g.add(cyl(.98, .98, .12, '#1d4d3c', 0, 1.2, 0), cyl(.62, .7, .75, '#1d4d3c', 0, 1.6, 0), cyl(.72, .72, .18, '#f2b632', 0, 1.36, 0)); break;
     case 'pompier': g.add(cyl(.62, .8, .55, '#d92b26', 0, 1.36, 0), cyl(1, 1, .1, '#d92b26', 0, 1.1, 0), doux(.4, .5, .1, '#f7c93b', 0, 1.36, .72)); break;
     case 'police': g.add(cyl(.86, .7, .34, '#1a2b5e', 0, 1.34, 0), doux(1.1, .1, .6, '#0d1630', 0, 1.12, .75), boule(.14, '#f7c93b', 0, 1.36, .82)); break;
@@ -133,7 +133,7 @@ function perso(p) {
   j.tete = pivot(0, 2.05); j.tronc.add(j.tete);
   j.tete.add(doux(1.26, 1.2, 1.26, peau, 0, .62, 0, .16));
   j.face = maille(geos.face ||= new THREE.PlaneGeometry(1.12, 1.12), new THREE.MeshStandardMaterial({ map: visage('content', 0), transparent: true, roughness: .8 }), 0, .6, .636);
-  j.face.castShadow = false; j.tete.add(j.face, coiffure(p), chapeau(p.chapeau));
+  j.face.castShadow = false; j.tete.add(j.face, coiffure(p), chapeau(p.chapeau, p.logo));
   if (p.moustache) j.tete.add(place(groupe(boule(.17, p.cheveux || '#333', -.16, 0, 0), boule(.17, p.cheveux || '#333', .16, 0, 0), boule(.11, p.cheveux || '#333', -.38, .06, 0), boule(.11, p.cheveux || '#333', .38, .06, 0)), 0, .42, .68));
   if (p.lunettes) { const n = '#3a2a55'; j.tete.add(tore(.24, .035, n, -.2, .74, .68), tore(.24, .035, n, .2, .74, .68)); }
   g.userData.j = j; return g;
@@ -222,7 +222,7 @@ const LIEUX = {
   salon: () => interieur('#ffd9a0', '#fff', '#b97a4a', doux(7, 1.4, 2.6, '#e0567f', 0, .9, -3.6, .25), doux(7, 2.6, .9, '#e0567f', 0, 2, -4.8, .25), doux(.9, 2.2, 2.8, '#c9446b', -3.6, 1.2, -3.6, .2), doux(.9, 2.2, 2.8, '#c9446b', 3.6, 1.2, -3.6, .2), cadre('#7fb4ea', -3, 7.4), cadre('#57c458', 0, 7.8), cadre('#c9b8f0', 3, 7.4), sol(9, 7, '#7fc7b8', .12, 1.6), place(arbre(3), 6.8, 0, -4, 0, .8)),
   ecole: () => interieur('#f6e7b4', '#57a0d8', '#d6b27c', boite(10, 4.6, .3, '#2e6b4f', 0, 6.6, -5.7), boite(10.4, .3, .5, '#7a4a2a', 0, 4.2, -5.6), enseigne('LEÇON DU JOUR', 8, 1.4, null, '#fff', 0, 7.4, -5.5), boite(4, 2.4, 1.6, '#c98a4b', -5.4, 1.2, -3.2), place(table('#57a0d8'), 5.6, 0, 2.6, 0, .8)),
   magasin: () => interieur('#bfe6f5', '#e8402a', '#f1f3f5', [-5.6, 0, 5.6].map((x, k) => groupe(boite(4.6, 6.6, 1.2, '#fff', x, 3.3, -5), Array.from({ length: 12 }, (_, i) => doux(.8, 1.1, .8, ['#e8402a', '#f7c93b', '#57c458', '#2f7fd8', '#e0567f'][(i + k) % 5], x - 1.5 + (i % 4), 1.2 + Math.floor(i / 4) * 2, -4.3)))), enseigne('SUPER PRIX', 8, 1.4, '#e8402a', '#fff', 0, 9.2, -5.7)),
-  horizon: () => { const v = groupe(immeubles(0, 9)); v.scale.setScalar(.42); return groupe(sol(200, 60, '#6fce55', 0, -10), place(boule(14, '#57b84a', 0, 0, 0), -16, -9, -34), place(boule(14, '#4aa844', 0, 0, 0), 17, -10, -36), place(v, 0, 1.4, -44), sol(60, 14, '#7ccf5c', 1.4, -44), boite(3, .06, 50, '#e2cfae', 0, .05, -20), place(arbre(1), -7, 0, -8), place(arbre(4), 8, 0, -12), groupe(boite(.3, 3, .3, '#7a4a2a', 4, 1.5, -2), enseigne('POINT RELAIS', 3.4, .9, '#f7c93b', '#1d2f6b', 4, 3, -1.8))); },
+  horizon: () => { const v = groupe(immeubles(0, 9)); v.scale.setScalar(.42); return groupe(sol(200, 60, '#6fce55', 0, -10), place(boule(14, '#57b84a', 0, 0, 0), -16, -9, -34), place(boule(14, '#4aa844', 0, 0, 0), 17, -10, -36), place(v, 0, 1.4, -44), sol(60, 14, '#7ccf5c', 1.4, -44), boite(3, .06, 50, '#e2cfae', 0, .05, -20), place(arbre(1), -7, 0, -8), place(arbre(4), 8, 0, -12), Object.assign(groupe(boite(.3, 3, .3, '#7a4a2a', 4, 1.5, -2), enseigne('POINT RELAIS', 3.4, .9, '#f7c93b', '#1d2f6b', 4, 3, -1.8)), { name: 'relais' })); },
 };
 
 /* ---------- Objets et effets ---------- */
@@ -240,6 +240,18 @@ function meteorite() {
   g.add(flammes, place(groupe(boite(3, 1.9, .12, '#fff', 0, 0, 0), enseigne('COLIS POUR : LA VILLE', 2.7, .6, null, '#1b1b1b', 0, .4, .08), Array.from({ length: 12 }, (_, i) => boite(.05 + hasard(i) * .1, .7, .02, '#1b1b1b', -1.1 + i * .2, -.45, .08))), 0, -.4, 5.15));
   g.userData.flammes = flammes; return g;
 }
+const croissant = () => groupe(Array.from({ length: 7 }, (_, i) => { const a = (i - 3) * .42, b = boule(.34, i % 2 ? '#d98a35' : '#e8a24c', Math.sin(a) * .85, .3, Math.cos(a) * .85 - .5); b.scale.setScalar(1 - Math.abs(i - 3) * .17); return b; }));
+function pigeon(n = 0) {
+  const c = ['#8f9bb3', '#a7b1c6', '#7d879e'][n % 3], g = groupe(doux(1, .95, 1.5, c, 0, .95, 0, .2), doux(.62, .8, .6, '#4c8f86', 0, 1.6, .5, .12), doux(.72, .62, .7, c, 0, 2.05, .6, .14), boite(.2, .16, .34, '#f58a3c', 0, 1.98, 1.05), doux(.5, .2, .9, '#6b748a', 0, 1.05, -1, .06), doux(.16, .66, 1.15, '#6b748a', -.56, 1, -.1, .06), doux(.16, .66, 1.15, '#6b748a', .56, 1, -.1, .06), boite(.1, .5, .1, '#f0675a', -.22, .25, .1), boite(.1, .5, .1, '#f0675a', .22, .25, .1), boite(.26, .06, .4, '#f0675a', -.22, .03, .2), boite(.26, .06, .4, '#f0675a', .22, .03, .2));
+  for (const x of [-.24, .24]) g.add(boule(.13, '#fff', x, 2.15, .95), boule(.07, '#191414', x, 2.15, 1.06));
+  g.add(cyl(.44, .36, .2, '#1a2b5e', 0, 2.46, .55), boite(.56, .06, .34, '#0d1630', 0, 2.38, .98), boule(.08, '#f7c93b', 0, 2.48, .98)); return g;
+}
+function chat() {
+  const c = '#f08a3c', g = groupe(doux(1.2, 1.1, 1.9, c, 0, 1.05, 0, .2), doux(1.2, 1.05, 1, c, 0, 2.1, .8, .18), place(maille(new THREE.ConeGeometry(.24, .5, 4), M(c)), -.38, 2.8, .8), place(maille(new THREE.ConeGeometry(.24, .5, 4), M(c)), .38, 2.8, .8), doux(.22, 1.5, .22, c, 0, 1.9, -1, .08), boule(.09, '#ff7fb0', 0, 2.05, 1.34));
+  for (const x of [-.4, .4]) for (const z of [-.6, .6]) g.add(doux(.32, .7, .32, c, x, .35, z, .08));
+  for (const x of [-.28, .28]) g.add(boule(.16, '#fff', x, 2.28, 1.25), boite(.07, .22, .04, '#191414', x, 2.28, 1.41), boite(.5, .03, .03, '#fff', x * 2, 1.98, 1.32));
+  return g;
+}
 const OBJETS = {
   toilettes: () => groupe(doux(1.7, .4, 2, '#fff', 0, 1.5, .1, .18), cyl(.85, .55, 1.3, '#ff9ec4', 0, .65, .1), doux(2.3, 2.1, .7, '#ff9ec4', 0, 2.5, -1.15, .15), cyl(.12, .12, .2, '#c9d2da', 0, 3.62, -1.1), place(groupe(cyl(.35, .35, .5, '#fff', 0, 0, 0)), 1.9, .3, .6)),
   valise: () => groupe(doux(1.8, 1.4, .7, '#b5562e', 0, .75, 0, .12), boite(.2, 1.42, .74, '#f7c93b', -.5, .75, 0), boite(.2, 1.42, .74, '#f7c93b', .5, .75, 0), place(tore(.28, .07, '#5b2a22'), 0, 1.5, 0)),
@@ -247,6 +259,12 @@ const OBJETS = {
   papier: () => groupe(boite(2.2, 1.7, .04, '#fffbe6', 0, 0, 0), enseigne('VOUS ÉTIEZ ABSENTS', 2, .45, null, '#d92b26', 0, .45, .03), [0, -.25, -.5].map((y) => boite(1.6, .06, .01, '#9aa3b5', 0, y, .03))),
   telephone: () => groupe(doux(.45, .9, .12, '#1b1d2a', 0, 0, 0, .04), boite(.36, .7, .02, lueur('#7fd6ff', .7), 0, 0, .07)),
   meteorite,
+  pigeon: () => pigeon(), chat: () => chat(), pigeons: () => groupe(Array.from({ length: 11 }, (_, i) => place(pigeon(i), (i % 4 - 1.5) * 2.1 + (i % 3) * .3, 0, Math.floor(i / 4) * 1.9 - 1, (hasard(i) - .5) * .9, .8))),
+  croissant: () => croissant(), croissants: () => groupe(Array.from({ length: 26 }, (_, i) => place(croissant(), (hasard(i) - .5) * 9, .3 + hasard(i + 5) * .9, (hasard(i + 9) - .5) * 5, hasard(i + 3) * 6, 1.1))),
+  baguette: () => groupe(Object.assign(doux(3, .5, .5, '#d98a35', 0, .3, 0, .2)), [-1, -.5, 0, .5, 1].map((x) => { const e = boite(.1, .06, .5, '#f6d79a', x, .56, 0); e.rotation.y = .6; return e; })),
+  poivre: () => groupe(cyl(.42, .5, 1.1, '#f4f7fb', 0, .55, 0), cyl(.3, .44, .4, '#8b95a5', 0, 1.3, 0), enseigne('POIVRE', .8, .3, '#2b2b33', '#fff', 0, .6, .52)),
+  micro: () => groupe(cyl(.05, .05, 3.4, '#28304a', 0, 1.7, 0), cyl(.5, .6, .12, '#28304a', 0, .06, 0), boule(.3, '#3a4055', 0, 3.6, 0)),
+  poteau: () => groupe(cyl(.2, .26, 3, '#7a4a2a', 0, 1.5, 0), boite(1.6, .16, 1.6, '#5b3a22', 0, 2.95, 0)),
   panneau: () => groupe(boite(.25, 3, .25, '#7a4a2a', 0, 1.5, 0), doux(3.4, 1.8, .2, '#fff', 0, 3.6, 0)),
   lit: () => lit('#ff7fb0'), voiture: () => voiture('#e8402a'),
   camion: () => groupe(doux(7, 3, 2.8, '#d92b26', -.4, 2.3, 0, .15), doux(2.2, 2.4, 2.7, '#d92b26', 4, 2, 0, .15), boite(1.2, 1, 2.75, '#9fd0f5', 4.2, 2.6, 0), boite(7.2, .3, 2.9, '#fff', -.4, 1.7, 0), boule(.3, lueur('#3aa0ff', 1.3), 3.8, 3.5, 0), boite(7, .2, .9, '#dfe6ec', -.4, 4.1, 0), [-2.6, 1, 4].map((x) => [-1.3, 1.3].map((z) => { const r = cyl(.65, .65, .4, '#23252e', x, .65, z); r.rotation.x = Math.PI / 2; return r; }))),
@@ -329,6 +347,7 @@ class Moteur {
     this.nuages.visible = dehors; this.nuages.position.x = t * .5; this.nuages.userData.m.color.set({ nuit: '#5a6bb0', éclipse: '#6b3b52', pluie: '#8794a3', souvenir: '#fff1cf', couchant: '#ffd3bd' }[temps] || '#ffffff');
     this.s.background = this.ciels[temps]; const L = LUMIERE[temps]; this.sun.color.set(L[0]); this.sun.intensity = dehors ? L[1] : L[1] * .62; this.hemi.intensity = dehors ? L[2] : L[2] * 1.25;
     fenetresNuit.emissiveIntensity = temps === 'nuit' || temps === 'éclipse' ? .9 : 0;
+    if (lieu === 'horizon') this.lieux.horizon.getObjectByName('relais').visible = this.hist.scenes.some((x) => /point relais/i.test(x.texte));
     // Acteurs
     const act = sc.acteurs || [], ys = lieu === 'estrade' ? 1.55 : .1, solo = act.filter((a) => a.qui !== 'foule'), n = solo.length; let mx = 0, vus = {};
     solo.forEach((a, k) => {
@@ -352,12 +371,21 @@ class Moteur {
         f.children.forEach((b, m) => { const v = (hasard(m) + u * 1.7) % 1, a = hasard(m + 40) * 6.28, R = 4.2 * (1 - v * .7); b.position.set(Math.cos(a) * R, tr * (2 + v * 13) * feu, Math.sin(a) * R - 1); b.scale.setScalar((1.2 - v) * Math.min(1, feu * 1.4)); });
       } else if (k === 'toilettes') { g.position.set(px, ys, (solo[0]?.z ?? 0) - .1); if (pr) g.rotation.y = pr.rotation.y; }
       else if (k === 'papier') { const c = mode === 'tombe'; if (c) { g.scale.setScalar(1.5); g.position.set(Math.sin(u * 3.5) * .9, Math.max(1.4, 7.5 - u * 4.6), 1); g.rotation.set(-.2, 0, Math.sin(u * 3.5) * .5); } else { g.position.set(px, ys + 3.05, (solo[0]?.z ?? 0) + 1.75); g.rotation.x = -.18; } }
+      else if (k === 'baguette' && solo[0]?.fait === 'porte') { g.position.set(px, ys + 2.9, (solo[0].z ?? 0) + 1.9); g.rotation.z = .25; }
       else if (k === 'colis' && solo[0]?.fait === 'porte') g.position.set(px, ys + 2.2 + pr.userData.j.corps.position.y, 1.75);
       else if (k === 'telephone') { if (solo[0]?.fait === 'téléphone') { pr.updateMatrixWorld(true); const v = new THREE.Vector3(0, -1.75, .1); pr.userData.j.bd.localToWorld(v); g.position.copy(v); g.rotation.set(0, .6, .2); } else { g.position.set(px + 1.4, ys + 3.1 + Math.abs(Math.sin(u * 40)) * .06, 1.6); g.scale.setScalar(1.5); g.rotation.z = Math.sin(u * 50) * .12; } }
       else if (k === 'lit') g.position.set(px, 0, (solo[0]?.z ?? 0) + 1.2);
       else if (k === 'voiture' || k === 'camion') { g.position.set((u - d / 2) * -7, .1, 5.4); g.rotation.y = Math.PI; if (k === 'camion') g.position.z = -4.5 + 2; }
+      else if (k === 'pigeons' || k === 'croissants') { g.position.set(0, ys, pr ? 3.2 : 1); if (k === 'pigeons') g.children.forEach((b, m) => { b.position.y = Math.max(0, Math.sin(u * 9 + m * 2)) * .25; }); }
+      else if (k === 'croissant' && mode === 'tombe') g.children.length && (g.position.set(px + Math.sin(u * 2) * .4, Math.max(.2, 8 - u * 7), 2), g.rotation.set(u * 3, u * 2, 0), g.scale.setScalar(1.8));
+      else if (k === 'pigeon' && mode === 'tete' && pr) { pr.updateMatrixWorld(true); const v = new THREE.Vector3(0, 1.35, 0); pr.userData.j.tete.localToWorld(v); g.position.copy(v); g.scale.setScalar(.8); g.rotation.y = pr.rotation.y; }
+      else if ((k === 'pigeon' || k === 'chat') && !pr) { const poteau = this.objet('poteau'); poteau.visible = true; poteau.position.set(0, ys, 0); g.position.set(0, ys + 3, 0); g.rotation.y = Math.sin(u * 2.4) * .3; g.scale.setScalar(1.1); }
+      else if (k === 'micro') g.position.set(px + .9, ys, (solo[0]?.z ?? 0) + 1.7);
+      else if (n === 1 && pr && (sc.plan || 'moyen') === 'moyen') { g.position.set(px + 1.25, ys, (solo[0].z ?? 0) + 2.2); g.scale.setScalar(.75); g.rotation.y = -.35; }
       else g.position.set(px + 2.6, ys, .9);
     }
+    // Panneau écrit : « panneau » contient le texte, posé à côté du premier personnage ou au centre
+    if (sc.panneau) { const k = 'ecrit:' + sc.panneau; if (!this.objets[k]) { const w = Math.min(5.4, 2 + sc.panneau.length * .2); this.objets[k] = groupe(boite(.25, 3, .25, '#7a4a2a', 0, 1.5, 0), doux(w, 1.5, .2, '#fff', 0, 3.5, 0), enseigne(sc.panneau, w - .3, 1.1, null, '#d92b26', 0, 3.5, .12)); this.s.add(this.objets[k]); } const g = this.objets[k]; g.visible = true; g.position.set(pr ? pr.position.x + 3 : 0, ys, pr ? -.6 : 0); }
     // Effets
     const fx = sc.effets || [], cible = pr ? pr.position : new THREE.Vector3(0, 0, 0);
     this.fumee.visible = fx.includes('pouf') && u < .75;
@@ -367,6 +395,7 @@ class Moteur {
     // Caméra
     let dep = { serré: [.5, 4.5, 5.6, 4.55], moyen: [.6, 3.9, 9.6, 3.35], large: [1, 5.2, 16.5, 4], 'très large': [2, 8, 27, 6.4], 'contre-plongée': [1.5, 1.1, 8, 4.7], plongée: [1.5, 13, 9.5, 1.6], profil: [7.5, 3.6, 7, 3.6], ciel: [0, 1.6, 15, 9.5] }[sc.plan] || [.6, 3.9, 9.6, 3.35];
     let [cx, cy, cz, ly] = dep; if (n > 1 && (sc.plan === 'serré' || sc.plan === 'moyen' || !sc.plan)) cz += n * 1.5; if (sc.plan === 'serré' && n === 1 && solo[0].fait === 'assis') { cy -= .35; ly -= .35; }
+    if (n === 1 && solo[0].taille && ['serré', 'moyen', 'contre-plongée'].includes(sc.plan)) { cy *= solo[0].taille; ly *= solo[0].taille; }
     if (lieu === 'estrade') { cy += 1.4; ly += 1.4; if (sc.plan === 'large') { cy += 3.6; cz += 3; ly -= .9; } } if (['serré', 'moyen', 'contre-plongée'].includes(sc.plan) && pr) { const z = solo[0].z ?? 0; cz += z; }
     const sens = i % 2 ? 1 : -1, choc = Math.max(0, 1 - u / .16), pres = 1.045 - q * .07 + choc * choc * .07;
     this.cam.position.set(mx * .8 + sens * (cx + q * .35), cy, cz * pres); let sx = 0, sy = 0;

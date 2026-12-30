@@ -1,0 +1,39 @@
+# Celui qui parle en dernier a raison
+!petite {"nom":"La petite fille","peau":"#f2c5a5","haut":"#ff7fb0","bas":"#5a55b8","cheveux":"#c9782e","coiffure":"longue","chapeau":"aucun","tenue":"robe","chaussures":"#fff"}
+Dans ma ville, celui qui parle en dernier | rue, moyen | moi:parle:content | g=LE DERNIER/jaune s=pop
+a toujours raison. | rue, serré | moi:pointe:clin | s=ding
+C'est la loi. | bureau, contre-plongée | maire:crie:fâché@0,3.4 | s=boum e=secousse g=LA LOI/rouge
+Du coup, plus personne ne se tait. | place, large | foule:parle:fâché | s=whoosh
+Mes voisins se disputent depuis douze ans. | salon, moyen | voisine:crie:fâché@-1.9 ; docteur:crie:fâché@1.9 | g=12 ANS/rouge
+Ils ont oublié pourquoi. | salon, serré | voisine:attend:blasé | s=raté
+Au restaurant, le client dit : | restaurant, moyen | amie:parle:content
+« C'est gratuit ! » | restaurant, serré | amie:crie:rire | g=GRATUIT/vert s=pop
+Et il part en courant. | rue, large | amie:court:rire>droite | s=whoosh
+Mais pourquoi ? | rue, serré | moi:attend:blasé | s=pop
+Parce qu'un jour, le maire a perdu une dispute | place, moyen, souvenir | maire:crie:fâché@-1.8 ; petite:attend:content@1.8*0.7
+contre une petite fille de six ans. | place, serré, souvenir | petite:attend:clin*0.8 | g=6 ANS/jaune s=raté
+Elle avait dit : « C'est celui qui dit qui est. » | place, moyen, souvenir | petite:pointe:rire*0.8 | s=ding
+Moi, ce matin, j'ai eu une amende. | rue, moyen | policier:pointe:fâché@-1.9 ; moi:attend:choqué@1.9 | s=sirène
+J'ai dit non. | rue, serré | moi:attend:clin | g=NON/rouge s=pop
+Il a dit si. | rue, serré | policier:crie:fâché | g=SI/jaune s=pop
+On a continué pendant trois jours. | rue, large, nuit | policier:crie:fâché@-1.9 ; moi:crie:blasé@1.9 | g=3 JOURS/rouge
+On a mangé ensemble. | restaurant, moyen | policier:parle:blasé@-1.9 ; moi:parle:blasé@1.9 | s=pop
+On a dormi ensemble. | chambre, plongée, nuit | moi:couché:dort@-1.1,-1.7 ; policier:couché:fâché@1.1,-1.7
+« Non. » « Si. » | chambre, plongée, nuit | policier:couché:dort@0,-1.7 | g=SI !/jaune
+Alors le maire en a eu marre. | bureau, moyen | maire:tremble:fâché@0,3.4 | s=suspense
+Il est monté sur la plus haute colline, | horizon, large, couchant | maire:marche:content | s=whoosh
+tout seul, | horizon, très large, couchant | maire:attend:content | s=pop
+et il a crié : | horizon, contre-plongée, couchant | maire:crie:fâché
+« C'est moi le chef ! » | horizon, serré, couchant | maire:crie:rire | g=LE CHEF !/jaune e=secousse
+Silence. | horizon, large, couchant | maire:attend:content>dos@0,2 | s=suspense
+Et là, la montagne a répondu : | horizon, très large, couchant | maire:attend:choqué
+« Moi le chef… » | horizon, contre-plongée, couchant | maire:tremble:choqué | g=MOI LE CHEF…/blanc e=secousse s=boum
+Il a recommencé. | horizon, serré, nuit | maire:crie:fâché
+Pendant deux semaines. | horizon, moyen, pluie | maire:crie:inquiet | g=2 SEMAINES/rouge
+L'écho a toujours parlé en dernier. | horizon, moyen, jour | maire:tombe:choqué | s=raté
+Donc, c'est la loi. | bureau, contre-plongée | policier:attend:blasé@0,3.4 | s=ding
+Maintenant, notre maire, c'est l'écho. | estrade, large | foule:applaudit:rire | o=micro s=applaudissements p=M. L'ÉCHO
+Et franchement, | rue, serré | moi:attend:content | s=pop
+c'est le meilleur qu'on ait eu. | place, large | foule:danse:rire | s=applaudissements
+C'est le premier qui répète | rue, moyen | moi:parle:content
+exactement ce que les gens demandent. | rue, serré | moi:pointe:clin | s=ding

@@ -1123,6 +1123,18 @@
    "coiffure": "chauve",
    "chapeau": "chantier",
    "tenue": "simple"
+  },
+  "moi": {
+   "nom": "Moi, le livreur",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "chaussures": "#e8402a",
+   "logo": "5 MIN"
   }
  },
  "scenes": [

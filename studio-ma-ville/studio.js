@@ -1,6 +1,6 @@
 // Interface du studio : édition, aperçu, voix, écriture par Claude, export MP4.
 {
-const $ = (i) => document.getElementById(i), V = window.MaVille, A = V.AIDE, IPS = 30;
+const $ = (i) => document.getElementById(i), V = window.MaVille, A = V.AIDE, IPS = 60;
 const copie = (o) => JSON.parse(JSON.stringify(o)), borne = (v, a, b) => Math.max(a, Math.min(b, v));
 const opt = (sel, liste, val) => { sel.replaceChildren(...liste.map((x) => { const [v, n] = Array.isArray(x) ? x : [x, x]; return new Option(n, v, false, v === val); })); };
 const cree = (t, p = {}, ...e) => { const o = Object.assign(document.createElement(t), p); o.append(...e); return o; };
@@ -106,7 +106,7 @@ RÉPONDS UNIQUEMENT avec ce JSON, sans commentaire :
 function nettoie(h) {
   const dans = (v, l, d) => l.includes(v) ? v : d, mots = (l, ok) => (Array.isArray(l) ? l : []).filter((x) => ok.includes(String(x).split('-')[0])).slice(0, 3), coul = (v, d) => /^#[0-9a-f]{6}$/i.test(v) ? v : d; const troupe = {};
   for (const [k, p] of Object.entries(h.troupe || {}).slice(0, 5)) if (/^[\p{L}\w-]{1,24}$/u.test(k) && k !== 'foule' && p && typeof p === 'object') troupe[k] = { nom: String(p.nom || k).slice(0, 40), peau: coul(p.peau, '#e8b48c'), haut: coul(p.haut, '#28b3a6'), bas: coul(p.bas, '#33507d'), cheveux: coul(p.cheveux, '#2a1b14'), chaussures: coul(p.chaussures, '#ffffff'), coiffure: dans(p.coiffure, A.coiffures, 'courte'), chapeau: dans(p.chapeau, A.chapeaux, 'aucun'), tenue: dans(p.tenue, A.tenues, 'simple'), moustache: p.moustache === true, lunettes: p.lunettes === true };
-  const qui = [...Object.keys(V.TROUPE), ...Object.keys(troupe), 'foule'], scenes = (h.scenes || []).filter((s) => s && typeof s.texte === 'string').slice(0, 70).map((s) => ({ texte: s.texte.slice(0, 200), lieu: dans(s.lieu, A.lieux, 'rue'), plan: dans(s.plan, A.plans, 'moyen'), temps: dans(s.temps, A.temps, 'jour'), acteurs: (Array.isArray(s.acteurs) ? s.acteurs : []).filter((a) => a && qui.includes(a.qui)).slice(0, 4).map((a) => ({ qui: a.qui, fait: dans(a.fait, A.gestes, 'attend'), air: dans(a.air, A.airs, 'content') })), objets: mots(s.objets, A.objets), gros: String(s.gros || '').slice(0, 24), couleur: dans(s.couleur, ['jaune', 'rouge', 'vert', 'blanc'], 'jaune'), sons: mots(s.sons, A.sons), effets: mots(s.effets, A.effets) }));
+  const qui = [...Object.keys(V.TROUPE), ...Object.keys(troupe), 'foule'], scenes = (h.scenes || []).filter((s) => s && typeof s.texte === 'string').slice(0, 70).map((s) => ({ texte: s.texte.slice(0, 200), lieu: dans(s.lieu, A.lieux, 'rue'), plan: dans(s.plan, A.plans, 'moyen'), temps: dans(s.temps, A.temps, 'jour'), acteurs: (Array.isArray(s.acteurs) ? s.acteurs : []).filter((a) => a && qui.includes(a.qui)).slice(0, 4).map((a) => ({ qui: a.qui, fait: dans(a.fait, A.gestes, 'attend'), air: dans(a.air, A.airs, 'content') })), objets: mots(s.objets, A.objets), panneau: String(s.panneau || '').slice(0, 28), gros: String(s.gros || '').slice(0, 24), couleur: dans(s.couleur, ['jaune', 'rouge', 'vert', 'blanc'], 'jaune'), sons: mots(s.sons, A.sons), effets: mots(s.effets, A.effets) }));
   if (!scenes.length) throw new Error('vide'); return { titre: String(h.titre || 'Nouvelle histoire').slice(0, 70), troupe, scenes };
 }
 let claude = null;
@@ -126,7 +126,7 @@ async function exporte() {
   const avance = (q) => { barre.style.width = q * 100 + '%'; const s = (performance.now() - debut) / 1000; etat(`${Math.round(q * 100)} %${q > .04 ? `, encore ${Math.max(1, Math.round(s / q - s))} s environ` : ''}`); };
   try {
     const mix = await V.mixe(moteur, voix, 48000); let cfg = null;
-    if (window.VideoEncoder) for (const codec of ['avc1.640028', 'avc1.4d0028', 'avc1.42e028', 'avc1.42001f']) { const c = { codec, width: 720, height: 1280, bitrate: 5e6, framerate: IPS }; if ((await VideoEncoder.isConfigSupported(c).catch(() => ({}))).supported) { cfg = c; break; } }
+    if (window.VideoEncoder) for (const codec of ['avc1.640028', 'avc1.4d0028', 'avc1.42e028', 'avc1.42001f']) { const c = { codec, width: 720, height: 1280, bitrate: 8e6, framerate: IPS }; if ((await VideoEncoder.isConfigSupported(c).catch(() => ({}))).supported) { cfg = c; break; } }
     let ac = null; if (window.AudioEncoder) for (const [codec, nom] of [['mp4a.40.2', 'aac'], ['opus', 'opus']]) { const c = { codec, sampleRate: 48000, numberOfChannels: 2, bitrate: 128000 }; if ((await AudioEncoder.isConfigSupported(c).catch(() => ({}))).supported) { ac = { c, nom }; break; } }
     film = cfg && ac ? await parImages(mix, cfg, ac, avance) : await enDirect(mix, avance);
     if (film) { $('film').src = URL.createObjectURL(film); $('film').hidden = false; $('enregistrer').hidden = !dl; etat(`Vidéo prête : ${(film.size / 1e6).toFixed(1).replace('.', ',')} Mo, fabriquée en ${Math.round((performance.now() - debut) / 1000)} s.${dl ? '' : ' L’enregistrement n’est pas disponible dans cette fenêtre : ouvre la page sur claude.ai.'}`); } else etat('Fabrication arrêtée.');
@@ -140,13 +140,13 @@ async function parImages(mix, cfg, ac, avance) {
   for (let i = 0; i < fin; i += 4800) { const l = Math.min(4800, fin - i), b = new Float32Array(l * 2); b.set(g.subarray(i, i + l)); b.set(d.subarray(i, i + l), l); const q = new AudioData({ format: 'f32-planar', sampleRate: 48000, numberOfFrames: l, numberOfChannels: 2, timestamp: Math.round(i / 48000 * 1e6), data: b }); a.encode(q); q.close(); }
   for (let i = 0; i < n; i++) {
     if (panne) throw panne; if (stop) { v.close(); a.close(); return null; }
-    moteur.dessine(i / IPS); const f = new VideoFrame($('c'), { timestamp: Math.round(i / IPS * 1e6), duration: Math.round(1e6 / IPS) }); v.encode(f, { keyFrame: i % 60 === 0 }); f.close();
+    moteur.dessine(i / IPS); const f = new VideoFrame($('c'), { timestamp: Math.round(i / IPS * 1e6), duration: Math.round(1e6 / IPS) }); v.encode(f, { keyFrame: i % 120 === 0 }); f.close();
     if (i % 5 === 0) { avance(i / n); await new Promise((r) => setTimeout(r)); } while (v.encodeQueueSize > 8) await new Promise((r) => setTimeout(r, 4));
   }
   await Promise.all([v.flush(), a.flush()]); if (panne) throw panne; mux.finalize(); return new Blob([cible.buffer], { type: 'video/mp4' });
 }
 async function enDirect(mix, avance) {
-  const c = son(); await c.resume(); const d = c.createMediaStreamDestination(), s = c.createBufferSource(); s.buffer = mix; s.connect(d); const type = ['video/mp4', 'video/webm'].find((x) => MediaRecorder.isTypeSupported(x)), r = new MediaRecorder(new MediaStream([...$('c').captureStream(IPS).getTracks(), ...d.stream.getTracks()]), { mimeType: type, videoBitsPerSecond: 5e6 }), l = []; r.ondataavailable = (e) => l.push(e.data); const fini = new Promise((q) => { r.onstop = q; });
+  const c = son(); await c.resume(); const d = c.createMediaStreamDestination(), s = c.createBufferSource(); s.buffer = mix; s.connect(d); const type = ['video/mp4', 'video/webm'].find((x) => MediaRecorder.isTypeSupported(x)), r = new MediaRecorder(new MediaStream([...$('c').captureStream(IPS).getTracks(), ...d.stream.getTracks()]), { mimeType: type, videoBitsPerSecond: 8e6 }), l = []; r.ondataavailable = (e) => l.push(e.data); const fini = new Promise((q) => { r.onstop = q; });
   r.start(1000); s.start(); const t0 = c.currentTime; await new Promise((q) => { const f = () => { const u = c.currentTime - t0; if (stop || u >= moteur.duree) return q(); moteur.dessine(u); avance(u / moteur.duree); requestAnimationFrame(f); }; f(); }); r.stop(); s.stop(); await fini; return stop ? null : new Blob(l, { type });
 }
 let dl = null;

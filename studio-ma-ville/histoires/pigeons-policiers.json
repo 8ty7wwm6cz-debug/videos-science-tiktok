@@ -1,0 +1,653 @@
+{
+ "titre": "Les pigeons policiers",
+ "troupe": {
+  "chef": {
+   "nom": "Moi, pigeon",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "police",
+   "tenue": "livreur",
+   "chaussures": "#e8402a"
+  },
+  "banquier": {
+   "nom": "Le boulanger",
+   "peau": "#e8b48c",
+   "haut": "#ffffff",
+   "bas": "#2b2b33",
+   "cheveux": "#c9782e",
+   "coiffure": "courte",
+   "chapeau": "couronne",
+   "tenue": "simple",
+   "moustache": true
+  },
+  "dodo": {
+   "nom": "Mme Biscotte, en sieste",
+   "peau": "#f2c5a5",
+   "haut": "#b48be8",
+   "bas": "#b48be8",
+   "cheveux": "#e6e0f0",
+   "coiffure": "bigoudis",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, si un pigeon te regarde",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [],
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "pendant trois secondes,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "3… 2… 1…",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "tu as une amende.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "gros": "AMENDE",
+   "couleur": "rouge",
+   "sons": [
+    "sirène"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Oui. Ils sont dans la police.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "pigeons"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Lui, c'est le commissaire.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "objets": [
+    "pigeon-tete"
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Parce que les caméras coûtaient trop cher.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "lit",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "TROP CHER",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le maire a dit :",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "regarde en haut",
+     "air": "content"
+    }
+   ],
+   "temps": "souvenir"
+  },
+  {
+   "texte": "« Les pigeons voient tout,",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [],
+   "temps": "souvenir",
+   "objets": [
+    "pigeons"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "et ils travaillent pour du pain. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "temps": "souvenir",
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Depuis, les amendes se paient en baguettes.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "porte",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "baguette"
+   ],
+   "gros": "EN BAGUETTES",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Marcher trop vite : une baguette.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "court",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "1 BAGUETTE",
+   "couleur": "jaune",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Chanter faux : deux baguettes.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "2 BAGUETTES",
+   "couleur": "jaune",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Dire « sale bête » : prison.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "PRISON",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Le boulanger est devenu banquier.",
+   "lieu": "restaurant",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "banquier",
+     "fait": "danse",
+     "air": "rire",
+     "x": -1.4
+    }
+   ],
+   "panneau": "BANQUE",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Moi, un matin, je mange un sandwich.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "baguette"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un pigeon me regarde.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [],
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Une seconde.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "1",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Deux secondes.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "2",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Alors moi, je l'ai regardé aussi.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Trois secondes.",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "3",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Le règlement ne dit pas qui regarde qui.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin",
+     "x": 0.0,
+     "z": 2.0
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il m'a donné sa casquette.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "chef",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Je suis pigeon, maintenant.",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "chef",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "pigeon-tete"
+   ],
+   "gros": "PIGEON",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "J'ai un bureau sur un toit.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "chef",
+     "fait": "attend",
+     "air": "content",
+     "vers": "dos"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mais le maire a reçu quatre mille amendes.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "4 000",
+   "couleur": "rouge",
+   "sons": [
+    "téléphone"
+   ]
+  },
+  {
+   "texte": "Il a mal garé la mairie.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "panneau": "MAL GARÉ",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors, pour surveiller les pigeons,",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "il a embauché des chats.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Le premier jour, plus un pigeon.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le deuxième jour,",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [],
+   "temps": "couchant",
+   "objets": [
+    "chat"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "les chats ont lu leur contrat.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "gros": "LE CONTRAT",
+   "couleur": "blanc",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Dix-huit heures de sieste par jour.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "dodo",
+     "fait": "couché",
+     "air": "dort",
+     "x": 0.0,
+     "z": -1.7
+    }
+   ],
+   "objets": [
+    "chat"
+   ],
+   "gros": "18 H",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Obligatoire.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "OBLIGATOIRE",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Pour tout le monde.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "dort"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et là, personne n'a protesté.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "dodo",
+     "fait": "attend",
+     "air": "clin",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  }
+ ]
+}

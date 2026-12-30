@@ -1,0 +1,680 @@
+{
+ "titre": "À tes souhaits",
+ "troupe": {
+  "dodo": {
+   "nom": "Le maire, au lit",
+   "peau": "#f6cfae",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#e9e4da",
+   "coiffure": "courte",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "moustache": true
+  },
+  "facteur": {
+   "nom": "Le facteur",
+   "peau": "#8a5637",
+   "haut": "#f7c93b",
+   "bas": "#28325c",
+   "cheveux": "#1c1410",
+   "coiffure": "pics",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "moustache": true
+  },
+  "riche": {
+   "nom": "Le vendeur de rhumes",
+   "peau": "#d9a273",
+   "haut": "#2b2b33",
+   "bas": "#2b2b33",
+   "cheveux": "#1c1410",
+   "coiffure": "pics",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "lunettes": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, quand tu éternues,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "et qu'on te dit « à tes souhaits »,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ]
+  },
+  {
+   "texte": "ton souhait se réalise.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "gros": "POUF !",
+   "couleur": "jaune",
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf",
+    "ding"
+   ]
+  },
+  {
+   "texte": "Pour de vrai.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Lina a éternué devant la boulangerie.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "ATCHOUM",
+   "couleur": "blanc",
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Il a plu des croissants pendant deux jours.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "regarde en haut",
+     "air": "rire"
+    }
+   ],
+   "temps": "pluie",
+   "objets": [
+    "croissants",
+    "croissant-tombe"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Le facteur, lui, voulait des vacances.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "facteur",
+     "fait": "porte",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "colis"
+   ]
+  },
+  {
+   "texte": "On ne l'a jamais revu.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "facteur",
+     "fait": "attend",
+     "air": "content",
+     "vers": "dos"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Résultat : plus personne ne veut guérir.",
+   "lieu": "hopital",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "tremble",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le docteur soigne les gens,",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 1.9
+    }
+   ]
+  },
+  {
+   "texte": "et les gens portent plainte.",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Un bon rhume, ça coûte neuf cents euros.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "900 €",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Le poivre, c'est interdit.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "poivre"
+   ],
+   "gros": "INTERDIT",
+   "couleur": "rouge",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai économisé un an",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "gros": "1 AN",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "pour qu'on me tousse dessus.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "crie",
+     "air": "choqué",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "rire",
+     "x": 1.9
+    }
+   ],
+   "temps": "nuit",
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Et ça a marché !",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "danse",
+     "air": "rire",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Mon nez pique,",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "j'éternue,",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "gros": "ATCHOUM",
+   "couleur": "jaune",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "et ma voisine crie :",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "« Santé ! »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "crie",
+     "air": "rire"
+    }
+   ],
+   "gros": "SANTÉ !",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Santé.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Du coup, je suis guéri.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "applaudit",
+     "air": "rire",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Un an d'économies.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "pluie",
+   "gros": "− 900 €",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Pendant ce temps, le maire a attrapé un rhume.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "rire",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Toute la ville est venue lui faire des demandes.",
+   "lieu": "bureau",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    },
+    {
+     "qui": "foule",
+     "fait": "crie",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "téléphone"
+   ]
+  },
+  {
+   "texte": "Il était fatigué.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ]
+  },
+  {
+   "texte": "Il a pensé : « Je voudrais juste qu'on me laisse tranquille. »",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "regarde en haut",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Atchoum.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "ATCHOUM",
+   "couleur": "rouge",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "« À tes souhaits ! »",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Pouf.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Plus personne.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [],
+   "gros": "PLUS PERSONNE",
+   "couleur": "blanc",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Il est très heureux.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Enfin, il l'était.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Parce que maintenant, il veut qu'on revienne.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Alors, tous les jours, il éternue.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "nuit",
+   "gros": "ATCHOUM",
+   "couleur": "jaune",
+   "objets": [
+    "poivre"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Mais il n'y a plus personne",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "pour lui dire « à tes souhaits ».",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "raté"
+   ]
+  }
+ ]
+}

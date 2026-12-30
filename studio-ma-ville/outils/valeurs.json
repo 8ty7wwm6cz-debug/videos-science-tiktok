@@ -1,0 +1,143 @@
+{
+ "lieux": [
+  "rue",
+  "place",
+  "estrade",
+  "chambre",
+  "restaurant",
+  "hopital",
+  "bureau",
+  "salon",
+  "ecole",
+  "magasin",
+  "horizon"
+ ],
+ "objets": [
+  "toilettes",
+  "valise",
+  "colis",
+  "papier",
+  "telephone",
+  "meteorite",
+  "pigeon",
+  "chat",
+  "pigeons",
+  "croissant",
+  "croissants",
+  "baguette",
+  "poivre",
+  "micro",
+  "poteau",
+  "panneau",
+  "lit",
+  "voiture",
+  "camion"
+ ],
+ "gestes": [
+  "attend",
+  "parle",
+  "crie",
+  "téléphone",
+  "marche",
+  "court",
+  "saute",
+  "salue",
+  "applaudit",
+  "tremble",
+  "pointe",
+  "regarde en haut",
+  "assis",
+  "couché",
+  "tombe",
+  "se cache",
+  "lit",
+  "porte",
+  "danse"
+ ],
+ "airs": [
+  "content",
+  "choqué",
+  "inquiet",
+  "fâché",
+  "clin",
+  "rire",
+  "dort",
+  "blasé"
+ ],
+ "plans": [
+  "moyen",
+  "serré",
+  "large",
+  "très large",
+  "contre-plongée",
+  "plongée",
+  "profil",
+  "ciel"
+ ],
+ "temps": [
+  "jour",
+  "nuit",
+  "pluie",
+  "éclipse",
+  "souvenir",
+  "couchant"
+ ],
+ "sons": [
+  "pouf",
+  "boum",
+  "ding",
+  "whoosh",
+  "pop",
+  "applaudissements",
+  "téléphone",
+  "sirène",
+  "suspense",
+  "raté"
+ ],
+ "effets": [
+  "pouf",
+  "secousse",
+  "explosion"
+ ],
+ "coiffures": [
+  "courte",
+  "pics",
+  "longue",
+  "bigoudis",
+  "afro",
+  "chignon",
+  "chauve"
+ ],
+ "chapeaux": [
+  "aucun",
+  "casquette",
+  "maire",
+  "pompier",
+  "police",
+  "chantier",
+  "docteur",
+  "serviette",
+  "couronne"
+ ],
+ "tenues": [
+  "simple",
+  "livreur",
+  "maire",
+  "blouse",
+  "salopette",
+  "uniforme",
+  "robe",
+  "serviette"
+ ],
+ "qui": [
+  "moi",
+  "maire",
+  "voisine",
+  "docteur",
+  "plombier",
+  "amie",
+  "pompier",
+  "policier",
+  "foule"
+ ]
+}
