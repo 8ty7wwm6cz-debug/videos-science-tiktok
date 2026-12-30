@@ -1,18 +1,18 @@
-# Trois vidéos « Dans ma ville » par jour
+# Cinq vidéos « Dans ma ville » par jour
 
-Demandes du propriétaire (30 décembre 2026) : 3 nouvelles vidéos par jour, à heures bien régulières, sur le TikTok relié à Zernio (nael.setiey, compte 6b341ce215cb529162dd3805), environ 1 minute et jamais plus, 60 images par seconde.
+Demandes du propriétaire (30 décembre 2026) : 5 nouvelles vidéos par jour, à heures bien régulières, sur le TikTok relié à Zernio (nael.setiey, compte 6b341ce215cb529162dd3805), environ 1 minute et jamais plus, 60 images par seconde.
 Règles déjà données pour ses vidéos : voix « Le pote », pas de musique de fond, « Voix et dessins créés avec l'IA. » avant les hashtags, ne rien acheter, ne rien supprimer sans son accord.
 
-Horaires, heure de Paris, toutes les 8 heures : **1 h 00, 9 h 00, 17 h 00**. On fabrique la veille pour le lendemain (premier créneau : 1 h 00 cette nuit).
+Horaires, heure de Paris, toutes les 4 h 48 : **1 h 00, 5 h 48, 10 h 36, 15 h 24, 20 h 12**. On fabrique la veille pour le lendemain (premier créneau : 1 h 00 cette nuit).
 
 Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seulement « Dans ma ville ». Metricool et PostSyncer, @nal3609 = seulement les vidéos de science, gérées par une autre conversation. Si une vidéo de science est prévue sur Zernio, n'y touche pas et signale-le au propriétaire.
 
 ## Étapes
 1. Dans Zernio, `posts_list_posts` (statut scheduled) : regarde ce qui est déjà prévu demain en `ville-…`. Ne fabrique que ce qui manque. Vérifie aussi que les vidéos `ville-…` précédentes sont bien « published ».
 2. Voix, si `~/atelier/travail/humain/py/pret` n'existe pas : `read_file` de l'artefact a9faa5b2-d2bb-4a5f-9d3e-2ac2455f5f51, paths ["serveur/atelier.txt"], puis `mkdir -p ~/atelier && base64 -d <fichier> | tar xJ -C ~/atelier && bash ~/atelier/serveur/humain.sh` (5 Go, environ 5 minutes).
-3. Écris 3 histoires `histoires/<nom>.txt` (format en tête de `outils/ecrire.py`, exemples dans `histoires/`, valeurs permises dans `outils/valeurs.json`).
+3. Écris 5 histoires (ou ce qui manque) `histoires/<nom>.txt` (format en tête de `outils/ecrire.py`, exemples dans `histoires/`, valeurs permises dans `outils/valeurs.json`).
 4. `python3 outils/ecrire.py histoires/<nom>.txt` puis `node outils/rendu.js histoires/<nom>.json --planche image.jpg` : regarde chaque plan et corrige. Un objet posé se voit en « moyen » ou « large », pas en « serré ». Un personnage couché se filme en « plongée ».
-5. `bash outils/fabrique.sh nom1 nom2 nom3` en arrière-plan (voix puis vidéo).
+5. `bash outils/fabrique.sh nom1 nom2 …` en arrière-plan (voix puis vidéo).
 6. Contrôle chaque vidéo : durée de 45 à 62 s, 60 images par seconde, son présent, une planche d'images prises dans le MP4, et les mots entendus par faster-whisper comparés au texte.
 7. Ajoute le nom à la liste plus bas, commit, push. Lien : `https://raw.githubusercontent.com/8ty7wwm6cz-debug/videos-science-tiktok/<commit>/studio-ma-ville/videos/<nom>.mp4`, à valider avec `validate_media`.
 8. `posts_create_post` : external_id `ville-<nom>`, idempotency_key `ville-<nom>-1`, timezone Europe/Paris, description = une phrase d'accroche, une question, la mention IA, 5 hashtags. tiktok_settings : PUBLIC_TO_EVERYONE, commentaires, duos et collages permis, commercialContentType none, videoMadeWithAi true, contentPreviewConfirmed et expressConsentGiven true.
@@ -23,13 +23,17 @@ Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seu
 - Puis une origine idiote, un problème personnel, trois marches d'escalade, et une chute qui retourne la règle contre celui qui l'a créée en reprenant un détail du début.
 - 170 à 185 mots, 34 à 42 plans, un cadrage différent à chaque plan. Nombres en toutes lettres dans le texte, en chiffres dans `g=`.
 - Tout public : pas de sang, pas de marque, pas de personne réelle. Ne copie aucune histoire existante.
-- Change vraiment de sujet, de lieu dominant et de type de chute entre les trois vidéos d'un même jour. Ajoute au moins un objet ou un personnage neuf quand l'idée le demande.
+- Change vraiment de sujet, de lieu dominant et de type de chute entre les vidéos d'un même jour. Ajoute au moins un objet ou un personnage neuf quand l'idée le demande.
 
 ## Idées déjà faites, à ne pas refaire
 - cinq-minutes : dire « j'arrive dans 5 minutes » te téléporte ; la météorite livrée au voisin
 - dernier-mot : le dernier qui parle a raison ; l'écho devient maire
 - a-tes-souhaits : éternuer réalise un souhait ; le maire se retrouve seul
 - pigeons-policiers : les pigeons donnent des amendes ; les chats imposent la sieste
+- lundi-interdit : le lundi est supprimé ; le maire est élu jusqu'à lundi prochain
+- payer-en-compliments : on paie en compliments ; « je t'aime », pas la monnaie
+- tout-le-monde-assis : s'asseoir quand la cloche sonne ; le maire dirige depuis les toilettes
+- le-client-est-roi : chaque client devient roi ; la caissière demande le ticket
 - à éviter aussi : une limite de taille (sujet de la vidéo donnée en exemple)
 
 Contrôle d'une vidéo finie : `bash outils/controle.sh videos/<nom>.mp4 planche.jpg`. Temps à prévoir : environ 25 minutes par vidéo.

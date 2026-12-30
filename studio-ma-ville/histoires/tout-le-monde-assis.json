@@ -1,0 +1,634 @@
+{
+ "titre": "Tout le monde assis",
+ "troupe": {
+  "mairenu": {
+   "nom": "Le maire, sans chapeau",
+   "peau": "#f6cfae",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#e9e4da",
+   "coiffure": "courte",
+   "chapeau": "aucun",
+   "tenue": "maire",
+   "moustache": true,
+   "chaussures": "#2a1b14"
+  },
+  "niece": {
+   "nom": "La nièce du maire",
+   "peau": "#f6cfae",
+   "haut": "#ff7fb0",
+   "bas": "#5a55b8",
+   "cheveux": "#c9782e",
+   "coiffure": "chignon",
+   "tenue": "robe",
+   "chaussures": "#fff"
+  },
+  "vendeur": {
+   "nom": "Le vendeur de chaises",
+   "peau": "#d9a273",
+   "haut": "#f7c93b",
+   "bas": "#2b2b33",
+   "cheveux": "#1c1410",
+   "coiffure": "pics",
+   "tenue": "simple",
+   "moustache": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, quand la cloche sonne,",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "DING DONG",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "tu as trois secondes pour t'asseoir.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "choqué"
+    }
+   ],
+   "gros": "3… 2… 1…",
+   "couleur": "rouge",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Celui qui reste debout",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "fait la vaisselle de toute la ville.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "choqué"
+    }
+   ],
+   "gros": "TOUTE LA VILLE",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Pendant un an.",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "gros": "1 AN",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire a perdu aux chaises musicales.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tombe",
+     "air": "choqué"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il avait quarante-deux ans.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "42 ANS",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "C'était l'anniversaire de sa nièce.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "niece",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Depuis, il s'entraîne.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "court",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Et nous aussi.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "saute",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le docteur opère assis.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "assis",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le policier poursuit les voleurs assis.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "assis",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "chaise"
+   ],
+   "gros": "SIRÈNE",
+   "couleur": "rouge",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Il n'en attrape pas beaucoup.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "assis",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Mme Biscotte a cousu un coussin sur sa robe.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Une chaise, ça vaut plus cher qu'une maison.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "vendeur",
+     "fait": "assis",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "chaise"
+   ],
+   "gros": "900 000 €",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Moi, un jour, la cloche sonne.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "DING DONG",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Pas de chaise.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Trois. Pas de banc.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "gros": "3",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Deux. Pas de mur.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "inquiet",
+     "vers": "gauche"
+    }
+   ],
+   "gros": "2",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "gros": "1",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Je me suis assis sur le maire.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 0.0
+    },
+    {
+     "qui": "moi",
+     "fait": "assis",
+     "air": "content",
+     "x": 0.0,
+     "z": -0.2,
+     "y": 4.1
+    }
+   ],
+   "sons": [
+    "raté"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Sa tête compte comme un tabouret.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 0.0
+    },
+    {
+     "qui": "moi",
+     "fait": "assis",
+     "air": "rire",
+     "x": 0.0,
+     "z": -0.2,
+     "y": 4.1
+    }
+   ],
+   "gros": "C'EST LÉGAL",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "C'est écrit dans la loi.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin",
+     "x": 0.0,
+     "z": 2.0
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Lui, il était debout.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a couru partout.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "court",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Toutes les chaises étaient prises.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "assis",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Toutes.",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "assis",
+     "air": "clin"
+    }
+   ],
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Sauf une.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 2.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Depuis trois mois,",
+   "lieu": "bureau",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "assis",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 4.6
+    }
+   ],
+   "objets": [
+    "toilettes"
+   ],
+   "gros": "3 MOIS",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "le maire dirige la ville depuis les toilettes.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "assis",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 2.0
+    }
+   ],
+   "objets": [
+    "toilettes"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Et si tu veux lui parler,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "c'est occupé.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "assis",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 2.0
+    }
+   ],
+   "objets": [
+    "toilettes"
+   ],
+   "gros": "OCCUPÉ",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  }
+ ]
+}

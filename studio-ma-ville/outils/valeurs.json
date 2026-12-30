@@ -26,6 +26,7 @@
   "croissants",
   "baguette",
   "poivre",
+  "chaise",
   "micro",
   "poteau",
   "panneau",
@@ -117,7 +118,8 @@
   "chantier",
   "docteur",
   "serviette",
-  "couronne"
+  "couronne",
+  "caisse"
  ],
  "tenues": [
   "simple",

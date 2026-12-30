@@ -1,5 +1,5 @@
 """Transforme une histoire écrite en lignes en JSON : python3 outils/ecrire.py histoires/x.txt
-Une ligne par plan : texte | lieu, plan, temps | qui:geste:air@x,z*taille ; ... | s=pop+boum e=secousse o=colis g=GROS TEXTE/rouge p=TEXTE DU PANNEAU
+Une ligne par plan : texte | lieu, plan, temps | qui:geste:air@x,z*taille^hauteur ; ... | s=pop+boum e=secousse o=colis g=GROS TEXTE/rouge p=TEXTE DU PANNEAU
 Première ligne : # Titre. Habitants en plus : !cle {"nom": ...}."""
 import sys, json, re, os
 V = json.load(open(os.path.join(os.path.dirname(__file__), 'valeurs.json')))
@@ -17,13 +17,13 @@ for n, l in enumerate(open(sys.argv[1], encoding='utf8'), 1):
     s = dict(texte=c[0], lieu=ok(lieu, 'lieux', n), plan=ok(plan, 'plans', n), acteurs=[])
     if temps: s['temps'] = ok(temps[0], 'temps', n)
     for a in filter(None, (x.strip() for x in c[2].split(';'))):
-        m = re.fullmatch(r'([^:@*]+):([^:@*]+):([^:@*>+]+)(\+)?(?:>(\w+))?(?:@(-?[\d.]+)(?:,(-?[\d.]+))?)?(?:\*([\d.]+))?', a)
+        m = re.fullmatch(r'([^:@*]+):([^:@*]+):([^:@*>+]+)(\+)?(?:>(\w+))?(?:@(-?[\d.]+)(?:,(-?[\d.]+))?)?(?:\*([\d.]+))?(?:\^(-?[\d.]+))?', a)
         if not m: err.append(f'ligne {n} : personnage « {a} » illisible'); continue
         q = dict(qui=m[1], fait=ok(m[2], 'gestes', n), air=ok(m[3], 'airs', n))
         if m[1] not in V['qui'] and m[1] not in troupe: err.append(f'ligne {n} : habitant « {m[1]} » inconnu')
         if m[4]: q['parle'] = True
         if m[5]: q['vers'] = m[5]
-        for k, i in (('x', 6), ('z', 7), ('taille', 8)):
+        for k, i in (('x', 6), ('z', 7), ('taille', 8), ('y', 9)):
             if m[i]: q[k] = float(m[i])
         s['acteurs'].append(q)
     for k, v in re.findall(r'\b([segop])=(.*?)(?=\s+[segop]=|$)', c[3]):

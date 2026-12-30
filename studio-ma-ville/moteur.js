@@ -102,6 +102,7 @@ function chapeau(type, logo) {
     case 'chantier': g.add(boule(.86, '#ffc21a', 0, 1.12, 0), cyl(1.02, 1.02, .08, '#ffc21a', 0, 1.2, .1)); break;
     case 'docteur': { const r = tore(.7, .05, '#c9d2da', 0, 1.08, 0); r.rotation.x = Math.PI / 2; g.add(r, cyl(.26, .26, .08, mat('#dfe9f0', { metalness: .8, roughness: .2 }), 0, 1.2, .74)); g.children[1].rotation.x = Math.PI / 2; break; }
     case 'serviette': g.add(boule(.42, '#fff', -.3, 1.3, .1), boule(.5, '#fff', .15, 1.45, 0), boule(.36, '#fff', .45, 1.25, .25), boule(.3, '#fff', .05, 1.85, 0)); break;
+    case 'caisse': g.add(doux(1.4, .26, 1.4, '#e8402a', 0, 1.24, 0), enseigne('CAISSE', .9, .3, '#fff', '#e8402a', 0, 1.3, .74)); break;
     case 'couronne': g.add(cyl(.72, .68, .4, '#f7c93b', 0, 1.35, 0)); for (let i = 0; i < 6; i++) g.add(boule(.13, '#e8402a', Math.cos(i * 1.05) * .68, 1.65, Math.sin(i * 1.05) * .68)); break;
   }
   return g;
@@ -263,6 +264,7 @@ const OBJETS = {
   croissant: () => croissant(), croissants: () => groupe(Array.from({ length: 26 }, (_, i) => place(croissant(), (hasard(i) - .5) * 9, .3 + hasard(i + 5) * .9, (hasard(i + 9) - .5) * 5, hasard(i + 3) * 6, 1.1))),
   baguette: () => groupe(Object.assign(doux(3, .5, .5, '#d98a35', 0, .3, 0, .2)), [-1, -.5, 0, .5, 1].map((x) => { const e = boite(.1, .06, .5, '#f6d79a', x, .56, 0); e.rotation.y = .6; return e; })),
   poivre: () => groupe(cyl(.42, .5, 1.1, '#f4f7fb', 0, .55, 0), cyl(.3, .44, .4, '#8b95a5', 0, 1.3, 0), enseigne('POIVRE', .8, .3, '#2b2b33', '#fff', 0, .6, .52)),
+  chaise: () => groupe(doux(2.1, .3, 2, '#e8402a', 0, 1.5, .1, .1), doux(2.1, 2.6, .3, '#e8402a', 0, 2.9, -1.05, .1), [-.85, .85].map((x) => [-.75, .95].map((z) => boite(.22, 1.4, .22, '#7a4a2a', x, .7, z)))),
   micro: () => groupe(cyl(.05, .05, 3.4, '#28304a', 0, 1.7, 0), cyl(.5, .6, .12, '#28304a', 0, .06, 0), boule(.3, '#3a4055', 0, 3.6, 0)),
   poteau: () => groupe(cyl(.2, .26, 3, '#7a4a2a', 0, 1.5, 0), boite(1.6, .16, 1.6, '#5b3a22', 0, 2.95, 0)),
   panneau: () => groupe(boite(.25, 3, .25, '#7a4a2a', 0, 1.5, 0), doux(3.4, 1.8, .2, '#fff', 0, 3.6, 0)),
@@ -291,7 +293,7 @@ const AIDE = {
   sons: ['pouf', 'boum', 'ding', 'whoosh', 'pop', 'applaudissements', 'téléphone', 'sirène', 'suspense', 'raté'],
   effets: ['pouf', 'secousse', 'explosion'],
   coiffures: ['courte', 'pics', 'longue', 'bigoudis', 'afro', 'chignon', 'chauve'],
-  chapeaux: ['aucun', 'casquette', 'maire', 'pompier', 'police', 'chantier', 'docteur', 'serviette', 'couronne'],
+  chapeaux: ['aucun', 'casquette', 'maire', 'pompier', 'police', 'chantier', 'docteur', 'serviette', 'couronne', 'caisse'],
   tenues: ['simple', 'livreur', 'maire', 'blouse', 'salopette', 'uniforme', 'robe', 'serviette'],
 };
 const CIELS = { jour: ['#2f8fea', '#bfe6ff'], nuit: ['#0b1440', '#33438f'], pluie: ['#66788f', '#aab6c2'], éclipse: ['#150f2e', '#8a3b3f'], souvenir: ['#c49a5a', '#f0dcae'], couchant: ['#5a55b8', '#ffa66b'] };
@@ -353,7 +355,7 @@ class Moteur {
     solo.forEach((a, k) => {
       vus[a.qui] = (vus[a.qui] || 0) + 1; const g = this.acteur(a.qui, vus[a.qui]), ecart = n > 2 ? 3 : 3.8, x = a.x ?? (k - (n - 1) / 2) * ecart; mx += x / n;
       const ry = a.vers === 'dos' ? Math.PI : a.vers === 'droite' ? 1.2 : a.vers === 'gauche' ? -1.2 : a.vers === 'face' || n === 1 ? 0 : (x > 0 ? -.38 : .38);
-      g.userData.base = { p: new THREE.Vector3(x, ys, a.z ?? 0), ry }; g.userData.d = d; g.visible = true; g.scale.setScalar(a.taille || 1); pose(g, a, u, k);
+      g.userData.base = { p: new THREE.Vector3(x, ys + (a.y || 0), a.z ?? 0), ry }; g.userData.d = d; g.visible = true; g.scale.setScalar(a.taille || 1); pose(g, a, u, k);
     });
     const fo = act.find((a) => a.qui === 'foule');
     if (fo) for (let k = 0; k < 12; k++) { const g = this.passant(k), dos = fo.vers === 'dos', devant = lieu === 'estrade'; g.visible = true; g.userData.base = { p: new THREE.Vector3((k % 4 - 1.5) * 2.9 + (Math.floor(k / 4) % 2) * 1.1, .1, (devant ? 4.2 : dos ? 2 : -3.4) + Math.floor(k / 4) * (devant || dos ? 2 : -2.6) + hasard(k) * .7), ry: (dos || devant ? Math.PI : 0) + (hasard(k + 4) - .5) * .4 }; g.userData.d = d; pose(g, fo, u, k); }
@@ -369,7 +371,7 @@ class Moteur {
         if (mode === 'part') { const e = Math.max(0, u - .2) / d; y = 9.5 + e * e * 34; z = -4 - e * 20; x = e * 12; feu = .5 + e; }
         g.position.set(x, y + (dehors ? 0 : 0), z);
         f.children.forEach((b, m) => { const v = (hasard(m) + u * 1.7) % 1, a = hasard(m + 40) * 6.28, R = 4.2 * (1 - v * .7); b.position.set(Math.cos(a) * R, tr * (2 + v * 13) * feu, Math.sin(a) * R - 1); b.scale.setScalar((1.2 - v) * Math.min(1, feu * 1.4)); });
-      } else if (k === 'toilettes') { g.position.set(px, ys, (solo[0]?.z ?? 0) - .1); if (pr) g.rotation.y = pr.rotation.y; }
+      } else if (k === 'toilettes' || k === 'chaise') { g.position.set(px, ys, (solo[0]?.z ?? 0) - .1); if (pr) g.rotation.y = pr.rotation.y; }
       else if (k === 'papier') { const c = mode === 'tombe'; if (c) { g.scale.setScalar(1.5); g.position.set(Math.sin(u * 3.5) * .9, Math.max(1.4, 7.5 - u * 4.6), 1); g.rotation.set(-.2, 0, Math.sin(u * 3.5) * .5); } else { g.position.set(px, ys + 3.05, (solo[0]?.z ?? 0) + 1.75); g.rotation.x = -.18; } }
       else if (k === 'baguette' && solo[0]?.fait === 'porte') { g.position.set(px, ys + 2.9, (solo[0].z ?? 0) + 1.9); g.rotation.z = .25; }
       else if (k === 'colis' && solo[0]?.fait === 'porte') g.position.set(px, ys + 2.2 + pr.userData.j.corps.position.y, 1.75);

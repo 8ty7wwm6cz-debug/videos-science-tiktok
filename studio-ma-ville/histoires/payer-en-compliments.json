@@ -1,0 +1,671 @@
+{
+ "titre": "On paie en compliments",
+ "troupe": {
+  "pieds": {
+   "nom": "Le docteur, pieds nus",
+   "peau": "#8a5637",
+   "haut": "#ffffff",
+   "bas": "#5bb8c9",
+   "cheveux": "#1c1410",
+   "coiffure": "courte",
+   "chapeau": "docteur",
+   "tenue": "blouse",
+   "lunettes": true,
+   "chaussures": "#8a5637"
+  },
+  "bandit": {
+   "nom": "Le voleur",
+   "peau": "#d9a273",
+   "haut": "#2b2b33",
+   "bas": "#2b2b33",
+   "cheveux": "#1c1410",
+   "coiffure": "chauve",
+   "chapeau": "casquette",
+   "logo": "BANDIT",
+   "tenue": "simple",
+   "chaussures": "#fff"
+  },
+  "caissiere": {
+   "nom": "La caissière",
+   "peau": "#8a5637",
+   "haut": "#e8402a",
+   "bas": "#33507d",
+   "cheveux": "#1c1410",
+   "coiffure": "afro",
+   "tenue": "simple",
+   "chaussures": "#fff"
+  },
+  "riche": {
+   "nom": "Le beau parleur",
+   "peau": "#f0b98d",
+   "haut": "#5a2d82",
+   "bas": "#5a2d82",
+   "cheveux": "#f0cf6a",
+   "coiffure": "pics",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "chaussures": "#f7c93b"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, on ne paie pas avec de l'argent.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On paie avec des compliments.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "gros": "COMPLIMENTS",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "« Vos yeux sont magnifiques. »",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "caissiere",
+     "fait": "attend",
+     "air": "rire",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Une baguette.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "baguette"
+   ],
+   "gros": "1 BAGUETTE",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "« Vous sentez bon. »",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un café.",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "rire"
+    }
+   ],
+   "gros": "1 CAFÉ",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "« Vous êtes moins bête que votre frère. »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Ça, c'est de la petite monnaie.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "gros": "2 CENTIMES",
+   "couleur": "rouge",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire avait perdu son portefeuille.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Pas son charme.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Depuis, les riches, ce sont les menteurs.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Lui, il a une piscine.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "salue",
+     "air": "clin",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "gros": "RICHE",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il a dit à un lampadaire qu'il était élégant.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.5
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Mme Biscotte, elle, dit toujours la vérité.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle vit dans un carton.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "tremble",
+     "air": "fâché"
+    }
+   ],
+   "temps": "pluie",
+   "objets": [
+    "colis"
+   ],
+   "gros": "PAUVRE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Hier, il y a eu un braquage.",
+   "lieu": "magasin",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "pointe",
+     "air": "fâché",
+     "x": -1.7
+    },
+    {
+     "qui": "caissiere",
+     "fait": "tremble",
+     "air": "choqué",
+     "x": 1.7
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "« Dites-moi que je suis beau !",
+   "lieu": "magasin",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Vite ! »",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "gros": "VITE !",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Il est reparti avec quatre-vingts compliments.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "court",
+     "air": "rire",
+     "vers": "droite"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "+ 80",
+   "couleur": "vert",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Et il pleurait un peu.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Moi, je suis nul en compliments.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Une fois, j'ai dit : « Jolies chaussures. »",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "docteur",
+     "fait": "regarde en haut",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il était pieds nus.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "pieds",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "J'ai une dette de trois ans.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "3 ANS",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, ce matin, je suis allé voir Lina.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "inquiet",
+     "vers": "droite",
+     "x": -1.8
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content",
+     "x": 2.2
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "J'ai respiré un grand coup.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et j'ai dit : « Je t'aime. »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "temps": "couchant",
+   "gros": "JE T'AIME",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Silence.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": -1.9
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "C'est le plus gros billet qui existe.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "ÉNORME",
+   "couleur": "vert",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Elle m'a regardé.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Elle a cherché dans ses poches.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et elle a répondu :",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Désolée, je n'ai pas la monnaie. »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "PAS LA MONNAIE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  }
+ ]
+}
