@@ -1,7 +1,7 @@
 # Trois vidéos « Dans ma ville » par jour
 
 Demandes du propriétaire (30 décembre 2026) : 3 nouvelles vidéos par jour (décision du 30 décembre au soir), à heures bien régulières, sur le TikTok relié à Zernio (nael.setiey, compte 6b341ce215cb529162dd3805), environ 1 minute et jamais plus, 60 images par seconde.
-Règles déjà données pour ses vidéos : voix « Le pote », musique de fond originale sous la voix (demande du 30 décembre ; après le rendu : `~/atelier/travail/humain/py/bin/python outils/musique.py poser videos/x.mp4`), « Contenu généré par IA (voix : elevenlabs.io). » avant les hashtags, ne rien acheter, ne rien supprimer sans son accord.
+Règles déjà données pour ses vidéos : voix « Le pote », pas la musique composée par Claude (refusée le 30 décembre) ; il veut la vraie musique de son exemple, à identifier, « Contenu généré par IA (voix : elevenlabs.io). » avant les hashtags, ne rien acheter, ne rien supprimer sans son accord.
 
 Style demandé le 30 décembre (exemple : la ville où le plus grand front est le plus riche) : une règle très visible à l'image et poussée trop loin, le maire est la vedette (il a toujours le plus gros, le plus haut, le pire), il se vexe, son secret ridicule est découvert, retournement, puis une nouvelle règle encore plus bête et une question au spectateur. S'en inspirer sans recopier l'histoire ni les phrases, et sans reprendre la musique d'un autre créateur.
 
