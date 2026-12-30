@@ -1,16 +1,16 @@
-# Cinq vidéos « Dans ma ville » par jour
+# Trois vidéos « Dans ma ville » par jour
 
-Demandes du propriétaire (30 décembre 2026) : 5 nouvelles vidéos par jour, à heures bien régulières, sur le TikTok relié à Zernio (nael.setiey, compte 6b341ce215cb529162dd3805), environ 1 minute et jamais plus, 60 images par seconde.
+Demandes du propriétaire (30 décembre 2026) : 3 nouvelles vidéos par jour (décision du 30 décembre au soir), à heures bien régulières, sur le TikTok relié à Zernio (nael.setiey, compte 6b341ce215cb529162dd3805), environ 1 minute et jamais plus, 60 images par seconde.
 Règles déjà données pour ses vidéos : voix « Le pote », pas de musique de fond, « Voix et dessins créés avec l'IA. » avant les hashtags, ne rien acheter, ne rien supprimer sans son accord.
 
-Horaires, heure de Paris, toutes les 4 h 48 : **1 h 00, 5 h 48, 10 h 36, 15 h 24, 20 h 12**. On fabrique la veille pour le lendemain (premier créneau : 1 h 00 cette nuit).
+Horaires, heure de Paris, toutes les 8 heures : **1 h 00, 9 h 00, 17 h 00**. On fabrique la veille pour le lendemain (premier créneau : 1 h 00 cette nuit).
 
 Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seulement « Dans ma ville ». Metricool et PostSyncer, @nal3609 = seulement les vidéos de science, gérées par une autre conversation. Si une vidéo de science est prévue sur Zernio, n'y touche pas et signale-le au propriétaire.
 
 ## Étapes
 1. Dans Zernio, `posts_list_posts` (statut scheduled) : regarde ce qui est déjà prévu demain en `ville-…`. Ne fabrique que ce qui manque. Vérifie aussi que les vidéos `ville-…` précédentes sont bien « published ».
 2. Voix choisie par le propriétaire (30 décembre, « exactement la même pour toutes les vidéos ») : ElevenLabs « Hugo », voice_id ma0VAF0g0SUBIfA6Hu3t, eleven_v4, 1 prise, texte précédé de `[fast-paced, energetic, deadpan storytelling]` ; au plus 2 demandes à la fois. Puis `~/atelier/travail/humain/py/bin/python outils/voix_eleven.py histoires/<nom>.json audio.mp3` et `node outils/rendu.js`. Environ 1 000 crédits par vidéo (10 000 gratuits par mois) : regarde d'abord `account_get_usage`. Forfait gratuit : ajoute « Voix : ElevenLabs (elevenlabs.io) » dans la description. Ne jamais cloner cette voix (celle d'un vrai comédien). Sans crédit, voix gratuite ci-dessous. Installation : si `~/atelier/travail/humain/py/pret` n'existe pas : `read_file` de l'artefact a9faa5b2-d2bb-4a5f-9d3e-2ac2455f5f51, paths ["serveur/atelier.txt"], puis `mkdir -p ~/atelier && base64 -d <fichier> | tar xJ -C ~/atelier && bash ~/atelier/serveur/humain.sh` (5 Go, environ 5 minutes).
-3. Écris 5 histoires (ou ce qui manque) `histoires/<nom>.txt` (format en tête de `outils/ecrire.py`, exemples dans `histoires/`, valeurs permises dans `outils/valeurs.json`).
+3. Écris 3 histoires (ou ce qui manque) `histoires/<nom>.txt` (format en tête de `outils/ecrire.py`, exemples dans `histoires/`, valeurs permises dans `outils/valeurs.json`).
 4. `python3 outils/ecrire.py histoires/<nom>.txt` puis `node outils/rendu.js histoires/<nom>.json --planche image.jpg` : regarde chaque plan et corrige. Un objet posé se voit en « moyen » ou « large », pas en « serré ». Un personnage couché se filme en « plongée ».
 5. `bash outils/fabrique.sh nom1 nom2 …` en arrière-plan (voix puis vidéo).
 6. Contrôle chaque vidéo : durée de 45 à 62 s, 60 images par seconde, son présent, une planche d'images prises dans le MP4, et les mots entendus par faster-whisper comparés au texte. Un mot entendu de travers se réécoute sur un extrait : si la voix l'avale vraiment, change la phrase et refais la vidéo (« grille-pain » passe mal).
@@ -34,6 +34,7 @@ Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seu
 - payer-en-compliments : on paie en compliments ; « je t'aime », pas la monnaie
 - tout-le-monde-assis : s'asseoir quand la cloche sonne ; le maire dirige depuis les toilettes
 - le-client-est-roi : chaque client devient roi ; la caissière demande le ticket
+- on-vote-pour-tout : on vote pour tout, même sortir de chez soi (écrite, sans voix ni vidéo)
 - à éviter aussi : une limite de taille (sujet de la vidéo donnée en exemple)
 
 Contrôle d'une vidéo finie : `bash outils/controle.sh videos/<nom>.mp4 planche.jpg`. Temps à prévoir : environ 25 minutes par vidéo.

@@ -1,0 +1,35 @@
+# On vote pour tout
+!copain {"nom":"Le copain de Lina","peau":"#e8b48c","haut":"#3f7fd0","bas":"#2b2b33","cheveux":"#c9782e","coiffure":"pics","tenue":"simple","chaussures":"#fff"}
+Dans ma ville, on vote pour tout. | place, large | foule:salue:content | g=VOTEZ !/jaune s=applaudissements
+Même pour mon petit déjeuner. | salon, moyen | moi:parle:blasé@0,1 | s=pop
+Ce matin, je voulais des croissants. | salon, serré | moi:attend:content@0,1 | s=ding
+Soixante pour cent ont choisi la soupe. | place, moyen | voisine:applaudit:rire | g=60 % SOUPE/rouge s=raté
+Ma voisine a changé de coiffure. | rue, moyen | voisine:salue:clin | s=pop
+Elle est au deuxième tour. | rue, serré | voisine:attend:inquiet | g=2e TOUR/jaune s=suspense
+À l'hôpital, le docteur demande : | hopital, moyen | docteur:parle:content | s=pop
+« Alors, on le soigne, ou pas ? » | hopital, contre-plongée | docteur:pointe:clin | g=OUI OU NON ?/jaune s=suspense
+Mais pourquoi ? | rue, serré | moi:attend:blasé | s=pop
+Un soir, le maire n'arrivait pas à choisir sa pizza. | restaurant, moyen, souvenir | maire:tremble:inquiet | s=raté
+Il a demandé l'avis de toute la ville. | estrade, large, souvenir | maire:parle:content ; foule:applaudit:rire | s=applaudissements
+Elle est arrivée quatre mois plus tard. | restaurant, serré, souvenir | maire:attend:blasé | g=4 MOIS/rouge s=ding
+Froide. | restaurant, contre-plongée, souvenir | maire:attend:fâché | s=raté
+Lina a demandé son copain en mariage. | rue, moyen, couchant | amie:parle:rire@-1.9 ; copain:attend:choqué@1.9 | s=ding
+Il a dit oui. | rue, serré, couchant | copain:parle:content | g=OUI/vert s=ding
+La ville a dit non. | place, large, couchant | foule:pointe:fâché | g=NON/rouge s=boum
+Puis il y a eu un incendie. | rue, large, nuit | pompier:court:choqué>droite | s=sirène
+On a voté. | place, moyen, nuit | pompier:attend:blasé | s=pop
+Le feu a gagné. | rue, moyen, nuit | pompier:regarde en haut:choqué | g=LE FEU : 51 %/rouge e=secousse s=boum
+Moi, j'ai demandé le droit de sortir de chez moi. | salon, large | moi:parle:inquiet@0,1 | s=pop
+Refusé. | salon, serré | moi:attend:choqué@0,1 | g=REFUSÉ/rouge s=boum
+Alors, les gens en ont eu marre. | place, large | foule:crie:fâché | e=secousse
+On a fait un dernier vote, | estrade, contre-plongée | maire:crie:content | g=LE DERNIER/jaune s=applaudissements
+pour arrêter de voter. | estrade, serré | maire:attend:inquiet | s=suspense
+Deux mille pour. | place, moyen | amie:saute:rire | g=2 000 POUR/vert s=ding
+Deux mille contre. | place, moyen | policier:pointe:fâché | g=2 000 CONTRE/rouge s=raté
+Il manquait une seule voix. | place, serré | maire:attend:choqué | g=1 VOIX/jaune s=suspense
+La mienne. | salon, serré | moi:attend:choqué@0,1 | s=ding
+Toute la ville est venue sous ma fenêtre. | rue, large, couchant | foule:regarde en haut:inquiet | s=whoosh
+« Sors ! Viens voter ! » | rue, contre-plongée, couchant | maire:crie:fâché | e=secousse
+J'ai répondu : « Je n'ai pas le droit. » | salon, moyen | moi:parle:blasé@0,1 | s=raté
+Le maire a réfléchi. | rue, serré, couchant | maire:regarde en haut:inquiet | s=suspense
+Et il a dit : « Bon. On vote ? » | rue, moyen, couchant | maire:salue:clin | g=ON VOTE ?/jaune s=boum

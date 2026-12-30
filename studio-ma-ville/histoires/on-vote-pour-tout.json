@@ -1,0 +1,582 @@
+{
+ "titre": "On vote pour tout",
+ "troupe": {
+  "copain": {
+   "nom": "Le copain de Lina",
+   "peau": "#e8b48c",
+   "haut": "#3f7fd0",
+   "bas": "#2b2b33",
+   "cheveux": "#c9782e",
+   "coiffure": "pics",
+   "tenue": "simple",
+   "chaussures": "#fff"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, on vote pour tout.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "VOTEZ !",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Même pour mon petit déjeuner.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Ce matin, je voulais des croissants.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Soixante pour cent ont choisi la soupe.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "gros": "60 % SOUPE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Ma voisine a changé de coiffure.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle est au deuxième tour.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "2e TOUR",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "À l'hôpital, le docteur demande :",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Alors, on le soigne, ou pas ? »",
+   "lieu": "hopital",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "gros": "OUI OU NON ?",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un soir, le maire n'arrivait pas à choisir sa pizza.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il a demandé l'avis de toute la ville.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "content"
+    },
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Elle est arrivée quatre mois plus tard.",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "4 MOIS",
+   "couleur": "rouge",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Froide.",
+   "lieu": "restaurant",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Lina a demandé son copain en mariage.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "rire",
+     "x": -1.9
+    },
+    {
+     "qui": "copain",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il a dit oui.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "copain",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "OUI",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "La ville a dit non.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "NON",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Puis il y a eu un incendie.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "court",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "On a voté.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le feu a gagné.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "LE FEU : 51 %",
+   "couleur": "rouge",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai demandé le droit de sortir de chez moi.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Refusé.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "gros": "REFUSÉ",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, les gens en ont eu marre.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "On a fait un dernier vote,",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "content"
+    }
+   ],
+   "gros": "LE DERNIER",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "pour arrêter de voter.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Deux mille pour.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "gros": "2 000 POUR",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Deux mille contre.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "gros": "2 000 CONTRE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il manquait une seule voix.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "1 VOIX",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "La mienne.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Toute la ville est venue sous ma fenêtre.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "regarde en haut",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "« Sors ! Viens voter ! »",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "couchant",
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "J'ai répondu : « Je n'ai pas le droit. »",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le maire a réfléchi.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "regarde en haut",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et il a dit : « Bon. On vote ? »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "ON VOTE ?",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  }
+ ]
+}
