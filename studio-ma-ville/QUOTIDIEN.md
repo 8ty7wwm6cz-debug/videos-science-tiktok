@@ -31,3 +31,5 @@ Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seu
 - a-tes-souhaits : éternuer réalise un souhait ; le maire se retrouve seul
 - pigeons-policiers : les pigeons donnent des amendes ; les chats imposent la sieste
 - à éviter aussi : une limite de taille (sujet de la vidéo donnée en exemple)
+
+Contrôle d'une vidéo finie : `bash outils/controle.sh videos/<nom>.mp4 planche.jpg`. Temps à prévoir : environ 25 minutes par vidéo.
