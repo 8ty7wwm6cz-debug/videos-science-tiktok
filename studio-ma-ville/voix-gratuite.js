@@ -57,7 +57,7 @@ function assemble(sons, taux, blocs, scenes) {
   return { octets: wav(x, taux), debuts, mots, duree: +duree.toFixed(2) };
 }
 let ouvrier = null;
-function cree(scenes, { voix = 'M1', vitesse = 1.3, pas = 8, leger = matchMedia('(pointer:coarse)').matches || (navigator.deviceMemory || 8) < 6, avance = () => {} } = {}) {
+function cree(scenes, { voix = 'malice', vitesse = 1.2, pas = 8, leger = matchMedia('(pointer:coarse)').matches || (navigator.deviceMemory || 8) < 6, avance = () => {} } = {}) {
   const blocs = decoupe(scenes); if (!blocs.length) return Promise.reject(Object.assign(new Error('vide'), { code: 'vide' })); arrete();
   return new Promise((ok, non) => {
     const w = ouvrier = new Worker('voix-ouvrier.js'), fin = () => { w.terminate(); if (ouvrier === w) ouvrier = null; }; w.annule = () => { fin(); non(Object.assign(new Error('arret'), { code: 'arret' })); };
