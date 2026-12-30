@@ -11,7 +11,7 @@ tu reçois une couronne. | magasin, moyen | roi:saute:rire | e=pouf s=pouf+ding
 Et un petit bout du pays. | horizon, large | roi:pointe:rire@-1.4 | p=À MOI s=whoosh
 Moi, j'ai le rond-point. | rue, contre-plongée | roi:attend:content | g=LE ROND-POINT/vert s=ding
 Mais pourquoi ? | rue, serré | moi:attend:blasé | s=pop
-Un jour, le maire a voulu se faire rembourser un grille-pain. | magasin, moyen, souvenir | maire:porte:fâché@-1.9 ; caissiere:attend:blasé@1.9 | o=colis s=raté
+Un jour, le maire a voulu se faire rembourser un yaourt déjà mangé. | magasin, moyen, souvenir | maire:pointe:fâché@-1.9 ; caissiere:attend:blasé@1.9 | s=raté
 Il a crié : « Le client est roi ! » | magasin, contre-plongée, souvenir | maire:crie:fâché | e=secousse s=boum
 Et il l'a écrit dans la loi. | bureau, moyen, souvenir | maire:lit:clin@0,3.4 | g=LA LOI/rouge s=ding
 Résultat, on est quatre mille rois. | place, large | roi:attend:content@-2.6 ; reine:attend:fâché@0 ; roib:attend:fâché@2.6 | g=4 000 ROIS/jaune s=boum
