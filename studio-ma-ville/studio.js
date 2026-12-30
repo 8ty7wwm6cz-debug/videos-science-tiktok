@@ -19,6 +19,7 @@ function garde() {
   minuteur = setTimeout(() => { if (db) enCours = enCours.then(() => db.doc('histoires/' + id).set({ corps, modif: Date.now() })).catch(() => {}); }, 900);
 }
 function base(f) { return new Promise((r, j) => { try { const q = indexedDB.open(CLE + 'voix', 1); q.onupgradeneeded = () => q.result.createObjectStore('v'); q.onerror = j; q.onsuccess = () => { const o = f(q.result.transaction('v', 'readwrite').objectStore('v')); o.onsuccess = () => r(o.result); o.onerror = j; }; } catch (e) { j(e); } }); }
+const FOURNIE = 'voix/plus-on-marche.mp3'; // voix gratuite livrée avec l'histoire « Plus on marche, plus on est riche »
 let octets = null; // le fichier audio brut de l'histoire ouverte
 const voixDe = (id, blob, reprise) => { if (reprise) blob = octets; return base((s) => blob ? s.put(blob, id) : s.delete(id)).catch(() => {}); };
 const son = () => ctx ||= new (window.AudioContext || window.webkitAudioContext)();
@@ -28,7 +29,7 @@ async function ouvre(id) {
   arrete(); moi = id; hist = copie(id === 'exemple' ? exemple : toutes[id]); plan = 0; t = 0; passe = []; voix = null; octets = null; film = null; $('film').hidden = $('enregistrer').hidden = true; $('etat-export').textContent = '';
   try { boite.setItem(CLE + 'actuelle', id); } catch {}
   charge(); listeHistoires(); tout();
-  try { octets = id === 'exemple' ? await (await fetch('voix/cinq-minutes.mp3')).arrayBuffer() : await base((s) => s.get(id)); if (moi !== id || !octets) return; voix = await new OfflineAudioContext(1, 44100, 44100).decodeAudioData(octets.slice(0)); } catch { voix = null; }
+  try { octets = id === 'exemple' ? await (await fetch('voix/cinq-minutes.mp3')).arrayBuffer() : await base((s) => s.get(id)).catch(() => null) || (hist.voix === FOURNIE ? await (await fetch(FOURNIE)).arrayBuffer() : null); if (moi !== id || !octets) return; voix = await new OfflineAudioContext(1, 44100, 44100).decodeAudioData(octets.slice(0)); } catch { voix = null; }
   cale(); tout();
 }
 function charge() { moteur.charge(hist); cale(); }
@@ -72,7 +73,7 @@ function persos() {
 function tout() { vignettes(); champs(); persos(); resume(); }
 
 /* ---------- Lecture ---------- */
-let depart = 0, tour = 0;
+let depart = 0, tour = 0, enVoix = false;
 async function lance() {
   if (lit) return arrete(); const c = son(); c.resume(); $('lire').disabled = true; const m = await V.mixe(moteur, voix); $('lire').disabled = false; if (t >= moteur.duree - .2) t = 0; else if (!$('v-plans').hidden) t = moteur.debuts[plan];
   source = c.createBufferSource(); source.buffer = m; source.connect(c.destination); source.start(0, t); depart = c.currentTime - t; lit = true; $('lire').textContent = 'Pause';
@@ -81,7 +82,7 @@ function arrete() { if (source) { try { source.stop(); } catch {} source = null;
 function boucle() {
   requestAnimationFrame(boucle); if (!hist || occupe) return; tour++;
   if (lit) { t = ctx.currentTime - depart; if (t >= moteur.duree) { t = moteur.duree - .01; arrete(); } const i = moteur.index(t); if (i !== plan) { plan = i; resume(); if (!$('v-plans').hidden) $('plans').children[i]?.scrollIntoView({ block: 'nearest', inline: 'center' }); if (!$('v-plans').hidden) champs(); } }
-  else if (tour % 6) return;
+  else if (tour % (enVoix ? 30 : 6)) return;
   moteur.dessine(t); $('tete').value = t; $('temps').textContent = `${Math.floor(t)} / ${Math.round(moteur.duree)} s`;
 }
 
@@ -168,8 +169,23 @@ $('retire').onclick = () => { if (hist.scenes.length > 1) change((h) => { h.scen
 $('qui').onchange = () => { habitant = $('qui').value; const i = hist.scenes.findIndex((s) => s.acteurs?.some((a) => a.qui === habitant)); if (i >= 0) { arrete(); plan = i; t = moteur.debuts[i] + .3; } persos(); resume(); };
 $('nouveau').onclick = () => { const k = 'perso' + Date.now().toString(36); habitant = k; change((h) => { h.troupe = { ...(h.troupe || {}), [k]: { ...V.TROUPE.amie, nom: 'Nouvel habitant' } }; (h.scenes[plan].acteurs ||= []).push({ qui: k, fait: 'salue', air: 'content' }); }); };
 $('copier').onclick = async () => { const x = hist.scenes.map((s) => s.texte).join(' '); try { await navigator.clipboard.writeText(x); $('etat-copie').textContent = 'Texte copié.'; } catch { $('etat-copie').textContent = x; } };
-$('fichier').onchange = async () => { const f = $('fichier').files[0]; if (!f) return; $('etat-voix').textContent = 'Lecture du fichier…'; try { const b = await f.arrayBuffer(), v = await new OfflineAudioContext(1, 44100, 44100).decodeAudioData(b.slice(0)); arrete(); octets = b; voix = v; delete hist.debuts; delete hist.mots; delete hist.duree; garde(); voixDe(moi, b); charge(); tout(); } catch { $('etat-voix').textContent = 'Ce fichier n’a pas pu être lu. Essaie en MP3 ou en WAV.'; } $('fichier').value = ''; };
-$('sans-voix').onclick = () => { arrete(); octets = null; voix = null; delete hist.debuts; delete hist.mots; delete hist.duree; garde(); voixDe(moi, null); charge(); tout(); };
+$('fichier').onchange = async () => { const f = $('fichier').files[0]; if (!f) return; $('etat-voix').textContent = 'Lecture du fichier…'; try { const b = await f.arrayBuffer(), v = await new OfflineAudioContext(1, 44100, 44100).decodeAudioData(b.slice(0)); arrete(); octets = b; voix = v; delete hist.voix; delete hist.debuts; delete hist.mots; delete hist.duree; garde(); voixDe(moi, b); charge(); tout(); } catch { $('etat-voix').textContent = 'Ce fichier n’a pas pu être lu. Essaie en MP3 ou en WAV.'; } $('fichier').value = ''; };
+/* ---------- Voix gratuite, calculée sur l'appareil ---------- */
+const VOIX = [['M1', 'Homme 1'], ['M2', 'Homme 2'], ['M3', 'Homme 3'], ['M4', 'Homme 4'], ['M5', 'Homme 5'], ['F1', 'Femme 1'], ['F2', 'Femme 2'], ['F3', 'Femme 3'], ['F4', 'Femme 4'], ['F5', 'Femme 5']];
+{ let g = {}; try { g = JSON.parse(boite.getItem(CLE + 'reglage-voix')) || {}; } catch {} opt($('v-qui'), VOIX, VOIX.some(([k]) => k === g.qui) ? g.qui : 'M1'); opt($('v-debit'), [['1.1', 'Posé'], ['1.3', 'Normal'], ['1.45', 'Rapide']], ['1.1', '1.3', '1.45'].includes(g.debit) ? g.debit : '1.3'); }
+$('v-qui').onchange = $('v-debit').onchange = () => { try { boite.setItem(CLE + 'reglage-voix', JSON.stringify({ qui: $('v-qui').value, debit: $('v-debit').value })); } catch {} };
+$('creer-voix').onclick = async () => {
+  arrete(); const id = moi, scenes = copie(hist.scenes), textes = JSON.stringify(scenes.map((s) => s.texte)), etat = (m) => { $('etat-creation').textContent = m; }, barre = $('barre-voix').firstElementChild;
+  enVoix = true; $('creer-voix').disabled = true; $('stop-voix').hidden = $('barre-voix').hidden = false; barre.style.width = '0'; etat('Préparation de la voix…');
+  try {
+    const r = await window.VoixGratuite.cree(scenes, { voix: $('v-qui').value, vitesse: +$('v-debit').value, avance: (q, m) => { barre.style.width = q * 100 + '%'; etat(m); } }), v = await new OfflineAudioContext(1, 44100, 44100).decodeAudioData(r.octets.slice(0));
+    if (moi !== id || JSON.stringify(hist.scenes.map((s) => s.texte)) !== textes) { etat('L’histoire a changé pendant la création : appuie encore sur « Créer la voix ».'); }
+    else { passe = passe.map(({ debuts, mots, duree, ...h }) => h); delete hist.voix; octets = r.octets; voix = v; Object.assign(hist, { debuts: r.debuts, mots: r.mots, duree: r.duree }); garde(); voixDe(moi, r.octets); charge(); t = 0; plan = 0; tout(); etat(`Voix prête : ${Math.round(r.duree)} s. Les plans et les sous-titres sont calés dessus.`); }
+  } catch (e) { etat({ arret: 'Création arrêtée.', reseau: 'La voix n’a pas pu être chargée. Vérifie ta connexion, puis réessaie : ce qui est déjà reçu est gardé.', vide: 'Écris d’abord un texte dans tes plans.' }[e?.code] || 'Cet appareil n’a pas réussi à calculer la voix. Ferme les autres onglets et réessaie, ou utilise un ordinateur.'); }
+  enVoix = false; $('creer-voix').disabled = false; $('stop-voix').hidden = $('barre-voix').hidden = true;
+};
+$('stop-voix').onclick = () => window.VoixGratuite.arrete(); $('ecouter').onclick = () => { if (!lit) { t = 0; plan = 0; } lance(); };
+$('sans-voix').onclick = () => { arrete(); octets = null; voix = null; delete hist.voix; delete hist.debuts; delete hist.mots; delete hist.duree; garde(); voixDe(moi, null); charge(); tout(); };
 $('exporter').onclick = exporte; $('stop').onclick = () => { stop = true; };
 $('enregistrer').onclick = async () => { const ext = film.type.includes('webm') ? 'webm' : 'mp4'; try { await dl.save({ filename: (hist.titre || 'ma-ville').normalize('NFD').replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').toLowerCase() + '.' + ext, data: film }); $('etat-export').textContent = 'Vidéo enregistrée.'; } catch (e) { $('etat-export').textContent = e?.code === 'declined' ? 'Enregistrement annulé. La vidéo est toujours là.' : e?.code === 'host_unavailable' ? 'Cette application ne peut pas enregistrer de fichier. Ouvre la page dans un navigateur.' : 'L’enregistrement a échoué. Réessaie dans un instant.'; } };
 document.addEventListener('visibilitychange', () => { if (document.hidden && lit) arrete(); });
@@ -178,6 +194,18 @@ document.addEventListener('visibilitychange', () => { if (document.hidden && lit
   try {
     exemple = await (await fetch('histoires/cinq-minutes.json')).json(); await Promise.race([document.fonts.load('800 60px Poppins', 'éÀ'), new Promise((r) => setTimeout(r, 2500))]);
     moteur = new V.Moteur($('c'), { ombre: matchMedia('(max-width:760px)').matches ? 1024 : 2048 }); let id = 'exemple'; try { id = boite.getItem(CLE + 'actuelle') || id; } catch {}
+    // Histoire fournie avec la page : ajoutée une seule fois, on peut ensuite la modifier ou la supprimer
+    try { if (!boite?.getItem(CLE + 'recu-marche')) { if (!toutes.hplusonmarche) toutes.hplusonmarche = await (await fetch('histoires/plus-on-marche.json')).json(); ecrisLocal(); boite?.setItem(CLE + 'recu-marche', '1'); } } catch {}
+    // Pour qui a déjà des histoires ici : ouvre la nouvelle une seule fois, sans passer par le menu
+    try { if (boite && toutes.hplusonmarche && Object.keys(toutes).length > 1 && !boite.getItem(CLE + 'vu-marche')) { id = 'hplusonmarche'; boite.setItem(CLE + 'vu-marche', '1'); } } catch {}
+    // Nouvelle voix gratuite de cette histoire : posée une seule fois à la place de l'ancienne, si le texte n'a pas été modifié
+    try {
+      if (toutes.hplusonmarche && !boite?.getItem(CLE + 'voix-marche')) {
+        const n = await (await fetch('histoires/plus-on-marche.json')).json(), h = toutes.hplusonmarche, dit = (x) => x.scenes.map((s) => s.texte).join('|');
+        if (n.voix === FOURNIE && dit(n) === dit(h)) { Object.assign(h, { voix: n.voix, debuts: n.debuts, mots: n.mots, duree: n.duree, modif: Date.now() }); await voixDe('hplusonmarche', null); ecrisLocal(); id = 'hplusonmarche'; }
+        boite?.setItem(CLE + 'voix-marche', '1');
+      }
+    } catch {}
     onglet('idee'); boucle(); $('attente').hidden = true; await ouvre(toutes[id] ? id : 'exemple');
   } catch (e) { console.error(e); $('attente').hidden = false; $('attente').textContent = 'La 3D ne démarre pas dans ce navigateur. Essaie avec Chrome ou Safari à jour.'; }
   window.claude?.use?.('sample').then((s) => { claude = s; }).catch(() => {});

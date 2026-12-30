@@ -1,0 +1,564 @@
+{
+ "titre": "Plus on marche, plus on est riche",
+ "troupe": {
+  "moi": {
+   "nom": "Moi",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "chaussures": "#e8402a"
+  },
+  "gerard": {
+   "nom": "Gérard",
+   "peau": "#e8b48c",
+   "haut": "#7d4a8f",
+   "bas": "#33507d",
+   "cheveux": "#8a8a8a",
+   "coiffure": "pics",
+   "chapeau": "couronne",
+   "tenue": "simple",
+   "moustache": true,
+   "chaussures": "#5b3a22"
+  },
+  "riche": {
+   "nom": "Mme Biscotte, millionnaire",
+   "peau": "#f2c5a5",
+   "haut": "#f7c93b",
+   "bas": "#f2c5a5",
+   "cheveux": "#e6e0f0",
+   "coiffure": "chignon",
+   "chapeau": "couronne",
+   "tenue": "robe",
+   "lunettes": true,
+   "chaussures": "#ff7fb0"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans cette ville,",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "marche",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "plus on marche, plus on est riche.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "rire",
+     "vers": "droite"
+    }
+   ],
+   "gros": "RICHE !",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Un pas, un euro.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "content",
+     "vers": "droite"
+    }
+   ],
+   "gros": "+1 €",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Du coup, plus personne ne s'assoit.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "court",
+     "air": "inquiet",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Au restaurant, on mange en marchant.",
+   "lieu": "restaurant",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "marche",
+     "air": "content",
+     "vers": "droite"
+    },
+    {
+     "qui": "plombier",
+     "fait": "marche",
+     "air": "blasé",
+     "vers": "gauche"
+    }
+   ]
+  },
+  {
+   "texte": "La nuit, on dort en marchant.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "temps": "nuit",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "marche",
+     "air": "dort",
+     "vers": "droite"
+    }
+   ],
+   "gros": "ZZZ",
+   "couleur": "blanc"
+  },
+  {
+   "texte": "Et le docteur t'opère en courant.",
+   "lieu": "hopital",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "court",
+     "air": "rire",
+     "vers": "droite"
+    },
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Parce qu'un jour, le maire",
+   "lieu": "place",
+   "plan": "large",
+   "temps": "souvenir",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "a perdu ses clés de voiture.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "temps": "souvenir",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "gros": "OUPS",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "« Si je marche,",
+   "lieu": "bureau",
+   "plan": "serré",
+   "temps": "souvenir",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "fâché",
+     "z": 3.4
+    }
+   ]
+  },
+  {
+   "texte": "tout le monde marche ! »",
+   "lieu": "estrade",
+   "plan": "large",
+   "temps": "souvenir",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    },
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Le plus riche de la ville, c'est Gérard.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "GÉRARD",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Gérard n'est pas sportif.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "tombe",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il est juste perdu depuis 2009.",
+   "lieu": "horizon",
+   "plan": "large",
+   "temps": "couchant",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "marche",
+     "air": "inquiet",
+     "vers": "droite"
+    }
+   ],
+   "gros": "2009",
+   "couleur": "blanc"
+  },
+  {
+   "texte": "Il a acheté douze maisons.",
+   "lieu": "rue",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "pointe",
+     "air": "rire"
+    }
+   ],
+   "gros": "x 12",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il n'en a jamais retrouvé une seule.",
+   "lieu": "horizon",
+   "plan": "moyen",
+   "temps": "pluie",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai voulu tricher.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "J'ai caché mon compteur de pas",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "clin",
+     "z": 3
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "dans la poche de Mme Biscotte.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "content"
+    },
+    {
+     "qui": "moi",
+     "fait": "se cache",
+     "air": "clin"
+    }
+   ]
+  },
+  {
+   "texte": "Le lendemain, elle était millionnaire.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "gros": "1 000 000 €",
+   "couleur": "vert",
+   "sons": [
+    "pouf",
+    "applaudissements"
+   ],
+   "effets": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Le surlendemain,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "marche",
+     "air": "content",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "elle a acheté ma maison.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "pointe",
+     "air": "rire"
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "VENDU !",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Maintenant, je lui paie un loyer.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "temps": "pluie",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "valise"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors je suis allé voir le maire.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "fâché",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Il était ruiné.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "se cache",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "0 €",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il n'avait pas bougé depuis dix ans.",
+   "lieu": "place",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "se cache",
+     "air": "blasé"
+    }
+   ]
+  },
+  {
+   "texte": "« Pourquoi vous ne marchez pas ? »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "fâché"
+    },
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ]
+  },
+  {
+   "texte": "Il a répondu :",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Bah, j'ai retrouvé mes clés. »",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "voiture"
+   ],
+   "gros": "VROUM !",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  }
+ ],
+ "modif": 1798655900000
+}

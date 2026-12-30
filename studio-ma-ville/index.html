@@ -75,7 +75,12 @@ video{width:min(100%,260px);border-radius:16px;margin:auto;display:block}
   </section>
   <section class="carte" id="v-voix" hidden>
     <h2>La voix</h2>
-    <p>Copie le texte, fais-le lire par ElevenLabs ou enregistre-toi avec le dictaphone, puis importe le fichier. Les plans et les sous-titres se calent tout seuls dessus.</p>
+    <p>Le studio lit ton histoire tout seul, gratuitement et sans limite. Les plans et les sous-titres se calent tout seuls sur la voix.</p>
+    <div class="champs"><label>Voix<select id="v-qui"></select></label><label>Débit<select id="v-debit"></select></label></div>
+    <div class="ligne"><button id="creer-voix" class="fort">Créer la voix</button><button id="stop-voix" class="clair" hidden>Arrêter</button><button id="ecouter" class="clair">Écouter la vidéo</button></div>
+    <div class="barre" id="barre-voix" hidden><i></i></div><p class="note" id="etat-creation" role="status">La première fois, la page charge la voix (environ 115 Mo, de préférence en Wi-Fi). Ensuite, tout se calcule sur ton appareil.</p>
+    <h2>Ou ta propre voix</h2>
+    <p>Copie le texte, enregistre-toi avec le dictaphone, puis importe le fichier.</p>
     <div class="ligne"><button id="copier">Copier le texte</button><span class="note" id="etat-copie"></span></div>
     <label>Fichier audio (MP3, WAV, M4A)<input id="fichier" type="file" accept="audio/*"></label>
     <p class="note" id="etat-voix"></p><div class="ligne"><button id="sans-voix" class="clair">Retirer la voix</button></div>
@@ -89,5 +94,5 @@ video{width:min(100%,260px);border-radius:16px;margin:auto;display:block}
   </section>
 </div>
 </main>
-<script src="lib/three.min.js"></script><script src="lib/mp4-muxer.js"></script><script src="moteur.js"></script><script src="studio.js"></script>
+<script src="lib/three.min.js"></script><script src="lib/mp4-muxer.js"></script><script src="moteur.js"></script><script src="voix-gratuite.js"></script><script src="studio.js"></script>
 </body></html>
