@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dans ma ville</title>
+<meta name="claude:search" content="Studio de vidéos courtes en 3D : une petite ville de personnages cubiques, façon jeu de blocs, pour TikTok. On y écrit ou fait écrire une histoire absurde, on règle chaque plan, on ajoute une voix, puis on exporte un MP4 vertical avec sous-titres mot par mot. Fond jaune, scène façon téléphone. Aussi appelé générateur d'histoires, studio d'animation.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;800&display=swap">
+<style>
+:root{--jaune:#ffc928;--encre:#1a1320;--rouge:#e8402a;--bleu:#1c5fc4;--papier:#fff;--creme:#fff3cc;--doux:#6a5b3a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--jaune);color:var(--encre);font:500 16px/1.5 Poppins,"Trebuchet MS",sans-serif;color-scheme:light;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;border:0;border-radius:12px;padding:8px 16px;background:var(--encre);color:#fff;font-weight:600;cursor:pointer}
+button:hover{background:#3a2d47}button:disabled{opacity:.45;cursor:default}
+button.clair{background:var(--creme);color:var(--encre)}button.clair:hover{background:#ffe69a}
+button.fort{background:var(--rouge)}button.fort:hover{background:#c22f1c}
+:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+input,select,textarea{width:100%;min-height:44px;border:2px solid #d9c88d;border-radius:10px;padding:8px 10px;background:#fff;font-size:16px}
+input[type=color]{padding:3px;height:44px}input[type=file]{padding:8px}
+label{display:block;font-size:14px;font-weight:600}label>*{margin-top:4px;font-weight:500}
+main{max-width:1240px;margin:auto;padding:18px 16px 40px;display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:26px;align-items:start}
+.scene{position:sticky;top:14px}
+.ecran{position:relative;background:var(--encre);border-radius:26px;padding:9px;width:min(100%,calc((100vh - 170px)*9/16));margin:auto}
+canvas{display:block;width:100%;aspect-ratio:9/16;border-radius:18px;background:#2f8fea}
+#attente{position:absolute;inset:9px;display:grid;place-content:center;text-align:center;color:#fff;font-weight:600;padding:20px;pointer-events:none}
+.lecture{display:flex;gap:10px;align-items:center;margin:12px auto 0;max-width:380px}
+.lecture button{flex:none;min-width:104px}.lecture output{flex:none;font-size:14px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+input[type=range]{padding:0;border:0;background:none;accent-color:var(--rouge)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:20px;font-weight:800;margin:0;line-height:1.2}
+p{margin:0}.ligne{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.pousse{flex:1 1 180px}
+.carte{background:var(--papier);border-radius:20px;padding:18px;display:grid;gap:14px}
+.droite{display:grid;gap:16px}
+.onglets{display:flex;gap:6px;overflow-x:auto}
+.onglets button{flex:1 0 auto;background:#ffe07a;color:var(--encre)}.onglets [aria-selected=true]{background:var(--encre);color:#fff}
+.note{font-size:14px;color:var(--doux)}.alerte{font-size:14px;font-weight:600;color:#b3220f}
+.plans{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 10px;scroll-snap-type:x proximity}
+.plans button{flex:0 0 132px;min-height:84px;text-align:left;font-size:13px;line-height:1.3;padding:9px;background:var(--creme);color:var(--encre);display:flex;flex-direction:column;justify-content:space-between;scroll-snap-align:start;overflow:hidden}
+.plans button span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}.plans b{color:var(--doux);font-weight:600}
+.plans [aria-pressed=true]{background:var(--encre);color:#fff}.plans [aria-pressed=true] b{color:var(--jaune)}
+.champs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.acteur{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 44px;gap:8px}.acteur button{padding:0}
+.puces{display:flex;flex-wrap:wrap;gap:6px}.puces button{min-height:44px;padding:4px 13px;font-size:14px;background:var(--creme);color:var(--encre)}.puces [aria-pressed=true]{background:var(--bleu);color:#fff}
+.barre{height:14px;border-radius:9px;background:var(--creme);overflow:hidden}.barre i{display:block;height:100%;width:0;background:var(--rouge)}
+video{width:min(100%,260px);border-radius:16px;margin:auto;display:block}
+.nom{font-size:14px;font-weight:600;margin-bottom:6px}textarea{resize:vertical}[hidden]{display:none!important}
+@media(max-width:760px){.acteur{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px}.acteur select:first-child{grid-column:1/-1}main{grid-template-columns:minmax(0,1fr);gap:18px}.scene{position:static}.ecran{width:min(74vw,330px)}h1{font-size:34px}.carte{padding:14px}}
+</style></head><body>
+<main>
+<section class="scene" aria-label="Aperçu">
+  <div class="ecran"><canvas id="c" width="720" height="1280"></canvas><div id="attente">La ville se construit…</div></div>
+  <div class="lecture"><button id="lire" class="fort">Lire</button><input id="tete" type="range" min="0" max="1" step=".01" value="0" aria-label="Position dans la vidéo"><output id="temps">0 / 0 s</output></div>
+</section>
+<div class="droite">
+  <h1 id="titre-page">Dans ma ville</h1>
+  <div class="ligne"><label class="pousse">Mon histoire<select id="choix"></select></label><button id="annuler" class="clair" style="align-self:end">Annuler</button><button id="suppr" class="clair" style="align-self:end">Supprimer</button></div>
+  <div class="onglets" role="tablist" id="onglets"></div>
+  <section class="carte" id="v-idee">
+    <h2>Écrire une nouvelle histoire</h2>
+    <label>La règle absurde de ta ville (facultatif)<textarea id="idee" rows="3" placeholder="Dans ma ville, quand tu bâilles, tu changes de maison…"></textarea></label>
+    <div class="ligne"><button id="ecrire" class="fort">Écrire l'histoire</button><button id="vierge" class="clair">Partir de zéro</button></div>
+    <p class="note" id="etat-idee">Claude écrit le texte, choisit les décors, les personnages, les cadrages et les bruitages. Laisse vide pour une surprise.</p>
+  </section>
+  <section class="carte" id="v-plans" hidden>
+    <div class="ligne"><h2 class="pousse">Les plans</h2><p class="note" id="bilan"></p></div>
+    <div class="plans" id="plans"></div>
+    <label>Texte dit pendant ce plan<textarea id="f-texte" rows="2"></textarea></label>
+    <div class="champs" id="reglages"></div>
+    <div><p style="font-weight:600;font-size:14px;margin-bottom:6px">Personnages : qui, geste, expression</p><div id="acteurs" style="display:grid;gap:8px"></div><button id="plus-acteur" class="clair" style="margin-top:8px">Ajouter un personnage</button></div>
+    <div role="group" aria-label="Objets"><p class="nom">Objets</p><div class="puces" id="p-objets"></div></div><div role="group" aria-label="Bruitages"><p class="nom">Bruitages</p><div class="puces" id="p-sons"></div></div><div role="group" aria-label="Effets"><p class="nom">Effets</p><div class="puces" id="p-effets"></div></div>
+    <div class="ligne"><button id="dupli" class="clair">Dupliquer</button><button id="gauche" class="clair">Déplacer avant</button><button id="droite" class="clair">Déplacer après</button><button id="retire" class="clair">Supprimer le plan</button></div>
+  </section>
+  <section class="carte" id="v-persos" hidden>
+    <h2>Les habitants</h2>
+    <label>Habitant<select id="qui"></select></label><div class="champs" id="look"></div>
+    <div class="ligne"><button id="nouveau" class="clair">Créer un habitant</button></div>
+  </section>
+  <section class="carte" id="v-voix" hidden>
+    <h2>La voix</h2>
+    <p>Copie le texte, fais-le lire par ElevenLabs ou enregistre-toi avec le dictaphone, puis importe le fichier. Les plans et les sous-titres se calent tout seuls dessus.</p>
+    <div class="ligne"><button id="copier">Copier le texte</button><span class="note" id="etat-copie"></span></div>
+    <label>Fichier audio (MP3, WAV, M4A)<input id="fichier" type="file" accept="audio/*"></label>
+    <p class="note" id="etat-voix"></p><div class="ligne"><button id="sans-voix" class="clair">Retirer la voix</button></div>
+  </section>
+  <section class="carte" id="v-export" hidden>
+    <h2>Exporter la vidéo</h2>
+    <p>MP4 vertical 720 × 1280, 30 images par seconde, prêt pour TikTok. Garde cette page ouverte pendant la fabrication.</p>
+    <p class="alerte" id="trop" hidden></p>
+    <div class="ligne"><button id="exporter" class="fort">Fabriquer la vidéo</button><button id="stop" class="clair" hidden>Arrêter</button><button id="enregistrer" hidden>Enregistrer la vidéo</button></div>
+    <div class="barre" id="barre" hidden><i></i></div><p class="note" id="etat-export" role="status"></p><video id="film" controls playsinline hidden></video>
+  </section>
+</div>
+</main>
+<script src="lib/three.min.js"></script><script src="lib/mp4-muxer.js"></script><script src="moteur.js"></script><script src="studio.js"></script>
+</body></html>

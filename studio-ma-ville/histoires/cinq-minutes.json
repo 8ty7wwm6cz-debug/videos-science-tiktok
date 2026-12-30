@@ -1,0 +1,1982 @@
+{
+ "titre": "J'arrive dans 5 minutes",
+ "voix": "voix/cinq-minutes.mp3",
+ "duree": 59.68,
+ "debuts": [
+  0,
+  1.1,
+  2.5,
+  3.3,
+  4.5,
+  5.62,
+  6.72,
+  8.0,
+  9.05,
+  10.5,
+  12.15,
+  12.9,
+  13.65,
+  15.15,
+  17.25,
+  18.4,
+  20.45,
+  21.65,
+  23.78,
+  24.26,
+  24.64,
+  25.35,
+  27.4,
+  28.5,
+  30.0,
+  31.4,
+  32.5,
+  33.36,
+  34.3,
+  35.4,
+  36.75,
+  37.98,
+  40.0,
+  40.75,
+  41.72,
+  43.15,
+  43.92,
+  45.05,
+  46.02,
+  47.3,
+  48.15,
+  49.55,
+  50.25,
+  51.42,
+  52.22,
+  53.92,
+  55.48,
+  56.45,
+  58.12
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.0,
+   0.12
+  ],
+  [
+   "ma",
+   0.12,
+   0.26
+  ],
+  [
+   "ville",
+   0.26,
+   0.68
+  ],
+  [
+   "si",
+   0.68,
+   0.8
+  ],
+  [
+   "tu",
+   0.8,
+   0.9
+  ],
+  [
+   "dis",
+   0.9,
+   1.34
+  ],
+  [
+   "J'arrive",
+   1.34,
+   1.54
+  ],
+  [
+   "dans",
+   1.54,
+   1.68
+  ],
+  [
+   "5",
+   1.68,
+   1.92
+  ],
+  [
+   "minutes",
+   1.92,
+   2.54
+  ],
+  [
+   "tu",
+   2.54,
+   2.7
+  ],
+  [
+   "arrives",
+   2.7,
+   3.32
+  ],
+  [
+   "Dans",
+   3.32,
+   3.4
+  ],
+  [
+   "5",
+   3.4,
+   3.7
+  ],
+  [
+   "minutes",
+   3.7,
+   3.9
+  ],
+  [
+   "pile",
+   3.9,
+   4.54
+  ],
+  [
+   "Habillé",
+   4.54,
+   4.9
+  ],
+  [
+   "ou",
+   4.9,
+   5.02
+  ],
+  [
+   "pas",
+   5.02,
+   5.64
+  ],
+  [
+   "Le",
+   5.64,
+   5.72
+  ],
+  [
+   "docteur",
+   5.72,
+   5.98
+  ],
+  [
+   "est",
+   5.98,
+   6.1
+  ],
+  [
+   "arrivé",
+   6.1,
+   6.28
+  ],
+  [
+   "à",
+   6.28,
+   6.44
+  ],
+  [
+   "l'hôpital",
+   6.44,
+   6.72
+  ],
+  [
+   "assis",
+   6.72,
+   7.14
+  ],
+  [
+   "sur",
+   7.14,
+   7.3
+  ],
+  [
+   "ses",
+   7.3,
+   7.42
+  ],
+  [
+   "toilettes",
+   7.42,
+   8.02
+  ],
+  [
+   "Patient",
+   8.02,
+   8.28
+  ],
+  [
+   "suivant!",
+   8.28,
+   9.08
+  ],
+  [
+   "Et",
+   9.08,
+   9.18
+  ],
+  [
+   "ma",
+   9.18,
+   9.28
+  ],
+  [
+   "voisine",
+   9.28,
+   9.78
+  ],
+  [
+   "Mme",
+   9.78,
+   9.94
+  ],
+  [
+   "Biscotte",
+   9.94,
+   10.54
+  ],
+  [
+   "dort",
+   10.54,
+   10.66
+  ],
+  [
+   "avec",
+   10.66,
+   10.88
+  ],
+  [
+   "un",
+   10.88,
+   11.04
+  ],
+  [
+   "casque",
+   11.04,
+   11.42
+  ],
+  [
+   "et",
+   11.42,
+   11.52
+  ],
+  [
+   "une",
+   11.52,
+   11.64
+  ],
+  [
+   "valise",
+   11.64,
+   12.16
+  ],
+  [
+   "Au",
+   12.16,
+   12.34
+  ],
+  [
+   "cas",
+   12.34,
+   12.42
+  ],
+  [
+   "où",
+   12.42,
+   12.92
+  ],
+  [
+   "Mais",
+   12.92,
+   13.04
+  ],
+  [
+   "pourquoi?",
+   13.04,
+   13.68
+  ],
+  [
+   "Parce",
+   13.68,
+   13.84
+  ],
+  [
+   "qu'en",
+   13.84,
+   14.0
+  ],
+  [
+   "1987",
+   14.0,
+   15.1
+  ],
+  [
+   "le",
+   15.16,
+   15.26
+  ],
+  [
+   "maire",
+   15.26,
+   15.46
+  ],
+  [
+   "a",
+   15.46,
+   15.54
+  ],
+  [
+   "attendu",
+   15.54,
+   15.82
+  ],
+  [
+   "son",
+   15.82,
+   15.94
+  ],
+  [
+   "plombier",
+   15.94,
+   16.28
+  ],
+  [
+   "pendant",
+   16.28,
+   16.42
+  ],
+  [
+   "11",
+   16.42,
+   16.88
+  ],
+  [
+   "ans",
+   16.88,
+   17.26
+  ],
+  [
+   "Alors",
+   17.26,
+   17.42
+  ],
+  [
+   "il",
+   17.42,
+   17.58
+  ],
+  [
+   "a",
+   17.58,
+   17.66
+  ],
+  [
+   "voté",
+   17.66,
+   17.86
+  ],
+  [
+   "une",
+   17.86,
+   17.96
+  ],
+  [
+   "loi",
+   17.96,
+   18.42
+  ],
+  [
+   "Ici",
+   18.42,
+   18.98
+  ],
+  [
+   "plus",
+   18.98,
+   19.08
+  ],
+  [
+   "personne",
+   19.08,
+   19.48
+  ],
+  [
+   "n'est",
+   19.48,
+   19.64
+  ],
+  [
+   "en",
+   19.64,
+   19.76
+  ],
+  [
+   "retard",
+   19.76,
+   20.48
+  ],
+  [
+   "Moi",
+   20.48,
+   20.84
+  ],
+  [
+   "je",
+   20.84,
+   20.92
+  ],
+  [
+   "suis",
+   20.92,
+   21.06
+  ],
+  [
+   "livreur",
+   21.06,
+   21.66
+  ],
+  [
+   "Cette",
+   21.66,
+   21.84
+  ],
+  [
+   "phrase",
+   21.84,
+   22.32
+  ],
+  [
+   "je",
+   22.32,
+   22.38
+  ],
+  [
+   "la",
+   22.38,
+   22.46
+  ],
+  [
+   "dis",
+   22.46,
+   22.58
+  ],
+  [
+   "40",
+   22.58,
+   22.86
+  ],
+  [
+   "fois",
+   22.86,
+   23.1
+  ],
+  [
+   "par",
+   23.1,
+   23.26
+  ],
+  [
+   "jour",
+   23.26,
+   23.8
+  ],
+  [
+   "Pouf!",
+   23.8,
+   24.28
+  ],
+  [
+   "Pouf!",
+   24.28,
+   24.66
+  ],
+  [
+   "Pouf!",
+   24.66,
+   25.4
+  ],
+  [
+   "Et",
+   25.4,
+   25.5
+  ],
+  [
+   "ce",
+   25.5,
+   25.64
+  ],
+  [
+   "matin",
+   25.64,
+   26.04
+  ],
+  [
+   "le",
+   26.04,
+   26.18
+  ],
+  [
+   "maire",
+   26.18,
+   26.32
+  ],
+  [
+   "a",
+   26.32,
+   26.42
+  ],
+  [
+   "fait",
+   26.42,
+   26.52
+  ],
+  [
+   "un",
+   26.52,
+   26.6
+  ],
+  [
+   "discours",
+   26.6,
+   26.84
+  ],
+  [
+   "La",
+   26.84,
+   27.46
+  ],
+  [
+   "fin",
+   27.46,
+   27.7
+  ],
+  [
+   "de",
+   27.7,
+   27.86
+  ],
+  [
+   "tous",
+   27.86,
+   28.04
+  ],
+  [
+   "nos",
+   28.04,
+   28.16
+  ],
+  [
+   "problèmes",
+   28.16,
+   28.54
+  ],
+  [
+   "arrive",
+   28.54,
+   28.88
+  ],
+  [
+   "dans",
+   28.88,
+   29.1
+  ],
+  [
+   "5",
+   29.1,
+   29.44
+  ],
+  [
+   "minutes!",
+   29.44,
+   30.06
+  ],
+  [
+   "Tout",
+   30.06,
+   30.3
+  ],
+  [
+   "le",
+   30.3,
+   30.4
+  ],
+  [
+   "monde",
+   30.4,
+   30.54
+  ],
+  [
+   "a",
+   30.54,
+   30.64
+  ],
+  [
+   "applaudi",
+   30.64,
+   31.44
+  ],
+  [
+   "Et",
+   31.44,
+   31.52
+  ],
+  [
+   "puis",
+   31.52,
+   31.66
+  ],
+  [
+   "il",
+   31.66,
+   31.78
+  ],
+  [
+   "a",
+   31.78,
+   31.84
+  ],
+  [
+   "fait",
+   31.84,
+   31.96
+  ],
+  [
+   "nuit",
+   31.96,
+   32.52
+  ],
+  [
+   "À",
+   32.52,
+   32.64
+  ],
+  [
+   "midi",
+   32.64,
+   33.38
+  ],
+  [
+   "Une",
+   33.38,
+   33.48
+  ],
+  [
+   "météorite",
+   33.48,
+   34.32
+  ],
+  [
+   "On",
+   34.32,
+   34.42
+  ],
+  [
+   "a",
+   34.42,
+   34.5
+  ],
+  [
+   "appelé",
+   34.5,
+   34.68
+  ],
+  [
+   "les",
+   34.68,
+   34.8
+  ],
+  [
+   "pompiers",
+   34.8,
+   35.4
+  ],
+  [
+   "On",
+   35.4,
+   35.5
+  ],
+  [
+   "arrive",
+   35.5,
+   35.66
+  ],
+  [
+   "dans",
+   35.66,
+   35.82
+  ],
+  [
+   "5",
+   35.82,
+   36.1
+  ],
+  [
+   "minutes!",
+   36.1,
+   36.8
+  ],
+  [
+   "Elle",
+   36.8,
+   36.92
+  ],
+  [
+   "arrivait",
+   36.92,
+   37.16
+  ],
+  [
+   "dans",
+   37.16,
+   37.3
+  ],
+  [
+   "4",
+   37.3,
+   38.0
+  ],
+  [
+   "Et",
+   38.0,
+   38.12
+  ],
+  [
+   "là",
+   38.12,
+   38.46
+  ],
+  [
+   "mon",
+   38.46,
+   38.56
+  ],
+  [
+   "cerveau",
+   38.56,
+   38.92
+  ],
+  [
+   "de",
+   38.92,
+   39.0
+  ],
+  [
+   "livreur",
+   39.0,
+   39.3
+  ],
+  [
+   "a",
+   39.3,
+   39.42
+  ],
+  [
+   "parlé",
+   39.42,
+   40.02
+  ],
+  [
+   "Éteignez",
+   40.02,
+   40.38
+  ],
+  [
+   "tout!",
+   40.38,
+   40.76
+  ],
+  [
+   "On",
+   40.76,
+   40.88
+  ],
+  [
+   "n'est",
+   40.88,
+   40.98
+  ],
+  [
+   "pas",
+   40.98,
+   41.12
+  ],
+  [
+   "là!",
+   41.12,
+   41.72
+  ],
+  [
+   "La",
+   41.72,
+   41.84
+  ],
+  [
+   "météorite",
+   41.84,
+   42.28
+  ],
+  [
+   "s'est",
+   42.28,
+   42.44
+  ],
+  [
+   "arrêtée",
+   42.44,
+   43.18
+  ],
+  [
+   "Elle",
+   43.18,
+   43.3
+  ],
+  [
+   "a",
+   43.3,
+   43.42
+  ],
+  [
+   "sonné",
+   43.42,
+   43.94
+  ],
+  [
+   "personne",
+   43.94,
+   44.24
+  ],
+  [
+   "n'a",
+   44.24,
+   44.52
+  ],
+  [
+   "bougé",
+   44.52,
+   45.1
+  ],
+  [
+   "Alors",
+   45.1,
+   45.28
+  ],
+  [
+   "elle",
+   45.28,
+   45.44
+  ],
+  [
+   "a",
+   45.44,
+   45.48
+  ],
+  [
+   "laissé",
+   45.48,
+   45.72
+  ],
+  [
+   "un",
+   45.72,
+   45.82
+  ],
+  [
+   "papier",
+   45.82,
+   46.02
+  ],
+  [
+   "et",
+   46.02,
+   46.46
+  ],
+  [
+   "elle",
+   46.46,
+   46.54
+  ],
+  [
+   "est",
+   46.54,
+   46.6
+  ],
+  [
+   "repartie",
+   46.6,
+   47.32
+  ],
+  [
+   "Vous",
+   47.32,
+   47.42
+  ],
+  [
+   "étiez",
+   47.42,
+   47.66
+  ],
+  [
+   "absents",
+   47.66,
+   48.18
+  ],
+  [
+   "votre",
+   48.18,
+   48.34
+  ],
+  [
+   "colis",
+   48.34,
+   48.64
+  ],
+  [
+   "est",
+   48.64,
+   48.76
+  ],
+  [
+   "en",
+   48.76,
+   48.84
+  ],
+  [
+   "point",
+   48.84,
+   49.0
+  ],
+  [
+   "relais",
+   49.0,
+   49.6
+  ],
+  [
+   "Le",
+   49.6,
+   49.76
+  ],
+  [
+   "point",
+   49.76,
+   49.92
+  ],
+  [
+   "relais",
+   49.92,
+   50.28
+  ],
+  [
+   "c'est",
+   50.28,
+   50.44
+  ],
+  [
+   "la",
+   50.44,
+   50.58
+  ],
+  [
+   "ville",
+   50.58,
+   50.68
+  ],
+  [
+   "d'à",
+   50.68,
+   50.82
+  ],
+  [
+   "côté",
+   50.82,
+   51.44
+  ],
+  [
+   "Le",
+   51.44,
+   51.56
+  ],
+  [
+   "maire",
+   51.56,
+   51.72
+  ],
+  [
+   "a",
+   51.72,
+   51.84
+  ],
+  [
+   "dit",
+   51.84,
+   52.24
+  ],
+  [
+   "Vous",
+   52.24,
+   52.36
+  ],
+  [
+   "voyez?",
+   52.36,
+   52.88
+  ],
+  [
+   "Plus",
+   52.88,
+   52.98
+  ],
+  [
+   "aucun",
+   52.98,
+   53.2
+  ],
+  [
+   "problème",
+   53.2,
+   53.96
+  ],
+  [
+   "Et",
+   53.96,
+   54.1
+  ],
+  [
+   "là",
+   54.1,
+   54.38
+  ],
+  [
+   "son",
+   54.38,
+   54.52
+  ],
+  [
+   "téléphone",
+   54.52,
+   54.8
+  ],
+  [
+   "a",
+   54.8,
+   55.02
+  ],
+  [
+   "sonné",
+   55.02,
+   55.52
+  ],
+  [
+   "C'était",
+   55.52,
+   55.72
+  ],
+  [
+   "le",
+   55.72,
+   55.86
+  ],
+  [
+   "plombier",
+   55.86,
+   56.16
+  ],
+  [
+   "J'arrive",
+   56.16,
+   57.16
+  ],
+  [
+   "entre",
+   57.16,
+   57.52
+  ],
+  [
+   "8h",
+   57.52,
+   58.14
+  ],
+  [
+   "et",
+   58.14,
+   58.38
+  ],
+  [
+   "18h",
+   58.38,
+   59.23
+  ]
+ ],
+ "troupe": {
+  "nu": {
+   "nom": "Moi, sous la douche",
+   "peau": "#f0b98d",
+   "cheveux": "#3a2418",
+   "coiffure": "chauve",
+   "chapeau": "serviette",
+   "tenue": "serviette"
+  },
+  "dodo": {
+   "nom": "Mme Biscotte, au lit",
+   "peau": "#f2c5a5",
+   "haut": "#b48be8",
+   "bas": "#b48be8",
+   "cheveux": "#e6e0f0",
+   "coiffure": "chauve",
+   "chapeau": "chantier",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, si tu dis",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "téléphone",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "telephone"
+   ]
+  },
+  {
+   "texte": "« J'arrive dans 5 minutes »,",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "téléphone",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "telephone"
+   ],
+   "gros": "5 MINUTES",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "tu arrives.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "nu",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Dans 5 minutes pile.",
+   "lieu": "restaurant",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "nu",
+     "fait": "tremble",
+     "air": "inquiet",
+     "x": -1.6
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 2.2,
+     "vers": "gauche"
+    }
+   ]
+  },
+  {
+   "texte": "Habillé ou pas.",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "nu",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le docteur est arrivé à l'hôpital",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "assis",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "objets": [
+    "toilettes"
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "assis sur ses toilettes.",
+   "lieu": "hopital",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "assis",
+     "air": "blasé",
+     "vers": "droite"
+    }
+   ],
+   "objets": [
+    "toilettes"
+   ]
+  },
+  {
+   "texte": "« Patient suivant ! »",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "assis",
+     "air": "content",
+     "parle": true
+    }
+   ],
+   "objets": [
+    "toilettes"
+   ]
+  },
+  {
+   "texte": "Et ma voisine, Mme Biscotte,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "content",
+     "z": -1
+    }
+   ]
+  },
+  {
+   "texte": "dort avec un casque et une valise.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "dodo",
+     "fait": "couché",
+     "air": "dort",
+     "z": -1.7
+    }
+   ],
+   "objets": [
+    "valise"
+   ]
+  },
+  {
+   "texte": "Au cas où.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "dodo",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Parce qu'en 1987,",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "1987",
+   "couleur": "blanc",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "le maire a attendu son plombier pendant 11 ans.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "blasé",
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "11 ANS",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Alors il a voté une loi.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Ici, plus personne n'est en retard.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ]
+  },
+  {
+   "texte": "Moi, je suis livreur.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "colis"
+   ]
+  },
+  {
+   "texte": "Cette phrase, je la dis 40 fois par jour.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "téléphone",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "telephone"
+   ],
+   "gros": "x 40",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Pouf !",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "content",
+     "z": 3
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Pouf !",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "choqué",
+     "z": 2
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Pouf !",
+   "lieu": "ecole",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "inquiet",
+     "z": 2
+    }
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Et ce matin, le maire a fait un discours.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "content"
+    },
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "content"
+    }
+   ]
+  },
+  {
+   "texte": "« La fin de tous nos problèmes",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "content"
+    }
+   ]
+  },
+  {
+   "texte": "arrive dans 5 minutes ! »",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "rire"
+    }
+   ],
+   "gros": "5 MINUTES",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Tout le monde a applaudi.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Et puis il a fait nuit.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "temps": "éclipse",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "À midi.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "éclipse",
+   "gros": "12:00",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Une météorite.",
+   "lieu": "place",
+   "plan": "ciel",
+   "acteurs": [],
+   "objets": [
+    "meteorite"
+   ],
+   "temps": "éclipse",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "On a appelé les pompiers.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "téléphone",
+     "air": "choqué"
+    },
+    {
+     "qui": "amie",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "telephone"
+   ],
+   "temps": "éclipse",
+   "sons": [
+    "téléphone"
+   ]
+  },
+  {
+   "texte": "« On arrive dans 5 minutes ! »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "téléphone",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Elle arrivait dans 4.",
+   "lieu": "place",
+   "plan": "ciel",
+   "acteurs": [],
+   "objets": [
+    "meteorite"
+   ],
+   "temps": "éclipse",
+   "gros": "DANS 4",
+   "couleur": "rouge",
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Et là, mon cerveau de livreur a parlé.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "temps": "éclipse",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "« Éteignez tout !",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "temps": "éclipse",
+   "gros": "CHUT !",
+   "couleur": "jaune",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "On n'est pas là ! »",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "se cache",
+     "air": "inquiet",
+     "z": 1.5
+    },
+    {
+     "qui": "moi",
+     "fait": "se cache",
+     "air": "choqué",
+     "z": 1.5
+    },
+    {
+     "qui": "voisine",
+     "fait": "se cache",
+     "air": "inquiet",
+     "z": 1.5
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "La météorite s'est arrêtée.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [],
+   "objets": [
+    "meteorite-arrive"
+   ],
+   "temps": "éclipse",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Elle a sonné,",
+   "lieu": "place",
+   "plan": "ciel",
+   "acteurs": [],
+   "objets": [
+    "meteorite-sonne"
+   ],
+   "temps": "éclipse",
+   "gros": "DING DONG",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "personne n'a bougé.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "se cache",
+     "air": "inquiet",
+     "z": 1.5
+    },
+    {
+     "qui": "moi",
+     "fait": "se cache",
+     "air": "inquiet",
+     "z": 1.5
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "Alors elle a laissé un papier",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "papier-tombe"
+   ],
+   "temps": "éclipse",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "et elle est repartie.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [],
+   "objets": [
+    "meteorite-part"
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "« Vous étiez absents,",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "papier"
+   ]
+  },
+  {
+   "texte": "votre colis est en point relais. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "gros": "POINT RELAIS",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le point relais,",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content",
+     "vers": "dos",
+     "x": -2,
+     "z": 4
+    },
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content",
+     "vers": "dos",
+     "x": 2,
+     "z": 4
+    }
+   ]
+  },
+  {
+   "texte": "c'est la ville d'à côté.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "vers": "dos",
+     "x": -2,
+     "z": 4
+    },
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué",
+     "vers": "dos",
+     "x": 2,
+     "z": 4
+    }
+   ],
+   "effets": [
+    "explosion"
+   ],
+   "sons": [
+    "boum"
+   ],
+   "gros": "BOUM !",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Le maire a dit :",
+   "lieu": "horizon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "blasé"
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "« Vous voyez ? Plus aucun problème. »",
+   "lieu": "horizon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Et là, son téléphone a sonné.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué",
+     "z": 3.4
+    }
+   ],
+   "objets": [
+    "telephone"
+   ],
+   "sons": [
+    "téléphone"
+   ]
+  },
+  {
+   "texte": "C'était le plombier.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "téléphone",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "telephone"
+   ]
+  },
+  {
+   "texte": "« J'arrive, entre 8h",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "téléphone",
+     "air": "clin"
+    }
+   ],
+   "objets": [
+    "telephone"
+   ],
+   "gros": "8H",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "et 18h. »",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "choqué",
+     "z": 3.4
+    }
+   ],
+   "gros": "18H",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  }
+ ]
+}
