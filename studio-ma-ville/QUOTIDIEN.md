@@ -1,11 +1,11 @@
-# Cinq vidéos « Dans ma ville » par jour, toute l'année 2027
+# Cinq vidéos « Dans ma ville » par jour, jusqu'au 30 janvier 2027
 
-Demandes du propriétaire (30 décembre 2026) : 5 nouvelles vidéos par jour (dernière décision, 30 décembre vers 22 h 30), bien espacées, du 1er janvier au 31 décembre 2027, préparées à l'avance, sur le TikTok relié à Zernio (nael.setiey, compte 6b341ce215cb529162dd3805), environ 1 minute et jamais plus, 60 images par seconde.
+Demandes du propriétaire (30 décembre 2026) : 5 nouvelles vidéos par jour, bien espacées, du 1er janvier au 30 janvier 2027 (date de fin décidée le 31 décembre, elle remplace « toute l'année »), préparées à l'avance, sur le TikTok relié à Zernio (nael.setiey, compte 6b341ce215cb529162dd3805), environ 1 minute et jamais plus, 60 images par seconde.
 Règles déjà données pour ses vidéos : voix 1 « Malice » (gratuite), **aucune musique** (décision du propriétaire, 30 décembre au soir : ne plus en proposer, sauf s'il le demande), « Contenu généré par IA. » avant les hashtags, ne rien acheter, ne rien supprimer sans son accord.
 
 Style demandé le 30 décembre (exemple : la ville où le plus grand front est le plus riche) : une règle très visible à l'image et poussée trop loin, le maire est la vedette (il a toujours le plus gros, le plus haut, le pire), il se vexe, son secret ridicule est découvert, retournement, puis une nouvelle règle encore plus bête et une question au spectateur. S'en inspirer sans recopier l'histoire ni les phrases, et sans reprendre la musique d'un autre créateur.
 
-Horaires, heure de Paris, toutes les 4 h 48, à la suite de la dernière vidéo Hugo du 31 décembre à 23 h : **3 h 48, 8 h 36, 13 h 24, 18 h 12, 23 h 00**. Premier créneau : 1er janvier 2027 à 3 h 48 ; dernier : 31 décembre 2027 à 23 h 00. D'abord les 5 vidéos du lendemain, puis, s'il reste du temps, jusqu'à 3 de plus pour prendre de l'avance (au plus 3 jours d'avance). La qualité passe avant l'avance : une vidéo ratée ne se programme pas.
+Horaires, heure de Paris, toutes les 4 h 48, à la suite de la dernière vidéo Hugo du 31 décembre à 23 h : **3 h 48, 8 h 36, 13 h 24, 18 h 12, 23 h 00**. Premier créneau : 1er janvier 2027 à 3 h 48 ; dernier : 30 janvier 2027 à 23 h 00 ; ne rien programmer après. D'abord les 5 vidéos du lendemain, puis, s'il reste du temps, jusqu'à 3 de plus pour prendre de l'avance (au plus 3 jours d'avance). La qualité passe avant l'avance : une vidéo ratée ne se programme pas.
 
 Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seulement « Dans ma ville ». Metricool et PostSyncer, @nal3609 = seulement les vidéos de science, gérées par une autre conversation. Si une vidéo de science est prévue sur Zernio, n'y touche pas et signale-le au propriétaire.
 
