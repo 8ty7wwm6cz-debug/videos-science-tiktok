@@ -3,6 +3,8 @@
   "rue",
   "place",
   "estrade",
+  "parc",
+  "horizon",
   "chambre",
   "restaurant",
   "hopital",
@@ -10,7 +12,9 @@
   "salon",
   "ecole",
   "magasin",
-  "horizon"
+  "boulangerie",
+  "tribunal",
+  "prison"
  ],
  "objets": [
   "toilettes",
