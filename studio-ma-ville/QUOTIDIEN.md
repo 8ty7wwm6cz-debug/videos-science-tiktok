@@ -36,7 +36,13 @@ Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seu
 - payer-en-compliments : on paie en compliments ; « je t'aime », pas la monnaie
 - tout-le-monde-assis : s'asseoir quand la cloche sonne ; le maire dirige depuis les toilettes
 - le-client-est-roi : chaque client devient roi ; la caissière demande le ticket
-- on-vote-pour-tout : on vote pour tout, même sortir de chez soi (écrite, sans voix ni vidéo)
+- on-vote-pour-tout : on vote pour tout, même sortir de chez soi ; « Bon. On vote ? »
+- plus-on-marche : un pas, un euro ; le maire a retrouvé ses clés (histoire du propriétaire, dans l'artefact)
+- grande-moustache : la plus longue moustache commande ; celle du maire est un chat
+- meteo-du-maire : la météo suit l'humeur du maire ; il faut le vexer pour qu'il pleuve
+- tous-en-maire : tout le monde ressemble au maire ; les impôts arrivent
+- mensonge-geant : mentir fait grandir ; le maire vit dans ma poche et ment sur le flan
+- dix-mots : dix mots par jour ; le discours économisé trente ans fait « euh »
 - à éviter aussi : une limite de taille (sujet de la vidéo donnée en exemple)
 
 Contrôle d'une vidéo finie : `bash outils/controle.sh videos/<nom>.mp4 planche.jpg`. Temps à prévoir : environ 25 minutes par vidéo.

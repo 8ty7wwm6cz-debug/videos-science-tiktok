@@ -1,0 +1,570 @@
+{
+ "titre": "La météo dépend du maire",
+ "troupe": {
+  "facteur": {
+   "nom": "La boulangère",
+   "peau": "#e6b088",
+   "haut": "#ffffff",
+   "bas": "#c9782e",
+   "cheveux": "#c9782e",
+   "coiffure": "chignon",
+   "tenue": "robe",
+   "chaussures": "#fff"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, la météo, c'est l'humeur du maire.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "gros": "LE MAIRE",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il sourit, il fait beau.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Il pleure, il pleut.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "pluie",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il boude, il fait nuit.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "14 HEURES",
+   "couleur": "bleu",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Même à deux heures de l'après-midi.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "blasé"
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Personne ne sait.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le docteur a dit : « C'est un rhume. »",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "parle",
+     "air": "clin"
+    }
+   ],
+   "gros": "UN RHUME",
+   "couleur": "vert",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Du coup, à la télé,",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "on ne parle plus des nuages.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "clin",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On dit : « Il a bien dormi. Sortez les maillots. »",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Un jour, il a marché sur une brique de jouet.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "saute",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Pieds nus.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "AÏE",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "On a eu trois tempêtes.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "court",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "temps": "pluie",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Mme Biscotte s'est envolée.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "tremble",
+     "air": "choqué",
+     "x": 0.0,
+     "z": -2.0,
+     "y": 2.4
+    }
+   ],
+   "temps": "pluie",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Une autre fois, il est tombé amoureux.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "De la boulangère.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "facteur",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Quarante-cinq degrés.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "45 °C",
+   "couleur": "rouge",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "En janvier.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "EN JANVIER",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Les baguettes cuisaient toutes seules.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "facteur",
+     "fait": "porte",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "baguette"
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Puis elle a dit : « On reste amis. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "facteur",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "On a ressorti les bateaux.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "temps": "pluie",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Alors, on a tout fait pour lui plaire.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Des câlins. Des gâteaux.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il était tellement heureux",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "qu'il n'a pas plu pendant six mois.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "6 MOIS",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Plus d'eau. Plus de tomates.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il fallait qu'il pleure.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "regarde en haut",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "On a essayé les oignons. Rien.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Un film triste. Il a ri.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "assis",
+     "air": "rire",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Alors, Mme Biscotte s'est approchée.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "marche",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle a dit : « Vous avez grossi. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il pleut depuis mardi.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "temps": "pluie",
+   "gros": "MERCI",
+   "couleur": "vert",
+   "sons": [
+    "applaudissements"
+   ]
+  }
+ ]
+}

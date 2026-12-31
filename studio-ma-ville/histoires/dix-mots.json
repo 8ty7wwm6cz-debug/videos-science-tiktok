@@ -1,0 +1,603 @@
+{
+ "titre": "Dix mots par jour",
+ "troupe": {
+  "marchand": {
+   "nom": "Le marchand de mots",
+   "peau": "#d9a273",
+   "haut": "#3a4055",
+   "bas": "#23273a",
+   "cheveux": "#1c1410",
+   "coiffure": "pics",
+   "tenue": "simple",
+   "moustache": true,
+   "lunettes": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, on a droit à dix mots par jour.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "10 MOTS",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Pas un de plus.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Si tu dépasses, tu passes la nuit au tribunal.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Avec des avocats.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "parle",
+     "air": "content",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Muets.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "MUETS",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le matin, je dis bonjour à ma voisine.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "RESTE : 9",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Elle me demande si ça va.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Je fais juste comme ça.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "danse",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Ça économise.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "gros": "RESTE : 9",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire a raté la fin d'un film.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "assis",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "souvenir",
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Quelqu'un parlait.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "C'était lui.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "LUI",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Au restaurant, on commande avec les mains.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "pointe",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Lina voulait une soupe.",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Elle a eu un cheval.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "UN CHEVAL",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Un soir, ma maison a brûlé.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "sirène"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "J'appelle les pompiers.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "téléphone",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "téléphone"
+   ]
+  },
+  {
+   "texte": "Il me restait un seul mot.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "téléphone",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "RESTE : 1",
+   "couleur": "rouge",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "J'ai dit : « Allô ? »",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "téléphone",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "RESTE : 0",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Du coup, les gens achètent des mots.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "marchand",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Oui », c'est deux euros.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "marchand",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "OUI : 2 €",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "« Je t'aime », c'est une voiture.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "marchand",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "voiture"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Et le maire ?",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Lui, il économise depuis trente ans.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "clin",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "30 ANS",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Pour faire le plus beau discours du monde.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Lundi, toute la ville est venue.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Il est monté sur l'estrade.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "marche",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il a pris le micro.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Cent neuf mille cinq cents mots.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "gros": "109 500 MOTS",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il a ouvert la bouche.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et il a dit : « Euh…",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "euh… euh… euh… »",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On est jeudi.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "IL CONTINUE",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  }
+ ]
+}

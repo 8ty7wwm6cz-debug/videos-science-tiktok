@@ -135,7 +135,9 @@ function perso(p) {
   j.tete.add(doux(1.26, 1.2, 1.26, peau, 0, .62, 0, .16));
   j.face = maille(geos.face ||= new THREE.PlaneGeometry(1.12, 1.12), new THREE.MeshStandardMaterial({ map: visage('content', 0), transparent: true, roughness: .8 }), 0, .6, .636);
   j.face.castShadow = false; j.tete.add(j.face, coiffure(p), chapeau(p.chapeau, p.logo));
-  if (p.moustache) j.tete.add(place(groupe(boule(.17, p.cheveux || '#333', -.16, 0, 0), boule(.17, p.cheveux || '#333', .16, 0, 0), boule(.11, p.cheveux || '#333', -.38, .06, 0), boule(.11, p.cheveux || '#333', .38, .06, 0)), 0, .42, .68));
+  // moustache: true, ou un nombre = sa longueur de chaque côté (1 = largeur du visage, 4 = géante)
+  if (typeof p.moustache === 'number') j.tete.add(place(groupe(Array.from({ length: Math.ceil(p.moustache * 7) }, (_, i) => { const x = .14 + i * .15, q = i / Math.ceil(p.moustache * 7); return [-1, 1].map((c) => boule(.2 * (1 - q * .55), p.cheveux || '#333', c * x, Math.sin(q * 3.4) * -.16 * p.moustache * .5 + q * q * p.moustache * .5, q * .3)); })), 0, .42, .7));
+  else if (p.moustache) j.tete.add(place(groupe(boule(.17, p.cheveux || '#333', -.16, 0, 0), boule(.17, p.cheveux || '#333', .16, 0, 0), boule(.11, p.cheveux || '#333', -.38, .06, 0), boule(.11, p.cheveux || '#333', .38, .06, 0)), 0, .42, .68));
   if (p.lunettes) { const n = '#3a2a55'; j.tete.add(tore(.24, .035, n, -.2, .74, .68), tore(.24, .035, n, .2, .74, .68)); }
   g.userData.j = j; return g;
 }

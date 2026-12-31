@@ -1,0 +1,709 @@
+{
+ "titre": "Tout le monde ressemble au maire",
+ "troupe": {
+  "grandmere": {
+   "nom": "Mme Biscotte en maire",
+   "peau": "#f2c5a5",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#e6e0f0",
+   "coiffure": "bigoudis",
+   "tenue": "maire",
+   "chaussures": "#2a1b14",
+   "chapeau": "maire",
+   "moustache": true,
+   "lunettes": true
+  },
+  "moimaire": {
+   "nom": "Moi, en maire",
+   "peau": "#f0b98d",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "tenue": "maire",
+   "chaussures": "#2a1b14",
+   "chapeau": "maire",
+   "moustache": true
+  },
+  "docmaire": {
+   "nom": "Le docteur en maire",
+   "peau": "#8a5637",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#1c1410",
+   "coiffure": "courte",
+   "tenue": "maire",
+   "chaussures": "#2a1b14",
+   "chapeau": "maire",
+   "moustache": true,
+   "lunettes": true
+  },
+  "linamaire": {
+   "nom": "Lina en maire",
+   "peau": "#c98a5e",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#4a1f1a",
+   "coiffure": "longue",
+   "tenue": "maire",
+   "chaussures": "#2a1b14",
+   "chapeau": "maire",
+   "moustache": true
+  },
+  "bebe": {
+   "nom": "Le bébé en maire",
+   "peau": "#f6cfae",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#e9e4da",
+   "coiffure": "courte",
+   "tenue": "maire",
+   "chaussures": "#2a1b14",
+   "chapeau": "maire",
+   "moustache": true
+  },
+  "femme": {
+   "nom": "La femme du maire",
+   "peau": "#f2c5a5",
+   "haut": "#e0567f",
+   "bas": "#5a55b8",
+   "cheveux": "#c9782e",
+   "coiffure": "chignon",
+   "tenue": "robe",
+   "chaussures": "#fff"
+  },
+  "impots": {
+   "nom": "Le monsieur des impôts",
+   "peau": "#e8b48c",
+   "haut": "#3a4055",
+   "bas": "#23273a",
+   "cheveux": "#26201d",
+   "coiffure": "courte",
+   "tenue": "simple",
+   "lunettes": true
+  },
+  "moinu": {
+   "nom": "Le maire en livreur",
+   "peau": "#f6cfae",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#e9e4da",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "moustache": true,
+   "chaussures": "#e8402a"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, tout le monde doit ressembler au maire.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "docmaire",
+     "fait": "attend",
+     "air": "content",
+     "x": -2.6
+    },
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "rire",
+     "x": 0.0
+    },
+    {
+     "qui": "linamaire",
+     "fait": "attend",
+     "air": "content",
+     "x": 2.6
+    }
+   ],
+   "gros": "OBLIGATOIRE",
+   "couleur": "rouge",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le chapeau. L'écharpe. La moustache.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Même Mme Biscotte.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "grandmere",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Même le bébé de la voisine.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "attend",
+     "air": "content",
+     "taille": 0.55
+    }
+   ],
+   "gros": "3 KILOS",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moimaire",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire a perdu un concours.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le concours du sosie du maire.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Il a fini quatrième.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "4e",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il était vexé.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a dit : « Entraînez-vous tous ! »",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Depuis, c'est le bazar.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "grandmere",
+     "fait": "court",
+     "air": "choqué",
+     "x": -2.4
+    },
+    {
+     "qui": "docmaire",
+     "fait": "court",
+     "air": "choqué",
+     "x": 0.0
+    },
+    {
+     "qui": "moimaire",
+     "fait": "court",
+     "air": "choqué",
+     "x": 2.4
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "À l'école, il y a trente maires dans la classe.",
+   "lieu": "ecole",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "saute",
+     "air": "rire",
+     "x": -2.4,
+     "taille": 0.7
+    },
+    {
+     "qui": "linamaire",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 0.0
+    },
+    {
+     "qui": "docmaire",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 2.4
+    }
+   ],
+   "gros": "30",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Un maire a volé une voiture.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "grandmere",
+     "fait": "court",
+     "air": "rire",
+     "vers": "droite"
+    }
+   ],
+   "objets": [
+    "voiture"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Un maire l'a poursuivi.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docmaire",
+     "fait": "court",
+     "air": "fâché",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Un maire a tout vu.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "linamaire",
+     "fait": "pointe",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il a décrit le voleur.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "linamaire",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un chapeau. Une moustache.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "linamaire",
+     "fait": "parle",
+     "air": "clin",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "UTILE",
+   "couleur": "vert",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Un soir, le vrai maire rentre chez lui.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "marche",
+     "air": "content"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il y avait déjà un maire à table.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docmaire",
+     "fait": "assis",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Sa femme a regardé les deux.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "femme",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Longtemps.",
+   "lieu": "salon",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "femme",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle a gardé l'autre.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "femme",
+     "fait": "salue",
+     "air": "rire",
+     "x": -1.5,
+     "z": 1.0
+    },
+    {
+     "qui": "docmaire",
+     "fait": "salue",
+     "air": "rire",
+     "x": 1.5,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "gros": "L'AUTRE",
+   "couleur": "vert",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Il fait mieux la vaisselle.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docmaire",
+     "fait": "porte",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Puis, un monsieur est arrivé.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "impots",
+     "fait": "marche",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a demandé : « Qui est le maire ?",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "impots",
+     "fait": "parle",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il doit un million aux impôts. »",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "impots",
+     "fait": "lit",
+     "air": "fâché"
+    }
+   ],
+   "gros": "1 000 000 €",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Silence.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "grandmere",
+     "fait": "attend",
+     "air": "choqué",
+     "x": -2.4
+    },
+    {
+     "qui": "moimaire",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0
+    },
+    {
+     "qui": "linamaire",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 2.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Quatre mille maires ont enlevé leur moustache.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "clin",
+     "x": -2.4
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "clin",
+     "x": 0.0
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "clin",
+     "x": 2.4
+    }
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Il n'en restait qu'un.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "1",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le lendemain, nouvelle règle :",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "tout le monde doit ressembler au livreur.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Lui, il a commencé cette nuit.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moinu",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "gros": "BONJOUR",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "titre": "Chaque mensonge te fait grandir",
+ "troupe": {
+  "copine": {
+   "nom": "La petite Zoé",
+   "peau": "#c98a5e",
+   "haut": "#ff7fb0",
+   "bas": "#40356f",
+   "cheveux": "#1c1410",
+   "coiffure": "afro",
+   "tenue": "robe",
+   "chaussures": "#fff"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, quand tu mens, tu grandis.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "« Oui, j'adore ta coiffure. »",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "clin",
+     "x": -1.6
+    },
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "rire",
+     "x": 1.6
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Plus dix centimètres.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": -1.6,
+     "taille": 1.35
+    },
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "rire",
+     "x": 1.6
+    }
+   ],
+   "gros": "+10 CM",
+   "couleur": "rouge",
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "« J'ai lu les conditions d'utilisation. »",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "clin",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Plus deux mètres.",
+   "lieu": "bureau",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4,
+     "taille": 1.25
+    }
+   ],
+   "gros": "+2 M",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Le dentiste a dit : « Ça ne fait pas mal. »",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a traversé le plafond.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "regarde en haut",
+     "air": "choqué",
+     "x": 0.0,
+     "z": -2.0,
+     "taille": 1.6
+    }
+   ],
+   "gros": "OUPS",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire voulait savoir qui avait mangé son flan.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a demandé une loi contre le mensonge.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "lit",
+     "air": "content",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "LA LOI",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Ça a marché.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Trop bien.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "regarde en haut",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Les menteurs, on les voit de loin.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": -3.0,
+     "taille": 1.7
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Le plombier avait dit : « J'arrive dans une heure. »",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "téléphone",
+     "air": "clin",
+     "x": 0.0,
+     "z": -2.0,
+     "taille": 1.6
+    }
+   ],
+   "sons": [
+    "téléphone"
+   ]
+  },
+  {
+   "texte": "Il change les ampoules des lampadaires.",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "pointe",
+     "air": "blasé",
+     "taille": 1.9
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et le maire ?",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le maire, il touche les nuages.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content",
+     "x": 0.0,
+     "z": -2.0,
+     "taille": 3.0
+    },
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "choqué",
+     "x": 4.0,
+     "z": 3.0
+    }
+   ],
+   "gros": "300 MÈTRES",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Chaque lundi, il promet une piscine.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "clin",
+     "x": 0.0,
+     "z": -2.0,
+     "taille": 2.6
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 4.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Chaque lundi, il grandit.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "rire",
+     "x": 0.0,
+     "z": -2.0,
+     "taille": 3.0
+    },
+    {
+     "qui": "amie",
+     "fait": "tremble",
+     "air": "choqué",
+     "x": 4.0,
+     "z": 3.0
+    }
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Un matin, il a marché sur l'école.",
+   "lieu": "ecole",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "copine",
+     "fait": "tremble",
+     "air": "choqué",
+     "taille": 0.7
+    }
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "On était dimanche. Ouf.",
+   "lieu": "ecole",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "copine",
+     "fait": "attend",
+     "air": "content",
+     "taille": 0.7
+    }
+   ],
+   "gros": "OUF",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "On lui a dit : « Pour rapetisser, il faut dire la vérité. »",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": -2.0,
+     "taille": 3.0
+    },
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "inquiet",
+     "x": 4.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a réfléchi trois jours.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "3 JOURS",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Il n'y aura pas de piscine. »",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": -1.0,
+     "z": -2.0,
+     "taille": 1.5
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 2.4,
+     "z": 1.0
+    }
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "« Je ne sais pas ce que je fais. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": -1.0
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.8,
+     "z": 1.0
+    }
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "« Je dors avec une peluche. »",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "choqué",
+     "x": -1.4,
+     "taille": 0.6
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 1.4
+    }
+   ],
+   "gros": "MONSIEUR CANARD",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il ne s'arrêtait plus.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.4,
+     "taille": 0.35
+    },
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "choqué",
+     "x": 1.4
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Il est devenu tout petit.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "choqué",
+     "x": -1.4,
+     "taille": 0.2
+    },
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "inquiet",
+     "x": 1.4
+    }
+   ],
+   "gros": "4 CM",
+   "couleur": "rouge",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il vit dans ma poche.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Hier, j'ai demandé : « Et le flan, c'était qui ? »",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Une petite voix a répondu : « Pas moi. »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "PAS MOI",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "J'ai perdu mon pantalon.",
+   "lieu": "rue",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": -2.0,
+     "taille": 3.0
+    },
+    {
+     "qui": "moi",
+     "fait": "tombe",
+     "air": "choqué",
+     "x": 4.0,
+     "z": 3.0
+    }
+   ],
+   "effets": [
+    "secousse",
+    "pouf"
+   ],
+   "sons": [
+    "boum"
+   ]
+  }
+ ]
+}

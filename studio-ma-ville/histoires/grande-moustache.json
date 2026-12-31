@@ -1,0 +1,658 @@
+{
+ "titre": "La plus longue moustache",
+ "troupe": {
+  "mairem": {
+   "nom": "Le maire, grande moustache",
+   "peau": "#f6cfae",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#f08a3c",
+   "coiffure": "courte",
+   "tenue": "maire",
+   "chaussures": "#2a1b14",
+   "chapeau": "maire",
+   "moustache": 4
+  },
+  "mairenu": {
+   "nom": "Le maire, sans moustache",
+   "peau": "#f6cfae",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#e9e4da",
+   "coiffure": "courte",
+   "tenue": "maire",
+   "chaussures": "#2a1b14",
+   "chapeau": "maire",
+   "moustache": false
+  },
+  "moim": {
+   "nom": "Moi, trois poils",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "chaussures": "#e8402a",
+   "moustache": 0.5
+  },
+  "voisinem": {
+   "nom": "Mme Biscotte à moustache",
+   "peau": "#f2c5a5",
+   "haut": "#b48be8",
+   "bas": "#f2c5a5",
+   "cheveux": "#e6e0f0",
+   "coiffure": "bigoudis",
+   "tenue": "robe",
+   "lunettes": true,
+   "chaussures": "#ff7fb0",
+   "moustache": 2
+  },
+  "policierm": {
+   "nom": "Le policier à moustache",
+   "peau": "#7a4a30",
+   "haut": "#27408f",
+   "bas": "#1a2b5e",
+   "cheveux": "#1c1410",
+   "coiffure": "chauve",
+   "chapeau": "police",
+   "tenue": "uniforme",
+   "chaussures": "#15182a",
+   "moustache": 1.4
+  },
+  "bebe": {
+   "nom": "Le bébé à moustache",
+   "peau": "#f3c29b",
+   "haut": "#8fd3ff",
+   "bas": "#8fd3ff",
+   "cheveux": "#7a4a2a",
+   "coiffure": "chauve",
+   "tenue": "simple",
+   "moustache": 2.6
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, plus ta moustache est longue,",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policierm",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "plus tu commandes.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policierm",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "gros": "CHEF",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai trois poils.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "gros": "3 POILS",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors je porte les courses de tout le monde.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "porte",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Même celles de Mme Biscotte.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisinem",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Elle, sa moustache fait un mètre.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisinem",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "gros": "1 MÈTRE",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Elle est chef de la police.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisinem",
+     "fait": "parle",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Mais le plus grand chef,",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "c'est le maire.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "gros": "LE MAIRE",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Sa moustache a sa propre place de parking.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "clin",
+     "x": -1.6
+    }
+   ],
+   "panneau": "RÉSERVÉ",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Quand il tourne la tête,",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "danse",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "trois personnes tombent.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "tombe",
+     "air": "choqué",
+     "x": -2.4
+    },
+    {
+     "qui": "policierm",
+     "fait": "tombe",
+     "air": "choqué",
+     "x": 0.0
+    },
+    {
+     "qui": "amie",
+     "fait": "tombe",
+     "air": "choqué",
+     "x": 2.4
+    }
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un jour, quelqu'un lui a dit :",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "pointe",
+     "air": "rire"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Jolie, votre petite moustache. »",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Petite.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "PETITE ?",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Il a pleuré pendant un an.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "couché",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Et il est revenu comme ça.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Un matin, un bébé est né.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Avec une moustache.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "assis",
+     "air": "content",
+     "taille": 0.6
+    }
+   ],
+   "gros": "NÉ CE MATIN",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a été nommé ministre.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "salue",
+     "air": "rire",
+     "taille": 0.6
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le maire était jaloux.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a crié : « La mienne est plus longue ! »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Et là, sa moustache a bougé.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Toute seule.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "TOUTE SEULE",
+   "couleur": "rouge",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle a dit : « Miaou. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "saute",
+     "air": "choqué"
+    }
+   ],
+   "gros": "MIAOU",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "C'était son chat.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il dormait là depuis deux ans.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "gros": "2 ANS",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "En dessous, il n'y avait rien.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "ZÉRO POIL",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Le maire a perdu son travail.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "porte",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "pluie",
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Maintenant, c'est lui qui porte mes courses.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "porte",
+     "air": "blasé",
+     "x": -1.6
+    },
+    {
+     "qui": "moim",
+     "fait": "pointe",
+     "air": "rire",
+     "x": 1.6
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et le nouveau maire, c'est le chat.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "gros": "LE CHAT",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Première loi :",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policierm",
+     "fait": "lit",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "la sieste est obligatoire.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "gros": "20 HEURES PAR JOUR",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  }
+ ]
+}

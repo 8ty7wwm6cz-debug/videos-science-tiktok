@@ -1,0 +1,41 @@
+# La plus longue moustache
+!mairem {"nom":"Le maire, grande moustache","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","tenue":"maire","chaussures":"#2a1b14","cheveux":"#f08a3c","chapeau":"maire","moustache":4}
+!mairenu {"nom":"Le maire, sans moustache","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","tenue":"maire","chaussures":"#2a1b14","chapeau":"maire","moustache":false}
+!moim {"nom":"Moi, trois poils","peau":"#f0b98d","haut":"#ffb51f","bas":"#2f5d9b","cheveux":"#3a2418","coiffure":"courte","chapeau":"casquette","tenue":"livreur","chaussures":"#e8402a","moustache":0.5}
+!voisinem {"nom":"Mme Biscotte à moustache","peau":"#f2c5a5","haut":"#b48be8","bas":"#f2c5a5","cheveux":"#e6e0f0","coiffure":"bigoudis","tenue":"robe","lunettes":true,"chaussures":"#ff7fb0","moustache":2}
+!policierm {"nom":"Le policier à moustache","peau":"#7a4a30","haut":"#27408f","bas":"#1a2b5e","cheveux":"#1c1410","coiffure":"chauve","chapeau":"police","tenue":"uniforme","chaussures":"#15182a","moustache":1.4}
+!bebe {"nom":"Le bébé à moustache","peau":"#f3c29b","haut":"#8fd3ff","bas":"#8fd3ff","cheveux":"#7a4a2a","coiffure":"chauve","tenue":"simple","moustache":2.6}
+Dans ma ville, plus ta moustache est longue, | place, moyen | policierm:attend:content | s=ding
+plus tu commandes. | place, serré | policierm:attend:clin | g=CHEF/jaune s=boum
+Moi, j'ai trois poils. | rue, serré | moim:attend:blasé | g=3 POILS/rouge s=raté
+Alors je porte les courses de tout le monde. | rue, moyen | moim:porte:inquiet | o=colis s=pop
+Même celles de Mme Biscotte. | magasin, moyen | voisinem:pointe:fâché | s=whoosh
+Elle, sa moustache fait un mètre. | magasin, serré | voisinem:attend:clin | g=1 MÈTRE/vert s=ding
+Elle est chef de la police. | bureau, moyen | voisinem:parle:fâché@0,3.4 | s=sirène
+Mais le plus grand chef, | place, large | foule:regarde en haut:choqué | s=suspense
+c'est le maire. | place, moyen | mairem:attend:content | g=LE MAIRE/jaune s=applaudissements
+Sa moustache a sa propre place de parking. | rue, large | mairem:attend:clin@-1.6 | p=RÉSERVÉ s=ding
+Quand il tourne la tête, | place, moyen | mairem:danse:content | s=whoosh
+trois personnes tombent. | place, large | moim:tombe:choqué@-2.4 ; policierm:tombe:choqué@0 ; amie:tombe:choqué@2.4 | e=secousse s=boum
+Mais pourquoi ? | rue, contre-plongée | moim:attend:blasé | s=pop
+Un jour, quelqu'un lui a dit : | estrade, moyen, souvenir | amie:pointe:rire | s=pop
+« Jolie, votre petite moustache. » | estrade, serré, souvenir | maire:attend:fâché | s=suspense
+Petite. | estrade, contre-plongée, souvenir | maire:tremble:fâché | g=PETITE ?/rouge s=boum e=secousse
+Il a pleuré pendant un an. | chambre, moyen, souvenir | maire:couché:inquiet | s=raté
+Et il est revenu comme ça. | place, contre-plongée | mairem:attend:fâché | e=pouf s=pouf
+Un matin, un bébé est né. | hopital, moyen | docteur:crie:choqué | s=ding
+Avec une moustache. | hopital, moyen | bebe:assis:content*0.6 | g=NÉ CE MATIN/jaune s=suspense
+Il a été nommé ministre. | estrade, moyen | bebe:salue:rire*0.6 | s=applaudissements
+Le maire était jaloux. | bureau, serré | mairem:attend:fâché@0,3.4 | s=suspense
+Il a crié : « La mienne est plus longue ! » | place, moyen | mairem:crie:fâché | e=secousse s=boum
+Et là, sa moustache a bougé. | place, serré | mairem:tremble:inquiet | s=suspense
+Toute seule. | place, contre-plongée | mairem:attend:choqué | g=TOUTE SEULE/rouge s=pop
+Elle a dit : « Miaou. » | place, moyen | mairem:saute:choqué | g=MIAOU/jaune s=raté
+C'était son chat. | place, moyen |  | o=chat s=ding
+Il dormait là depuis deux ans. | place, serré |  | o=chat g=2 ANS/jaune s=pop
+En dessous, il n'y avait rien. | place, serré | mairenu:attend:choqué | g=ZÉRO POIL/rouge s=boum
+Le maire a perdu son travail. | rue, moyen, pluie | mairenu:porte:inquiet | o=colis s=raté
+Maintenant, c'est lui qui porte mes courses. | rue, large | mairenu:porte:blasé@-1.6 ; moim:pointe:rire@1.6 | o=colis s=pop
+Et le nouveau maire, c'est le chat. | estrade, moyen |  | o=chat g=LE CHAT/jaune s=applaudissements
+Première loi : | bureau, serré | policierm:lit:inquiet@0,3.4 | s=suspense
+la sieste est obligatoire. | rue, large | moim:couché:dort | g=20 HEURES PAR JOUR/vert s=ding
