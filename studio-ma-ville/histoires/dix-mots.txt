@@ -29,8 +29,8 @@ Pour faire le plus beau discours du monde. | estrade, contre-plongée | maire:sa
 Lundi, toute la ville est venue. | place, large | foule:saute:rire | s=applaudissements
 Il est monté sur l'estrade. | estrade, large | maire:marche:content | s=ding
 Il a pris le micro. | estrade, moyen | maire:attend:content | o=micro s=suspense
-Cent neuf mille cinq cents mots. | estrade, serré | maire:attend:clin | o=micro g=109 500 MOTS/jaune s=ding
+Cent mille mots. | estrade, serré | maire:attend:clin | o=micro g=100 000 MOTS/jaune s=ding
 Il a ouvert la bouche. | estrade, contre-plongée | maire:parle:content | o=micro s=suspense
-Et il a dit : « Euh… | estrade, serré | maire:parle:inquiet | o=micro s=raté
-euh… euh… euh… » | estrade, serré | maire:parle:choqué | o=micro s=pop
+Et il a dit : « Euh. » | estrade, serré | maire:parle:inquiet | o=micro s=raté
+Depuis, il cherche la suite. | estrade, serré | maire:parle:choqué | o=micro s=pop
 On est jeudi. | place, large, nuit | foule:couché:dort | g=IL CONTINUE/rouge s=boum

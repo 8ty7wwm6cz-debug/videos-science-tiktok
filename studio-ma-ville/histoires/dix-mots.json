@@ -508,7 +508,7 @@
    ]
   },
   {
-   "texte": "Cent neuf mille cinq cents mots.",
+   "texte": "Cent mille mots.",
    "lieu": "estrade",
    "plan": "serré",
    "acteurs": [
@@ -521,7 +521,7 @@
    "objets": [
     "micro"
    ],
-   "gros": "109 500 MOTS",
+   "gros": "100 000 MOTS",
    "couleur": "jaune",
    "sons": [
     "ding"
@@ -546,7 +546,7 @@
    ]
   },
   {
-   "texte": "Et il a dit : « Euh…",
+   "texte": "Et il a dit : « Euh. »",
    "lieu": "estrade",
    "plan": "serré",
    "acteurs": [
@@ -564,7 +564,7 @@
    ]
   },
   {
-   "texte": "euh… euh… euh… »",
+   "texte": "Depuis, il cherche la suite.",
    "lieu": "estrade",
    "plan": "serré",
    "acteurs": [
