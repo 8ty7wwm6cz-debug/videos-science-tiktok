@@ -48,3 +48,12 @@ Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seu
 - à éviter aussi : une limite de taille (sujet de la vidéo donnée en exemple)
 
 Contrôle d'une vidéo finie : `bash outils/controle.sh videos/<nom>.mp4 planche.jpg`. Temps à prévoir : environ 25 minutes par vidéo.
+
+## Lumière de la ville (Blender)
+
+`lumiere/` contient la lumière calculée par Blender (Cycles) pour chaque point de la ville et des pièces : ciel, rebonds du soleil, lampes. Le moteur la charge tout seul ; `rendu.js` l'attend avant de commencer.
+Si `ville.js` change (formes, ordre, subdivision), il faut la refaire, sinon les lieux modifiés perdent leur lumière ou en reçoivent une fausse :
+1. `node outils/cuisson.js DOSSIER` (ne pas couper sa sortie avec `head`)
+2. `python outils/cuisson.py DOSSIER 48 ville chambre restaurant hopital bureau salon ecole magasin boulangerie tribunal prison` avec un Python où `pip install bpy` est fait (environ 20 minutes)
+3. `python outils/cuisson-range.py DOSSIER ville chambre …` (mêmes noms)
+L'artifact « Dans ma ville » utilise les mêmes fichiers : republier `moteur.js`, `ville.js` et `lumiere/` ensemble.

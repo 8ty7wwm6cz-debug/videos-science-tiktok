@@ -126,7 +126,7 @@ async function exporte() {
   arrete(); await document.fonts.load('800 60px Poppins'); const barre = $('barre').firstElementChild, etat = (m) => { $('etat-export').textContent = m; }; stop = false; occupe = true; $('exporter').disabled = true; $('stop').hidden = $('barre').hidden = false; $('enregistrer').hidden = $('film').hidden = true; film = null; const debut = performance.now();
   const avance = (q) => { barre.style.width = q * 100 + '%'; const s = (performance.now() - debut) / 1000; etat(`${Math.round(q * 100)} %${q > .04 ? `, encore ${Math.max(1, Math.round(s / q - s))} s environ` : ''}`); };
   try {
-    const mix = await V.mixe(moteur, voix, 48000); let cfg = null;
+    await V.pret; const mix = await V.mixe(moteur, voix, 48000); let cfg = null;
     if (window.VideoEncoder) for (const codec of ['avc1.640028', 'avc1.4d0028', 'avc1.42e028', 'avc1.42001f']) { const c = { codec, width: 720, height: 1280, bitrate: 8e6, framerate: IPS }; if ((await VideoEncoder.isConfigSupported(c).catch(() => ({}))).supported) { cfg = c; break; } }
     let ac = null; if (window.AudioEncoder) for (const [codec, nom] of [['mp4a.40.2', 'aac'], ['opus', 'opus']]) { const c = { codec, sampleRate: 48000, numberOfChannels: 2, bitrate: 128000 }; if ((await AudioEncoder.isConfigSupported(c).catch(() => ({}))).supported) { ac = { c, nom }; break; } }
     film = cfg && ac ? await parImages(mix, cfg, ac, avance) : await enDirect(mix, avance);

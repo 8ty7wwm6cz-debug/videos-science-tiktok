@@ -2,7 +2,8 @@
 // Tout est du volume. Les histoires se jouent à des « repères » : un endroit de la ville et une direction de regard.
 // 1 mètre = 3 unités (un personnage mesure 5,2 unités).
 window.MaVilleDecor = (K) => {
-const { C, mat, lueur, maille, boite, cyl, boule, tore, doux, groupe, place, toile, enseigne, hasard } = K;
+const { C, mat, lueur, maille, boite, cyl, tore, doux, groupe, place, toile, enseigne, hasard } = K;
+const billes = {}, boule = (r, c, x, y, z) => r < .5 ? maille(billes[r] ||= new THREE.SphereGeometry(r, 11, 7), typeof c === 'string' ? mat(c) : c, x, y, z) : K.boule(r, c, x, y, z);
 const PI = Math.PI;
 
 /* ---------- Matières ---------- */
@@ -28,11 +29,12 @@ const DESSINS = {
   buis: null,
 };
 const TAILLE = { asphalte: 20, dalles: 12, paves: 15, enduit: 24, brique: 9, tuiles: 9, ardoise: 9, herbe: 22, feuilles: 0, bois: 12, damier: 12, crepi: 26, facade: 40 };
+const RELIEF = { asphalte: .05, dalles: .09, paves: .14, enduit: .05, brique: .12, tuiles: .22, ardoise: .12, herbe: .12, feuilles: .2, bois: .05, damier: .02, crepi: .03, facade: 0 }, RUGUEUX = { bois: .55, damier: .3, dalles: .8, paves: .82, ardoise: .6, tuiles: .8 };
 const cartes = {}, mt = {};
 function T(nom, c = '#ffffff', o = {}) {
   const k = nom + c + JSON.stringify(o); if (mt[k]) return mt[k];
   if (!cartes[nom]) { const t = cartes[nom] = toile(512, 512, (g, W, H) => DESSINS[nom](g, W, H, alea(nom.length * 7 + nom.charCodeAt(0)))); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; if (nom === 'feuilles') t.repeat.set(3, 2); }
-  const m = mt[k] = new THREE.MeshStandardMaterial({ map: cartes[nom], color: C(c), roughness: .92, ...o }); m.userData.tuile = TAILLE[nom]; return m;
+  const m = mt[k] = new THREE.MeshStandardMaterial({ map: cartes[nom], bumpMap: cartes[nom], bumpScale: RELIEF[nom] ?? .05, color: C(c), roughness: RUGUEUX[nom] ?? .92, ...o }); m.userData.tuile = TAILLE[nom]; return m;
 }
 const vitre = new THREE.MeshStandardMaterial({ color: C('#4b6880'), roughness: .06, metalness: .55, emissive: C('#ffbf5a'), emissiveIntensity: 0 });
 const vitre2 = new THREE.MeshStandardMaterial({ color: C('#3b5266'), roughness: .06, metalness: .6 });
@@ -44,7 +46,26 @@ const eau = new THREE.MeshStandardMaterial({ color: C('#3d93ad'), roughness: .05
 const incline = (o, x = 0, y = 0, z = 0) => { o.rotation.set(x, y, z); return o; };
 
 /* ---------- Fusion : un seul maillage par matière et par quartier ---------- */
-function fusionne(g, cellule = 70) {
+// Découpe les grands triangles pour que la lumière calculée par Blender ait assez de points (plus fin près des scènes)
+function decoupe(s, pas, zones) {
+  const { p, n, u } = s, mil = new Map(), i2 = [], N = 4e6, zs = zones || [];
+  const long = (a, b) => { const x = p[a * 3], y = p[a * 3 + 1], z = p[a * 3 + 2], dx = p[b * 3] - x, dy = p[b * 3 + 1] - y, dz = p[b * 3 + 2] - z, l = Math.sqrt(dx * dx + dy * dy + dz * dz); if (l < pas || !zones) return l / pas; let d = 1e9; const q = dx * dx + dz * dz || 1; for (const [X, Z] of zs) { const k = Math.max(0, Math.min(1, ((X - x) * dx + (Z - z) * dz) / q)); d = Math.min(d, Math.hypot(x + dx * k - X, z + dz * k - Z)); } return l / (pas * (1 + Math.max(0, d - 26) / 10)); };
+  const milieu = (a, b) => { const k = Math.min(a, b) * N + Math.max(a, b); let m = mil.get(k); if (m === undefined) { m = p.length / 3; for (let j = 0; j < 3; j++) p.push((p[a * 3 + j] + p[b * 3 + j]) / 2); const x = n[a * 3] + n[b * 3], y = n[a * 3 + 1] + n[b * 3 + 1], z = n[a * 3 + 2] + n[b * 3 + 2], l = Math.hypot(x, y, z) || 1; n.push(x / l, y / l, z / l); u.push((u[a * 2] + u[b * 2]) / 2, (u[a * 2 + 1] + u[b * 2 + 1]) / 2); mil.set(k, m); } return m; };
+  const pile = []; for (let i = 0; i < s.i.length; i += 3) { pile.push([s.i[i], s.i[i + 1], s.i[i + 2]]); while (pile.length) { const [a, b, c] = pile.pop(), x = long(a, b), y = long(b, c), z = long(c, a); if (Math.max(x, y, z) < 1.013) i2.push(a, b, c); else if (x >= y && x >= z) { const m = milieu(a, b); pile.push([a, m, c], [m, b, c]); } else if (y >= z) { const m = milieu(b, c); pile.push([b, m, a], [m, c, a]); } else { const m = milieu(c, a); pile.push([c, m, b], [m, a, b]); } } }
+  s.i = i2;
+}
+// Lumière cuite dans Blender : rebonds du soleil (rvb) + ciel (a) + lampes, lue à chaque sommet
+const LUM = { ciel: { value: C('#cfe0f2') }, soleil: { value: C('#ffffff') }, lampes: { value: C('#000000') } }, cuites = new Map();
+function cuite(m) {
+  let c = cuites.get(m); if (c) return c; c = m.userData.tuile || [vitre, vitre2, lampe, interne, eau].includes(m) ? m : m.clone(); cuites.set(m, c); cuites.set(c, c);
+  c.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, { uCiel: LUM.ciel, uSoleil: LUM.soleil, uLampes: LUM.lampes });
+    sh.vertexShader = 'attribute vec4 cuit; attribute float cuitL; varying vec4 vCuit; varying float vLampe;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvCuit = cuit * cuit; vLampe = cuitL * cuitL;');
+    sh.fragmentShader = 'uniform vec3 uCiel, uSoleil, uLampes; varying vec4 vCuit; varying float vLampe;\n' + sh.fragmentShader.replace('#include <lights_fragment_maps>', 'irradiance = 3.14159 * (uCiel * vCuit.a + uSoleil * vCuit.rgb + uLampes * vLampe);\n#include <lights_fragment_maps>\niblIrradiance = vec3(0.); radiance *= .25 + .75 * vCuit.a;');
+  };
+  return c;
+}
+function fusionne(g, cellule = 70, fin = null) {
   g.updateMatrixWorld(true); const sacs = new Map(), garde = [], v = new THREE.Vector3(), n = new THREE.Vector3(), nm = new THREE.Matrix3(), c = new THREE.Vector3();
   g.traverse((o) => {
     if (!o.isMesh) return; if (o.userData.libre) { garde.push(o); return; }
@@ -59,7 +80,7 @@ function fusionne(g, cellule = 70) {
     const inv = o.matrixWorld.determinant() < 0, I = geo.index, q = I ? I.count : P.count; for (let i = 0; i < q; i += 3) { const a = I ? I.getX(i) : i, d = I ? I.getX(i + 1) : i + 1, e = I ? I.getX(i + 2) : i + 2; inv ? s.i.push(b + a, b + e, b + d) : s.i.push(b + a, b + d, b + e); }
   });
   const r = new THREE.Group();
-  for (const s of sacs.values()) { const q = new THREE.BufferGeometry(); q.setAttribute('position', new THREE.Float32BufferAttribute(s.p, 3)); q.setAttribute('normal', new THREE.Float32BufferAttribute(s.n, 3)); q.setAttribute('uv', new THREE.Float32BufferAttribute(s.u, 2)); q.setIndex(s.i); q.computeBoundingSphere(); const m = new THREE.Mesh(q, s.m); m.castShadow = s.ombre && !s.m.transparent; m.receiveShadow = true; if (s.m.transparent) m.renderOrder = 2; r.add(m); }
+  for (const s of sacs.values()) { if (fin) { if (!s.m.transparent) decoupe(s, fin.pas, fin.zones); s.m = cuite(s.m); } const q = new THREE.BufferGeometry(); q.setAttribute('position', new THREE.Float32BufferAttribute(s.p, 3)); q.setAttribute('normal', new THREE.Float32BufferAttribute(s.n, 3)); q.setAttribute('uv', new THREE.Float32BufferAttribute(s.u, 2)); q.setIndex(s.i); q.computeBoundingSphere(); const m = new THREE.Mesh(q, s.m); m.castShadow = s.ombre && !s.m.transparent; m.receiveShadow = true; if (s.m.transparent) m.renderOrder = 2; r.add(m); }
   for (const o of garde) { o.matrixWorld.decompose(o.position, o.quaternion, o.scale); r.add(o); }
   return r;
 }
@@ -131,10 +152,12 @@ function mairie() {
 function eglise() { const p = T('dalles', '#ddd0b6'), t = T('ardoise', '#5d6b7f'); const c = maille(new THREE.ConeGeometry(9.5, 30, 4), t, 0, 73, 0); c.rotation.y = PI / 4; return groupe(boite(12, 58, 12, p, 0, 29, 0), c, boite(18, 26, 40, p, 0, 13, -24), incline(boite(14, .8, 41, t, -5, 30, -24), 0, 0, .8), incline(boite(14, .8, 41, t, 5, 30, -24), 0, 0, -.8), [-1, 0, 1].map((i) => boite(2, 7, .5, vitre2, i * 3, 48, 6)), incline(cyl(2.6, 2.6, .4, '#fff', 0, 39, 6.1, 28), PI / 2), boite(4.4, 9, .5, '#5b3a22', 0, 4.5, 6)); }
 
 /* ---------- Rue ---------- */
-const ico = [0, 1, 2, 3].map((k) => { const g = new THREE.IcosahedronGeometry(1, 2), p = g.attributes.position, v = new THREE.Vector3(); for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); v.multiplyScalar(1 + .16 * Math.sin(v.x * 7 + k) * Math.sin(v.y * 6 + k * 2) + .1 * Math.sin(v.z * 11 + k)); p.setXYZ(i, v.x, v.y, v.z); } const n = g.attributes.normal; for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).normalize(); n.setXYZ(i, v.x, v.y, v.z); } return g; });
+// Soude les sommets identiques : six fois moins de points pour les feuillages
+function soude(g) { const P = g.attributes.position, N = g.attributes.normal, vu = new Map(), p = [], n = [], u = [], i = []; for (let k = 0; k < P.count; k++) { const c = [P.getX(k), P.getY(k), P.getZ(k)], q = c.map((v) => Math.round(v * 1e4)).join(); let m = vu.get(q); if (m === undefined) { m = p.length / 3; vu.set(q, m); p.push(...c); n.push(N.getX(k), N.getY(k), N.getZ(k)); u.push(Math.atan2(c[2], c[0]) / 6.2832 + .5, c[1] / 2.4 + .5); } i.push(m); } const r = new THREE.BufferGeometry(); r.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); r.setAttribute('normal', new THREE.Float32BufferAttribute(n, 3)); r.setAttribute('uv', new THREE.Float32BufferAttribute(u, 2)); r.setIndex(i); return r; }
+const ico = [0, 1, 2, 3].map((k) => { const g = new THREE.IcosahedronGeometry(1, 2), p = g.attributes.position, v = new THREE.Vector3(); for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); v.multiplyScalar(1 + .16 * Math.sin(v.x * 7 + k) * Math.sin(v.y * 6 + k * 2) + .1 * Math.sin(v.z * 11 + k)); p.setXYZ(i, v.x, v.y, v.z); } const n = g.attributes.normal; for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).normalize(); n.setXYZ(i, v.x, v.y, v.z); } return soude(g); });
 function arbre(n = 1, h = 1) {
   const g = groupe(cyl(.42, .72, 9, '#6e5138', 0, 4.5, 0, 9)); for (const a of [0, 2.1, 4.2]) g.add(incline(cyl(.2, .34, 5, '#6e5138', Math.cos(a) * 1.3, 9.4, Math.sin(a) * 1.3, 7), Math.sin(a) * .5, 0, -Math.cos(a) * .5));
-  const c = ['#5f9c45', '#74ad4e', '#4f8a3f']; for (let i = 0; i < 13; i++) { const a = i * 2.4 + n, r = i ? 3.1 * Math.sqrt(hasard(i + n)) + .7 : 0, o = maille(ico[i % 4], T('feuilles', c[(i + Math.round(n)) % 3]), Math.cos(a) * r, 11.2 + hasard(i * 3 + n) * 5.4, Math.sin(a) * r); o.scale.setScalar(2 + hasard(i + n * 2) * 1.1); o.rotation.y = i; g.add(o); }
+  const c = ['#5f9c45', '#74ad4e', '#4f8a3f']; for (let i = 0; i < 13; i++) { const a = i * 2.4 + n, r = i ? 3.1 * Math.sqrt(hasard(i + n)) + .7 : 0, o = maille(ico[i % 4], T('feuilles', c[(i + Math.round(n)) % 3] || '#6ba548'), Math.cos(a) * r, 11.2 + hasard(i * 3 + n) * 5.4, Math.sin(a) * r); o.scale.setScalar(2 + hasard(i + n * 2) * 1.1); o.rotation.y = i; g.add(o); }
   g.scale.setScalar(h); return g;
 }
 const buisson = (n = 1) => groupe([0, 1, 2, 3].map((i) => { const o = maille(ico[i], T('feuilles', i % 2 ? '#5c9a45' : '#6aa84c'), (i - 1.5) * 1.3, 1.1 + hasard(i + n) * .4, hasard(i + n * 3) * .8); o.scale.setScalar(1.2 + hasard(i + n) * .5); return o; }));
@@ -205,7 +228,7 @@ function ville() {
   for (let i = 0; i < 44; i++) { const x = 66 + hasard(i) * 104, z = 100 + hasard(i + 60) * 92; if (Math.hypot(x - 122, z - 116) > 21 && Math.abs(x - 92) > 6 && Math.abs(z - 138) > 5) si(() => i % 3 ? arbre(i, .85 + hasard(i + 3) * .4) : buisson(i), x, z, i, i % 3 ? 5 : 2); }
   for (const z of [118, 126]) pose(banc(), 98, z, -PI / 2, .1); for (const [x, z] of [[86, 110], [98, 142]]) pose(lampadaire(), x, z);
   pose(groupe([-3, 3].map((x) => [incline(cyl(.16, .16, 9, '#d8362a', x, 4.2, 1.4, 8), -.32), incline(cyl(.16, .16, 9, '#d8362a', x, 4.2, -1.4, 8), .32)]), incline(cyl(.16, .16, 6.4, '#d8362a', 0, 8.4, 0, 8), 0, 0, PI / 2), [-1.4, 1.4].map((x) => [boite(1.6, .2, .8, '#2f68b5', x, 2, 0), boite(.06, 6.4, .06, metal, x - .7, 5.2, 0), boite(.06, 6.4, .06, metal, x + .7, 5.2, 0)])), 74, 132, .5);
-  const r = fusionne(g);
+  const r = fusionne(g, 70, { pas: 2.83, zones: occupes.map((o) => o.m) }); r.userData.cuit = 'ville';
   // Ce qui bouge : voitures qui roulent
   r.userData.roule = [0, 1, 2, 3].map((i) => { const v = fusionne(voiture(PEINTURES[i * 2 % 7]), 1e6); v.userData.i = i; r.add(v); return v; });
   return r;
@@ -231,7 +254,7 @@ const tableR = (c, k = 1) => groupe(cyl(2.2, 2.2, .22, c, 0, 2.9, 0, 32), cyl(.2
 const lit = (c) => groupe(doux(5.4, 1.1, 8.4, '#8a5a34', 0, .75, 0, .1), doux(5.1, .8, 8, '#fdfbf4', 0, 1.5, 0, .22), doux(5.3, .9, 5.4, c, 0, 1.6, 1.3, .24), doux(5.6, 4.6, .5, '#8a5a34', 0, 2.3, -4.2, .12), [-1.25, 1.25].map((x) => doux(2.1, .7, 1.4, '#fff', x, 2.1, -3, .24)));
 function piece(mur, bas, solM, plaf, ...objets) {
   const m = T('crepi', mur), b = mat(bas), g = groupe(plat(24, 32, solM, 0, 0, 7), boite(24, 17, .5, m, 0, 8.5, -9.2), boite(.5, 17, 32, m, -12, 8.5, 7), boite(.5, 17, 32, m, 12, 8.5, 7), boite(24, .5, 32, T('crepi', plaf), 0, 17, 7), boite(24, 3.4, .3, b, 0, 1.7, -8.9), boite(.3, 3.4, 32, b, -11.7, 1.7, 7), boite(.3, 3.4, 32, b, 11.7, 1.7, 7), boite(24, .25, .5, '#f7f4ec', 0, 3.5, -8.85), boite(.5, .25, 32, '#f7f4ec', -11.65, 3.5, 7), boite(.5, .25, 32, '#f7f4ec', 11.65, 3.5, 7), boite(24, .5, .5, '#f7f4ec', 0, 16.6, -8.8));
-  g.children.forEach((o) => { o.castShadow = false; }); g.add(groupe(objets)); return fusionne(g, 1e6);
+  g.children.forEach((o) => { o.castShadow = false; }); g.add(groupe(objets)); return fusionne(g, 1e6, { pas: .93 });
 }
 const mg = (o) => place(o, -11.6, 0, 0, PI / 2), G = (o, y, z) => place(o, -11.6, y, z, PI / 2), D = (o, y, z) => place(o, 11.6, y, z, -PI / 2);
 const bureauM = (p) => groupe(doux(9, .4, 3.6, '#6e3f22', 0, 3.1, 0, .1), boite(8.4, 2.8, .3, '#8a5230', 0, 1.5, 1.4), boite(1.6, 2.8, 3, '#7a4728', -3.4, 1.5, 0), boite(1.6, 2.8, 3, '#7a4728', 3.4, 1.5, 0), p && enseigne(p, 3.6, .8, '#e2b83a', '#1d2f6b', 0, 1.8, 1.58), cyl(.6, .7, .15, '#2b3038', 3, 3.4, -.4, 14), cyl(.08, .08, 1.5, '#e2c26a', 3, 4.1, -.4, 6), cyl(.4, .8, .7, lueur('#3f8a63', .4), 3, 5, -.4, 14), [0, 1, 2].map((i) => boite(1.5, .12, 1.1, i % 2 ? '#fff' : '#efe6cf', -2.9, 3.4 + i * .12, -.2 + i * .05)));
@@ -261,5 +284,12 @@ function ciel(haut, bas, nuage, force) {
   }); t.wrapS = THREE.RepeatWrapping; return t;
 }
 const dome = new THREE.Mesh(new THREE.SphereGeometry(760, 40, 24), new THREE.MeshBasicMaterial({ side: THREE.BackSide, fog: false, depthWrite: false })); dome.renderOrder = -1;
-return { ville, cadre, LIEUX, DEHORS, REPERES, ciel, dome, nuit: { vitre, lampe, interne }, voiture: (c) => fusionne(voiture(c), 1e6), lit, chaise, arbre };
+// Données de lumière : lumiere/lumiere.json (nombre de points par maillage) et lumiere/lumiere.bin
+let donnees = null;
+const pret = (async () => { const base = (document.currentScript?.src || location.href).replace(/[^/]*$/, ''), [j, b] = await Promise.all([fetch(base + 'lumiere/lumiere.json').then((x) => x.ok ? x.json() : null), fetch(base + 'lumiere/lumiere.bin').then((x) => x.ok ? x.arrayBuffer() : null)]); if (j && b) donnees = { j, b }; })().catch(() => {});
+function eclaire(g, nom) {
+  if (!donnees || g.userData.eclaire) return; g.userData.eclaire = true; const e = donnees.j[nom]; if (!e) return; let o = e.debut, k = 0;
+  for (const m of g.children) { if (!m.isMesh) continue; const n = e.n[k++]; if (n === undefined) return; if (m.geometry.attributes.position.count === n) { m.geometry.setAttribute('cuit', new THREE.BufferAttribute(new Uint8Array(donnees.b, o, n * 4), 4, true)); m.geometry.setAttribute('cuitL', new THREE.BufferAttribute(new Uint8Array(donnees.b, o + n * 4, n), 1, true)); } else console.warn('lumière ignorée', nom, k); o += n * 5; }
+}
+return { LUM, pret, eclaire, fusionne, ville, cadre, LIEUX, DEHORS, REPERES, ciel, dome, nuit: { vitre, lampe, interne }, voiture: (c) => fusionne(voiture(c), 1e6), lit, chaise, arbre };
 };

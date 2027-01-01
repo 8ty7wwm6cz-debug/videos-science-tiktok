@@ -252,11 +252,14 @@ const AIDE = {
 // Ciel : haut, horizon, nuages, quantité de nuages. Lumière : soleil, force, ambiance, reflets, exposition
 const CIELS = { jour: ['#2a78d6', '#cfe6f7', '#ffffff', .5], nuit: ['#050a24', '#26376f', '#2f3f78', .35], pluie: ['#6d7a8a', '#b4bdc6', '#cdd3d9', 1], éclipse: ['#120b28', '#9a4538', '#5b2f45', .5], souvenir: ['#c08f4e', '#f6e2b6', '#fff3d8', .45], couchant: ['#3f4da0', '#ffb074', '#ffc9a6', .6] };
 const LUMIERE = { jour: ['#ffe6bd', 2.15, .3, .42, 1], nuit: ['#8fa8ff', .55, .22, .5, 1.15], pluie: ['#dbe5f0', .55, .5, .62, .92], éclipse: ['#ff9a6b', .7, .3, .5, 1.05], souvenir: ['#ffe0a6', 1.9, .3, .42, 1], couchant: ['#ff9f55', 2.4, .32, .5, 1] };
+// Lumière indirecte : couleur du ciel, force du ciel, force des lampes dehors, force des rebonds
+const AMBIANCE = { jour: ['#cddffa', 1.28, 0, 1.55], nuit: ['#5b76d6', .5, 1.5, 1], pluie: ['#cdd8e4', 1.75, .15, 1], éclipse: ['#b0607a', .8, .9, 1], souvenir: ['#f3dcae', 1.05, 0, 1.4], couchant: ['#c4a8dc', 1.25, .35, 1.6] };
 const PLEIN = 'varying vec2 v; void main(){ v = uv; gl_Position = vec4(position.xy, 0., 1.); }';
 // Image finale : ombres de contact, profondeur de champ, halo, contraste de caméra
 class Finition {
   constructor(r, l, h) {
     this.r = r; const cible = (a, b, o = {}) => new THREE.WebGLRenderTarget(a, b, { type: THREE.HalfFloatType, ...o });
+    if (!r.capabilities.isWebGL2 || !(r.extensions.has('EXT_color_buffer_float') || r.extensions.has('EXT_color_buffer_half_float'))) { this.simple = true; r.toneMapping = THREE.ACESFilmicToneMapping; r.outputEncoding = THREE.sRGBEncoding; return; }
     this.a = cible(l, h, { samples: 4, depthTexture: new THREE.DepthTexture(l, h, THREE.UnsignedIntType) }); this.o = new THREE.WebGLRenderTarget(l >> 1, h >> 1); this.f = [cible(l >> 2, h >> 2), cible(l >> 2, h >> 2)];
     this.cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1); this.q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)); this.q.frustumCulled = false; this.s = new THREE.Scene(); this.s.add(this.q);
     const m = (u, f) => new THREE.ShaderMaterial({ uniforms: Object.fromEntries(Object.entries(u).map(([k, v]) => [k, { value: v }])), vertexShader: PLEIN, fragmentShader: 'varying vec2 v;' + f, depthTest: false, depthWrite: false });
@@ -269,12 +272,16 @@ class Finition {
     this.fin = m({ i: this.a.texture, o: this.o.texture, b: this.f[0].texture, z: this.a.depthTexture, n: .5, f: 900, px: new THREE.Vector2(2 / l, 2 / h), net: 60, expo: 1 }, prof + `uniform sampler2D i, o, b; uniform vec2 px; uniform float net, expo;
       vec3 aces(vec3 x){ return clamp(x * (2.51 * x + .03) / (x * (2.43 * x + .59) + .14), 0., 1.); }
       void main(){ float d = P(v), s = 0., w = 0.; for (int x = -1; x <= 2; x++) for (int y = -1; y <= 2; y++) { vec2 q = v + (vec2(float(x), float(y)) - .5) * px; float g = 1. / (.02 * d + abs(P(q) - d)); s += texture2D(o, q).x * g; w += g; }
-      vec3 c = texture2D(i, v).rgb, h = texture2D(b, v).rgb; c = mix(c, h, smoothstep(net, net * 5., d) * .55); c *= mix(vec3(.26, .24, .3), vec3(1.), s / w); c += max(h - .95, 0.) * .3;
+      vec3 c = texture2D(i, v).rgb, h = texture2D(b, v).rgb; c = mix(c, h, smoothstep(net * 1.5, net * 7., d) * .4); c *= mix(vec3(.26, .24, .3), vec3(1.), s / w); c += max(h - 1.5, 0.) * .16;
       c = aces(c * expo * .78); float y = dot(c, vec3(.3, .59, .11)); c = mix(vec3(y), c, 1.02); vec2 u = v - .5; c *= 1. - dot(u, u) * .42; gl_FragColor = vec4(pow(max(c, 0.), vec3(1. / 2.2)), 1.); }`);
   }
+  // Appareils sans image haute précision : rendu direct, sans la finition
+  direct(s, cam, expo) { this.simple = true; this.r.toneMapping = THREE.ACESFilmicToneMapping; this.r.outputEncoding = THREE.sRGBEncoding; s.traverse((o) => { if (o.material) [].concat(o.material).forEach((m) => { m.needsUpdate = true; }); }); this.rend(s, cam, 0, expo); }
   passe(m, cible) { this.q.material = m; this.r.setRenderTarget(cible); this.r.render(this.s, this.cam); }
   rend(s, cam, net, expo) {
-    const r = this.r; r.setRenderTarget(this.a); r.render(s, cam); const auto = r.shadowMap.autoUpdate; r.shadowMap.autoUpdate = false;
+    const r = this.r; if (this.simple) { r.toneMappingExposure = expo; r.render(s, cam); return; }
+    r.setRenderTarget(this.a); r.render(s, cam);
+    if (this.essai === undefined) { const g = r.getContext(); this.essai = g.checkFramebufferStatus(g.FRAMEBUFFER) === g.FRAMEBUFFER_COMPLETE; if (!this.essai) { r.setRenderTarget(null); return this.direct(s, cam, expo); } } const auto = r.shadowMap.autoUpdate; r.shadowMap.autoUpdate = false;
     const t = Math.tan(cam.fov * Math.PI / 360); this.ao.uniforms.k.value.set(t * cam.aspect, t); this.passe(this.ao, this.o);
     const f = this.flou.uniforms; f.i.value = this.a.texture; f.d.value.set(1.6 / this.f[0].width, 0); this.passe(this.flou, this.f[1]); f.i.value = this.f[1].texture; f.d.value.set(0, 1.6 / this.f[0].height); this.passe(this.flou, this.f[0]);
     this.fin.uniforms.net.value = net; this.fin.uniforms.expo.value = expo; this.passe(this.fin, null); r.shadowMap.autoUpdate = auto;
@@ -343,8 +350,11 @@ class Moteur {
     VILLE.dome.material.map = ciel.t; VILLE.dome.rotation.y = -hz + t * .002; VILLE.dome.visible = dehors; this.s.environment = ciel.e; this.s.fog.color.set(CIELS[temps][1]).multiplyScalar(.72); this.s.fog.near = temps === 'pluie' ? 40 : 130; this.s.fog.far = temps === 'pluie' ? 330 : 1000;
     this.sun.position.copy(S); this.sun.target.position.set(0, 0, dehors ? -14 : 0); this.sun.color.set(L[0]); this.sun.intensity = dehors ? L[1] : 1.5 * (temps === 'nuit' ? .35 : 1); this.hemi.intensity = dehors ? L[2] : L[2] * 1.5;
     if (this.reflet !== temps + lieu) { this.reflet = temps + lieu; this.s.traverse((o) => { if (o.material?.isMeshStandardMaterial) o.material.envMapIntensity = L[3] * (o.material.metalness > .3 ? 1.5 : 1) * (dehors ? 1 : .8); }); }
-    const noir = temps === 'nuit' || temps === 'éclipse'; VILLE.nuit.vitre.emissiveIntensity = noir ? .9 : 0; VILLE.nuit.lampe.emissiveIntensity = noir ? 3 : .15; VILLE.nuit.interne.emissiveIntensity = noir ? 1.1 : .28;
+    const noir = temps === 'nuit' || temps === 'éclipse'; VILLE.nuit.vitre.emissiveIntensity = noir ? .9 : 0; VILLE.nuit.lampe.emissiveIntensity = noir ? 3 : .15; VILLE.nuit.interne.emissiveIntensity = noir ? 1.1 : .5;
     this.pluie.visible = temps === 'pluie' && dehors; if (this.pluie.visible) { const m = new THREE.Matrix4(); for (let k = 0; k < 700; k++) { m.setPosition((hasard(k) - .5) * 34, 24 - ((hasard(k + 7) + t * (1.5 + hasard(k + 3) * .5)) % 1) * 25, 13 - hasard(k + 90) * 52); this.pluie.setMatrixAt(k, m); } this.pluie.instanceMatrix.needsUpdate = true; }
+    // Lumière mesurée par Blender
+    if (this.ville) VILLE.eclaire(this.ville, 'ville'); if (LIEUX[lieu]) VILLE.eclaire(this.lieux[lieu], lieu);
+    const Z = AMBIANCE[temps], U = VILLE.LUM; U.ciel.value.set(Z[0]).multiplyScalar(Z[1] * (dehors ? 1 : .5)); U.soleil.value.copy(this.sun.color).multiplyScalar(this.sun.intensity * Z[3] * (dehors ? 1 : .7)); U.lampes.value.set(dehors ? '#ffc274' : '#fff0d6').multiplyScalar(dehors ? Z[2] : temps === 'nuit' ? .3 : .74);
     // Acteurs
     const ys = lieu === 'estrade' ? 1.6 : lieu === 'rue' && choix < .84 ? .4 : ['place', 'parc'].includes(lieu) ? .36 : 0, solo = act.filter((a) => a.qui !== 'foule'), n = solo.length; let mx = 0, vus = {};
     solo.forEach((a, k) => {
@@ -449,5 +459,5 @@ function aligne(voix, scenes) {
   p.forEach((w, i) => { let f = cum.findIndex((c) => c >= s / P * tot); if (f < 0) f = n - 1; if (i) { let best = null; for (const [a, b] of pauses) { const c = Math.abs(b - f) - Math.min(20, b - a); if (Math.abs(b - f) < 50 && (best === null || c < best[0])) best = [c, b]; } if (best && best[1] > der + 15) f = best[1]; f = Math.max(f, der + 12); } else f = 0; debuts.push(f * .02); der = f; s += w; });
   return { debuts, duree: voix.duration };
 }
-window.MaVille = { Moteur, TROUPE, AIDE, mixe, joue, aligne, mots };
+window.MaVille = { decor: VILLE, pret: VILLE.pret, Moteur, TROUPE, AIDE, mixe, joue, aligne, mots };
 }
