@@ -12,4 +12,7 @@ for nom in sys.argv[2:]:
             for a, c in ((0, 1), (1, 2), (2, 0), (1, 0), (2, 1), (0, 2)): np.add.at(s, I[:, a], x[I[:, c]] * w[I[:, c], None] * .5); np.add.at(q, I[:, a], w[I[:, c]] * .5)
             x = s / q[:, None]
         y = (np.sqrt(np.clip(x, 0, 1)) * 255 + .5).astype(np.uint8); tout += [y[:, :4].tobytes(), y[:, 4].tobytes()]; pos += n * 5
-open(S + '/lumiere.bin', 'wb').write(b''.join(tout)); json.dump(j, open(S + '/lumiere.json', 'w'), separators=(',', ':')); print(pos / 1e6, 'Mo')
+# Un seul fichier JSON (données compressées, en texte) : les visiteurs d'une page publique ne reçoivent pas les .bin
+import gzip, base64
+j = {'lieux': j, 'donnees': base64.b64encode(gzip.compress(b''.join(tout), 9, mtime=0)).decode()}
+json.dump(j, open(S + '/lumiere.json', 'w'), separators=(',', ':')); print(pos / 1e6, 'Mo ->', round(len(j['donnees']) / 1e6, 2), 'Mo')

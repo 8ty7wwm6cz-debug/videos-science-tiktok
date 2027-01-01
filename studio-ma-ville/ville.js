@@ -284,9 +284,9 @@ function ciel(haut, bas, nuage, force) {
   }); t.wrapS = THREE.RepeatWrapping; return t;
 }
 const dome = new THREE.Mesh(new THREE.SphereGeometry(760, 40, 24), new THREE.MeshBasicMaterial({ side: THREE.BackSide, fog: false, depthWrite: false })); dome.renderOrder = -1;
-// Données de lumière : lumiere/lumiere.json (nombre de points par maillage) et lumiere/lumiere.bin
+// Données de lumière : lumiere/lumiere.json (place et nombre de points de chaque lieu, mesures compressées)
 let donnees = null;
-const pret = (async () => { const base = (document.currentScript?.src || location.href).replace(/[^/]*$/, ''), [j, b] = await Promise.all([fetch(base + 'lumiere/lumiere.json').then((x) => x.ok ? x.json() : null), fetch(base + 'lumiere/lumiere.bin').then((x) => x.ok ? x.arrayBuffer() : null)]); if (j && b) donnees = { j, b }; })().catch(() => {});
+const pret = (async () => { const base = (document.currentScript?.src || location.href).replace(/[^/]*$/, ''), r = await fetch(base + 'lumiere/lumiere.json'); if (!r.ok) return; const j = await r.json(), b = Uint8Array.from(atob(j.donnees), (c) => c.charCodeAt(0)); donnees = { j: j.lieux, b: await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() }; })().catch((e) => console.warn('lumière absente', e));
 function eclaire(g, nom) {
   if (!donnees || g.userData.eclaire) return; g.userData.eclaire = true; const e = donnees.j[nom]; if (!e) return; let o = e.debut, k = 0;
   for (const m of g.children) { if (!m.isMesh) continue; const n = e.n[k++]; if (n === undefined) return; if (m.geometry.attributes.position.count === n) { m.geometry.setAttribute('cuit', new THREE.BufferAttribute(new Uint8Array(donnees.b, o, n * 4), 4, true)); m.geometry.setAttribute('cuitL', new THREE.BufferAttribute(new Uint8Array(donnees.b, o + n * 4, n), 1, true)); } else console.warn('lumière ignorée', nom, k); o += n * 5; }
