@@ -1,0 +1,1598 @@
+{
+ "titre": "À tes souhaits",
+ "troupe": {
+  "dodo": {
+   "nom": "Le maire, au lit",
+   "peau": "#f6cfae",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#e9e4da",
+   "coiffure": "courte",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "moustache": true
+  },
+  "facteur": {
+   "nom": "Le facteur",
+   "peau": "#8a5637",
+   "haut": "#f7c93b",
+   "bas": "#28325c",
+   "cheveux": "#1c1410",
+   "coiffure": "pics",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "moustache": true
+  },
+  "riche": {
+   "nom": "Le vendeur de rhumes",
+   "peau": "#d9a273",
+   "haut": "#2b2b33",
+   "bas": "#2b2b33",
+   "cheveux": "#1c1410",
+   "coiffure": "pics",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "lunettes": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, quand tu éternues,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "et qu'on te dit « à tes souhaits »,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ]
+  },
+  {
+   "texte": "ton souhait se réalise.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "gros": "POUF !",
+   "couleur": "jaune",
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf",
+    "ding"
+   ]
+  },
+  {
+   "texte": "Pour de vrai.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Lina a éternué devant la boulangerie.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "ATCHOUM",
+   "couleur": "blanc",
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Il a plu des croissants pendant deux jours.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "regarde en haut",
+     "air": "rire"
+    }
+   ],
+   "temps": "pluie",
+   "objets": [
+    "croissants",
+    "croissant-tombe"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Le facteur, lui, voulait des vacances.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "facteur",
+     "fait": "porte",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "colis"
+   ]
+  },
+  {
+   "texte": "On ne l'a jamais revu.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "facteur",
+     "fait": "attend",
+     "air": "content",
+     "vers": "dos"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Résultat : plus personne ne veut guérir.",
+   "lieu": "hopital",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "tremble",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le docteur soigne les gens,",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 1.9
+    }
+   ]
+  },
+  {
+   "texte": "et les gens portent plainte.",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Un bon rhume, ça coûte neuf cents euros.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "900 €",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Le poivre, c'est interdit.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "poivre"
+   ],
+   "gros": "INTERDIT",
+   "couleur": "rouge",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai économisé un an",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "gros": "1 AN",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "pour qu'on me tousse dessus.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "crie",
+     "air": "choqué",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "rire",
+     "x": 1.9
+    }
+   ],
+   "temps": "nuit",
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Et ça a marché !",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "danse",
+     "air": "rire",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Mon nez pique,",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "j'éternue,",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "gros": "ATCHOUM",
+   "couleur": "jaune",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "et ma voisine crie :",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "« Santé ! »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "crie",
+     "air": "rire"
+    }
+   ],
+   "gros": "SANTÉ !",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Santé.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Du coup, je suis guéri.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "applaudit",
+     "air": "rire",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Un an d'économies.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "pluie",
+   "gros": "− 900 €",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Pendant ce temps, le maire a attrapé un rhume.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "rire",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Toute la ville est venue lui faire des demandes.",
+   "lieu": "bureau",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    },
+    {
+     "qui": "foule",
+     "fait": "crie",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "téléphone"
+   ]
+  },
+  {
+   "texte": "Il était fatigué.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ]
+  },
+  {
+   "texte": "Il a pensé : « Je voudrais juste qu'on me laisse tranquille. »",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "regarde en haut",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Atchoum.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "ATCHOUM",
+   "couleur": "rouge",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "« À tes souhaits ! »",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Pouf.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Plus personne.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [],
+   "gros": "PLUS PERSONNE",
+   "couleur": "blanc",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Il est très heureux.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Enfin, il l'était.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Parce que maintenant, il veut qu'on revienne.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Alors, tous les jours, il éternue.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "nuit",
+   "gros": "ATCHOUM",
+   "couleur": "jaune",
+   "objets": [
+    "poivre"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Mais il n'y a plus personne",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "pour lui dire « à tes souhaits ».",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "raté"
+   ]
+  }
+ ],
+ "voix": "voix/a-tes-souhaits.mp3",
+ "duree": 46.4,
+ "debuts": [
+  0,
+  1.15,
+  2.63,
+  3.87,
+  4.65,
+  6.25,
+  8.09,
+  9.73,
+  10.79,
+  12.79,
+  13.77,
+  15.17,
+  17.03,
+  18.47,
+  19.69,
+  20.73,
+  21.67,
+  22.31,
+  22.81,
+  23.85,
+  24.45,
+  25.15,
+  26.43,
+  27.19,
+  29.41,
+  31.17,
+  32.19,
+  34.85,
+  35.49,
+  36.37,
+  37.01,
+  37.83,
+  38.89,
+  40.15,
+  41.95,
+  43.59,
+  44.57
+ ],
+ "mots": [
+  [
+   "Dans",
+   0,
+   0.12
+  ],
+  [
+   "ma",
+   0.12,
+   0.26
+  ],
+  [
+   "ville",
+   0.26,
+   0.64
+  ],
+  [
+   "quand",
+   0.64,
+   0.7
+  ],
+  [
+   "tu",
+   0.7,
+   0.86
+  ],
+  [
+   "éternues",
+   0.86,
+   1.2
+  ],
+  [
+   "et",
+   1.2,
+   1.44
+  ],
+  [
+   "qu'on",
+   1.44,
+   1.58
+  ],
+  [
+   "te",
+   1.58,
+   1.68
+  ],
+  [
+   "dit",
+   1.68,
+   1.86
+  ],
+  [
+   "à",
+   1.86,
+   2.1
+  ],
+  [
+   "tes",
+   2.1,
+   2.18
+  ],
+  [
+   "souhaits",
+   2.18,
+   2.68
+  ],
+  [
+   "ton",
+   2.68,
+   2.8
+  ],
+  [
+   "souhait",
+   2.8,
+   3.06
+  ],
+  [
+   "se",
+   3.06,
+   3.18
+  ],
+  [
+   "réalise",
+   3.18,
+   3.92
+  ],
+  [
+   "Pour",
+   3.92,
+   4.0
+  ],
+  [
+   "de",
+   4.0,
+   4.1
+  ],
+  [
+   "vrai",
+   4.1,
+   4.7
+  ],
+  [
+   "Lina",
+   4.7,
+   4.84
+  ],
+  [
+   "a",
+   4.84,
+   5.04
+  ],
+  [
+   "éternué",
+   5.04,
+   5.32
+  ],
+  [
+   "devant",
+   5.32,
+   5.5
+  ],
+  [
+   "la",
+   5.5,
+   5.66
+  ],
+  [
+   "boulangerie",
+   5.66,
+   6.3
+  ],
+  [
+   "Il",
+   6.3,
+   6.36
+  ],
+  [
+   "a",
+   6.36,
+   6.46
+  ],
+  [
+   "plu",
+   6.46,
+   6.58
+  ],
+  [
+   "des",
+   6.58,
+   6.74
+  ],
+  [
+   "croissants",
+   6.74,
+   7.08
+  ],
+  [
+   "pendant",
+   7.08,
+   7.26
+  ],
+  [
+   "deux",
+   7.26,
+   7.58
+  ],
+  [
+   "jours",
+   7.58,
+   8.14
+  ],
+  [
+   "Le",
+   8.14,
+   8.22
+  ],
+  [
+   "facteur",
+   8.22,
+   8.58
+  ],
+  [
+   "lui",
+   8.58,
+   8.94
+  ],
+  [
+   "voulait",
+   8.94,
+   9.06
+  ],
+  [
+   "des",
+   9.06,
+   9.18
+  ],
+  [
+   "vacances",
+   9.18,
+   9.78
+  ],
+  [
+   "On",
+   9.78,
+   9.84
+  ],
+  [
+   "ne",
+   9.84,
+   9.9
+  ],
+  [
+   "l'a",
+   9.9,
+   9.96
+  ],
+  [
+   "jamais",
+   9.96,
+   10.18
+  ],
+  [
+   "revu",
+   10.18,
+   10.84
+  ],
+  [
+   "Résultat",
+   10.84,
+   11.5
+  ],
+  [
+   "plus",
+   11.5,
+   11.6
+  ],
+  [
+   "personne",
+   11.6,
+   11.98
+  ],
+  [
+   "ne",
+   11.98,
+   12.14
+  ],
+  [
+   "veut",
+   12.14,
+   12.22
+  ],
+  [
+   "guérir",
+   12.22,
+   12.84
+  ],
+  [
+   "Le",
+   12.84,
+   12.92
+  ],
+  [
+   "docteur",
+   12.92,
+   13.2
+  ],
+  [
+   "soigne",
+   13.2,
+   13.52
+  ],
+  [
+   "les",
+   13.52,
+   13.64
+  ],
+  [
+   "gens",
+   13.64,
+   13.82
+  ],
+  [
+   "et",
+   13.82,
+   14.1
+  ],
+  [
+   "les",
+   14.1,
+   14.2
+  ],
+  [
+   "gens",
+   14.2,
+   14.34
+  ],
+  [
+   "portent",
+   14.34,
+   14.62
+  ],
+  [
+   "plainte",
+   14.62,
+   15.22
+  ],
+  [
+   "Un",
+   15.22,
+   15.34
+  ],
+  [
+   "bon",
+   15.34,
+   15.48
+  ],
+  [
+   "rhume",
+   15.48,
+   15.76
+  ],
+  [
+   "ça",
+   15.76,
+   15.96
+  ],
+  [
+   "coûte",
+   15.96,
+   16.15
+  ],
+  [
+   "neuf",
+   16.15,
+   16.29
+  ],
+  [
+   "cents",
+   16.29,
+   16.46
+  ],
+  [
+   "euros",
+   16.46,
+   17.08
+  ],
+  [
+   "Le",
+   17.08,
+   17.24
+  ],
+  [
+   "poivre",
+   17.24,
+   17.62
+  ],
+  [
+   "c'est",
+   17.62,
+   17.8
+  ],
+  [
+   "interdit",
+   17.8,
+   18.52
+  ],
+  [
+   "Moi",
+   18.52,
+   18.82
+  ],
+  [
+   "j'ai",
+   18.82,
+   18.92
+  ],
+  [
+   "économisé",
+   18.92,
+   19.32
+  ],
+  [
+   "un",
+   19.32,
+   19.58
+  ],
+  [
+   "an",
+   19.58,
+   19.74
+  ],
+  [
+   "pour",
+   19.74,
+   19.9
+  ],
+  [
+   "qu'on",
+   19.9,
+   20.04
+  ],
+  [
+   "me",
+   20.04,
+   20.12
+  ],
+  [
+   "tousse",
+   20.12,
+   20.26
+  ],
+  [
+   "dessus",
+   20.26,
+   20.78
+  ],
+  [
+   "Et",
+   20.78,
+   20.9
+  ],
+  [
+   "ça",
+   20.9,
+   21.06
+  ],
+  [
+   "a",
+   21.06,
+   21.14
+  ],
+  [
+   "marché!",
+   21.14,
+   21.72
+  ],
+  [
+   "Mon",
+   21.72,
+   21.8
+  ],
+  [
+   "nez",
+   21.8,
+   21.9
+  ],
+  [
+   "pique",
+   21.9,
+   22.36
+  ],
+  [
+   "j'éternue",
+   22.36,
+   22.86
+  ],
+  [
+   "et",
+   22.86,
+   23.06
+  ],
+  [
+   "ma",
+   23.06,
+   23.16
+  ],
+  [
+   "voisine",
+   23.16,
+   23.42
+  ],
+  [
+   "crie",
+   23.42,
+   23.9
+  ],
+  [
+   "Santé!",
+   23.9,
+   24.5
+  ],
+  [
+   "Santé",
+   24.5,
+   25.2
+  ],
+  [
+   "Du",
+   25.2,
+   25.36
+  ],
+  [
+   "coup",
+   25.36,
+   25.72
+  ],
+  [
+   "je",
+   25.72,
+   25.78
+  ],
+  [
+   "suis",
+   25.78,
+   25.9
+  ],
+  [
+   "guéri",
+   25.9,
+   26.48
+  ],
+  [
+   "Un",
+   26.48,
+   26.6
+  ],
+  [
+   "an",
+   26.6,
+   26.76
+  ],
+  [
+   "d'économies",
+   26.76,
+   27.24
+  ],
+  [
+   "Pendant",
+   27.24,
+   27.8
+  ],
+  [
+   "ce",
+   27.8,
+   27.88
+  ],
+  [
+   "temps",
+   27.88,
+   28.22
+  ],
+  [
+   "le",
+   28.22,
+   28.3
+  ],
+  [
+   "maire",
+   28.3,
+   28.52
+  ],
+  [
+   "a",
+   28.52,
+   28.58
+  ],
+  [
+   "attrapé",
+   28.58,
+   28.94
+  ],
+  [
+   "un",
+   28.94,
+   29.04
+  ],
+  [
+   "rhume",
+   29.04,
+   29.46
+  ],
+  [
+   "Toute",
+   29.46,
+   29.66
+  ],
+  [
+   "la",
+   29.66,
+   29.84
+  ],
+  [
+   "ville",
+   29.84,
+   29.96
+  ],
+  [
+   "est",
+   29.96,
+   30.08
+  ],
+  [
+   "venue",
+   30.08,
+   30.22
+  ],
+  [
+   "lui",
+   30.22,
+   30.34
+  ],
+  [
+   "faire",
+   30.34,
+   30.5
+  ],
+  [
+   "des",
+   30.5,
+   30.62
+  ],
+  [
+   "demandes",
+   30.62,
+   31.22
+  ],
+  [
+   "Il",
+   31.22,
+   31.3
+  ],
+  [
+   "était",
+   31.3,
+   31.44
+  ],
+  [
+   "fatigué",
+   31.44,
+   32.24
+  ],
+  [
+   "Il",
+   32.24,
+   32.32
+  ],
+  [
+   "a",
+   32.32,
+   32.42
+  ],
+  [
+   "pensé",
+   32.42,
+   33.0
+  ],
+  [
+   "Je",
+   33.0,
+   33.16
+  ],
+  [
+   "voudrais",
+   33.16,
+   33.38
+  ],
+  [
+   "juste",
+   33.38,
+   33.66
+  ],
+  [
+   "qu'on",
+   33.66,
+   33.84
+  ],
+  [
+   "me",
+   33.84,
+   33.94
+  ],
+  [
+   "laisse",
+   33.94,
+   34.0
+  ],
+  [
+   "tranquille",
+   34.0,
+   34.9
+  ],
+  [
+   "Atchoum",
+   34.9,
+   35.54
+  ],
+  [
+   "À",
+   35.54,
+   35.64
+  ],
+  [
+   "tes",
+   35.64,
+   35.78
+  ],
+  [
+   "souhaits!",
+   35.78,
+   36.42
+  ],
+  [
+   "Pouf",
+   36.42,
+   37.06
+  ],
+  [
+   "Plus",
+   37.06,
+   37.14
+  ],
+  [
+   "personne",
+   37.14,
+   37.88
+  ],
+  [
+   "Il",
+   37.88,
+   37.98
+  ],
+  [
+   "est",
+   37.98,
+   38.08
+  ],
+  [
+   "très",
+   38.08,
+   38.36
+  ],
+  [
+   "heureux",
+   38.36,
+   38.94
+  ],
+  [
+   "Enfin",
+   38.94,
+   39.46
+  ],
+  [
+   "il",
+   39.46,
+   39.6
+  ],
+  [
+   "l'était",
+   39.6,
+   40.2
+  ],
+  [
+   "Parce",
+   40.2,
+   40.36
+  ],
+  [
+   "que",
+   40.36,
+   40.48
+  ],
+  [
+   "maintenant",
+   40.48,
+   41.0
+  ],
+  [
+   "il",
+   41.0,
+   41.1
+  ],
+  [
+   "veut",
+   41.1,
+   41.26
+  ],
+  [
+   "qu'on",
+   41.26,
+   41.4
+  ],
+  [
+   "revienne",
+   41.4,
+   42.0
+  ],
+  [
+   "Alors",
+   42.0,
+   42.24
+  ],
+  [
+   "tous",
+   42.24,
+   42.4
+  ],
+  [
+   "les",
+   42.4,
+   42.56
+  ],
+  [
+   "jours",
+   42.56,
+   42.92
+  ],
+  [
+   "il",
+   42.92,
+   42.98
+  ],
+  [
+   "éternue",
+   42.98,
+   43.64
+  ],
+  [
+   "Mais",
+   43.64,
+   43.82
+  ],
+  [
+   "il",
+   43.82,
+   44.0
+  ],
+  [
+   "n'y",
+   44.0,
+   44.14
+  ],
+  [
+   "a",
+   44.14,
+   44.14
+  ],
+  [
+   "plus",
+   44.14,
+   44.28
+  ],
+  [
+   "personne",
+   44.28,
+   44.62
+  ],
+  [
+   "pour",
+   44.62,
+   44.78
+  ],
+  [
+   "lui",
+   44.78,
+   44.92
+  ],
+  [
+   "dire",
+   44.92,
+   45.3
+  ],
+  [
+   "à",
+   45.3,
+   45.38
+  ],
+  [
+   "tes",
+   45.38,
+   45.46
+  ],
+  [
+   "souhaits",
+   45.46,
+   46.1
+  ]
+ ]
+}

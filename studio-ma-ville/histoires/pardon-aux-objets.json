@@ -1,0 +1,581 @@
+{
+ "titre": "Pardon aux objets",
+ "troupe": {
+  "juge": {
+   "nom": "La juge",
+   "peau": "#8d5a3a",
+   "haut": "#1d1d28",
+   "bas": "#1d1d28",
+   "cheveux": "#f2f2f2",
+   "coiffure": "bigoudis",
+   "tenue": "robe",
+   "lunettes": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, quand tu cognes un objet, tu dois t'excuser.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": -1.0
+    }
+   ],
+   "objets": [
+    "poteau"
+   ],
+   "gros": "PARDON",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Ce matin, j'ai marché sur une valise.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "valise"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "On a parlé pendant deux heures.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "2 HEURES",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle ne m'a pas pardonné.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "valise"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Ma voisine a claqué une porte.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Elle lui paie des vacances à la mer.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "voiture"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un jour, le maire s'est cogné l'orteil contre une chaise.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "saute",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Il l'a insultée pendant une heure.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le lendemain, il s'est assis dessus.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "assis",
+     "air": "content",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle s'est cassée.",
+   "lieu": "bureau",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "couché",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 6.0
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "CRAC",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Il a dit : « Elle l'a fait exprès. »",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "pointe",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Depuis, tout le monde a peur des meubles.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "tremble",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Mon amie dit merci à son canapé.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "gros": "MERCI",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le plombier frappe avant d'ouvrir le frigo.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "salue",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et moi, lundi, j'ai reçu une lettre.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "choqué"
+    }
+   ],
+   "panneau": "CONVOCATION",
+   "objets": [
+    "papier"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "La chaise me fait un procès.",
+   "lieu": "tribunal",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chaise"
+   ],
+   "gros": "PROCÈS",
+   "couleur": "rouge",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Je ne la connais même pas.",
+   "lieu": "tribunal",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "La juge lui a demandé : « Vous confirmez ? »",
+   "lieu": "tribunal",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "juge",
+     "fait": "parle",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "La chaise n'a rien dit.",
+   "lieu": "tribunal",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "La juge a dit : « C'est très clair. »",
+   "lieu": "tribunal",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "juge",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "gros": "COUPABLE",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "J'ai pris six mois.",
+   "lieu": "prison",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "gros": "6 MOIS",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Avec un tabouret.",
+   "lieu": "prison",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "assis",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il ronfle.",
+   "lieu": "prison",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Entre-temps, il y a eu les élections.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "La chaise s'est présentée.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chaise"
+   ],
+   "gros": "VOTEZ CHAISE",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle n'a fait aucune promesse.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Donc, elle n'a pas menti.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle a gagné.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "gros": "98 %",
+   "couleur": "vert",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le maire était fou de rage.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il est entré dans le bureau.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "marche",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et il s'est assis sur elle.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "assis",
+     "air": "content",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "objets": [
+    "chaise"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il a pris dix ans.",
+   "lieu": "prison",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "10 ANS",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  }
+ ]
+}

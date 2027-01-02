@@ -1,0 +1,35 @@
+# Le lundi est interdit
+!dodo {"nom":"Moi, au lit","peau":"#f0b98d","haut":"#ffb51f","bas":"#2f5d9b","cheveux":"#3a2418","coiffure":"courte","tenue":"simple"}
+!bellemere {"nom":"La belle-mère","peau":"#e8b48c","haut":"#8f2f3a","bas":"#8f2f3a","cheveux":"#6b3a1e","coiffure":"chignon","tenue":"robe","lunettes":true,"chaussures":"#2a1b14"}
+Dans ma ville, le lundi est interdit. | rue, moyen | moi:parle:content | g=LUNDI/rouge s=boum
+On se couche dimanche, | chambre, plongée, nuit | dodo:couché:dort@0,-1.7 | s=whoosh
+on se réveille mardi. | chambre, moyen | moi:saute:rire@0,3 | g=MARDI/vert s=ding
+Mais pourquoi ? | rue, serré | moi:attend:blasé | s=pop
+Le maire a dit : « Tout le monde déteste le lundi. » | estrade, contre-plongée, souvenir | maire:crie:content | s=applaudissements
+Au début, c'était génial. | place, large | foule:danse:rire | s=applaudissements
+Le docteur donne tous ses rendez-vous le lundi. | hopital, moyen | docteur:parle:rire | g=LUNDI 9H/blanc s=pop
+Il n'a plus vu un malade depuis deux ans. | hopital, large | docteur:danse:rire | s=ding
+Le plombier, pareil. | rue, serré | plombier:téléphone:clin | o=telephone s=téléphone
+« Je passe lundi, promis. » | rue, contre-plongée | plombier:salue:rire | g=PROMIS/jaune s=pop
+Lina est née un lundi. | salon, moyen | amie:attend:content@0,1 | s=pop
+Pour la mairie, elle n'existe pas. | bureau, moyen | maire:lit:blasé@0,3.4 | g=INCONNUE/rouge s=raté
+Donc elle ne paie rien. | magasin, moyen | amie:porte:rire | o=colis g=GRATUIT/vert s=ding
+Elle est très heureuse. | magasin, serré | amie:attend:clin | s=pop
+Mais le mardi, tout le monde était fatigué. | rue, large | foule:tremble:blasé | s=raté
+Le mardi, c'était devenu le nouveau lundi. | rue, serré | moi:attend:inquiet | s=suspense
+Interdit. | bureau, contre-plongée | maire:crie:fâché@0,3.4 | g=INTERDIT/rouge e=secousse s=boum
+Puis mercredi. | place, moyen | maire:pointe:fâché | g=INTERDIT/rouge s=boum
+Puis jeudi. | estrade, serré | maire:crie:fâché | g=INTERDIT/rouge s=boum
+Il ne restait que le dimanche. | place, très large, couchant | foule:attend:choqué | g=DIMANCHE/jaune s=whoosh
+Dimanche, dimanche, dimanche. | salon, moyen | voisine:danse:rire@0,1 | s=applaudissements
+Sauf que le dimanche, | magasin, serré | moi:attend:inquiet | s=suspense
+tout est fermé. | magasin, large | moi:attend:choqué@-1.3 | g=FERMÉ/rouge s=raté
+J'ai mangé la même pizza pendant huit mois. | restaurant, moyen | moi:tremble:blasé | g=8 MOIS/rouge
+Et tous les midis, on mange chez ma belle-mère. | salon, large | bellemere:parle:fâché@-1.8,1 ; moi:attend:inquiet@1.8,1 | s=suspense
+Tous. Les. Midis. | salon, serré | bellemere:attend:fâché@0,1 | g=ENCORE/rouge e=secousse s=boum
+Alors, j'ai fouillé dans les papiers de la mairie. | bureau, moyen, nuit | moi:lit:inquiet@0,3.4 | s=whoosh
+Et j'ai compris. | bureau, serré, nuit | moi:attend:choqué@0,3.4 | s=ding
+Le jour de son élection, | estrade, large, souvenir | maire:salue:rire ; foule:applaudit:rire | s=applaudissements
+c'était écrit en tout petit : | bureau, plongée, souvenir | maire:lit:clin@0,3.4 | s=pop
+« Le maire est élu | place, contre-plongée | maire:attend:content | s=ding
+jusqu'à lundi prochain. » | place, serré | maire:pointe:clin | g=LUNDI/rouge s=boum e=secousse

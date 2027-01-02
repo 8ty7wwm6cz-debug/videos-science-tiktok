@@ -1,0 +1,41 @@
+# À tes souhaits
+!dodo {"nom":"Le maire, au lit","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","chapeau":"aucun","tenue":"simple","moustache":true}
+!facteur {"nom":"Le facteur","peau":"#8a5637","haut":"#f7c93b","bas":"#28325c","cheveux":"#1c1410","coiffure":"pics","chapeau":"aucun","tenue":"simple","moustache":true}
+!riche {"nom":"Le vendeur de rhumes","peau":"#d9a273","haut":"#2b2b33","bas":"#2b2b33","cheveux":"#1c1410","coiffure":"pics","chapeau":"aucun","tenue":"simple","lunettes":true}
+Dans ma ville, quand tu éternues, | rue, moyen | moi:tremble:inquiet | s=pop
+et qu'on te dit « à tes souhaits », | rue, moyen | amie:parle:content@-1.9 ; moi:attend:choqué@1.9
+ton souhait se réalise. | rue, moyen | moi:saute:rire | g=POUF !/jaune e=pouf s=pouf+ding
+Pour de vrai. | rue, serré | moi:attend:clin | s=pop
+Lina a éternué devant la boulangerie. | rue, moyen | amie:tremble:inquiet | g=ATCHOUM/blanc e=secousse
+Il a plu des croissants pendant deux jours. | place, large, pluie | amie:regarde en haut:rire | o=croissants+croissant-tombe s=whoosh
+Le facteur, lui, voulait des vacances. | rue, moyen | facteur:porte:blasé | o=colis
+On ne l'a jamais revu. | horizon, large, couchant | facteur:attend:content>dos | s=raté
+Résultat : plus personne ne veut guérir. | hopital, large | foule:tremble:content | s=pop
+Le docteur soigne les gens, | hopital, moyen | docteur:parle:content@-1.9 ; amie:attend:fâché@1.9
+et les gens portent plainte. | hopital, serré | amie:crie:fâché | s=sirène
+Un bon rhume, ça coûte neuf cents euros. | rue, moyen, nuit | riche:salue:clin | g=900 €/vert s=ding
+Le poivre, c'est interdit. | magasin, moyen | policier:crie:fâché | o=poivre g=INTERDIT/rouge s=sirène
+Moi, j'ai économisé un an | rue, serré | moi:attend:content | g=1 AN/jaune s=pop
+pour qu'on me tousse dessus. | rue, moyen, nuit | riche:crie:choqué@-1.9 ; moi:attend:rire@1.9 | e=secousse
+Et ça a marché ! | chambre, moyen | moi:danse:rire@0,3 | s=applaudissements
+Mon nez pique, | chambre, serré | moi:tremble:inquiet@0,3 | s=suspense
+j'éternue, | chambre, serré | moi:crie:choqué@0,3 | g=ATCHOUM/jaune e=secousse s=boum
+et ma voisine crie : | rue, moyen | voisine:parle:content | s=whoosh
+« Santé ! » | rue, serré | voisine:crie:rire | g=SANTÉ !/vert s=pop
+Santé. | chambre, serré | moi:attend:blasé@0,3 | s=raté
+Du coup, je suis guéri. | hopital, moyen | docteur:applaudit:rire@-1.9 ; moi:attend:blasé@1.9 | s=applaudissements
+Un an d'économies. | rue, large, pluie | moi:attend:inquiet | g=− 900 €/rouge s=raté
+Pendant ce temps, le maire a attrapé un rhume. | bureau, moyen | maire:tremble:rire@0,3.4 | s=ding
+Toute la ville est venue lui faire des demandes. | bureau, large | maire:attend:fâché@0,3.4 ; foule:crie:content | s=téléphone
+Il était fatigué. | bureau, serré | maire:attend:blasé@0,3.4
+Il a pensé : « Je voudrais juste qu'on me laisse tranquille. » | bureau, contre-plongée | maire:regarde en haut:inquiet@0,3.4 | s=suspense
+Atchoum. | bureau, serré | maire:crie:choqué@0,3.4 | g=ATCHOUM/rouge e=secousse s=boum
+« À tes souhaits ! » | rue, large | foule:salue:rire | s=pop
+Pouf. | rue, large |  | e=pouf s=pouf
+Plus personne. | place, très large |  | g=PLUS PERSONNE/blanc s=whoosh
+Il est très heureux. | place, moyen | maire:danse:rire | s=pop
+Enfin, il l'était. | place, large, couchant | maire:attend:inquiet | s=raté
+Parce que maintenant, il veut qu'on revienne. | place, contre-plongée, couchant | maire:crie:inquiet
+Alors, tous les jours, il éternue. | bureau, serré, nuit | maire:crie:choqué@0,3.4 | g=ATCHOUM/jaune o=poivre e=secousse
+Mais il n'y a plus personne | place, très large, nuit | maire:attend:inquiet | s=suspense
+pour lui dire « à tes souhaits ». | place, serré, nuit | maire:attend:inquiet | s=raté

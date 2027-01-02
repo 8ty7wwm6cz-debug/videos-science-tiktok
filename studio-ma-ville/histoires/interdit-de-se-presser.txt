@@ -1,0 +1,35 @@
+# Interdit de se presser
+!juge {"nom":"La juge","peau":"#8d5a3a","haut":"#1d1d28","bas":"#1d1d28","cheveux":"#f2f2f2","coiffure":"bigoudis","tenue":"robe","lunettes":true}
+Dans ma ville, il est interdit de se presser. | rue, large | foule:marche:dort | g=DOUCEMENT/jaune s=suspense
+Vitesse maximum : deux à l'heure. | rue, moyen | policier:pointe:fâché | g=2 KM/H/rouge s=boum
+Hier, un escargot m'a doublé. | rue, serré | moi:attend:choqué | s=whoosh
+Il a pris une amende. | rue, moyen | policier:lit:fâché | p=AMENDE o=papier s=pop
+Je suis parti chercher du pain mardi. | rue, large | moi:marche:content | g=MARDI/jaune s=pop
+Je suis arrivé jeudi. | boulangerie, moyen | moi:attend:blasé | g=JEUDI/rouge s=raté
+Il était dur. | boulangerie, serré | moi:porte:fâché | o=baguette s=boum
+Les pompiers viennent à pied. | rue, moyen | pompier:marche:dort | s=suspense
+Quand ils arrivent, c'est un parking. | parc, large | pompier:attend:inquiet | g=TROP TARD/rouge s=raté
+Mais pourquoi ? | place, contre-plongée | moi:attend:blasé | s=pop
+Le maire a perdu une course. | parc, large, souvenir | maire:court:choqué | s=whoosh
+Contre sa grand-mère. | parc, moyen, souvenir | voisine:court:rire | g=SA GRAND-MÈRE/jaune s=boum
+Elle portait ses courses. | parc, serré, souvenir | voisine:porte:clin | o=colis s=pop
+Et lui avec. | parc, moyen, souvenir | maire:attend:fâché*0.7 | s=raté
+Depuis, il déteste la vitesse. | bureau, serré | maire:parle:fâché@0,3.4 | s=suspense
+À l'école, la récréation dure trois semaines. | ecole, moyen | amie:attend:dort | g=3 SEMAINES/vert s=pop
+Le docteur m'a dit : « C'est urgent. » | hopital, serré | docteur:parle:choqué | s=boum
+On se revoit au printemps. | hopital, moyen | docteur:salue:dort | g=AU PRINTEMPS/jaune s=raté
+Mais samedi, tout a changé. | rue, serré | moi:attend:inquiet | s=suspense
+J'ai vu passer un truc vert. | rue, large | maire:court:choqué | s=whoosh
+Très, très vite. | rue, moyen | moi:attend:choqué | g=TRÈS VITE/rouge s=whoosh
+C'était le maire. | place, contre-plongée | maire:court:choqué | g=LE MAIRE ?!/rouge s=boum
+Le radar a explosé. | rue, large | policier:tombe:choqué | s=boum e=explosion
+Toute la ville l'a poursuivi. | rue, large | foule:marche:fâché | s=suspense
+À deux à l'heure. | rue, serré | pompier:marche:fâché | s=pop
+On l'a rattrapé dimanche. | place, moyen | policier:pointe:fâché | g=DIMANCHE/jaune s=raté
+Il était aux toilettes. | place, moyen | maire:assis:inquiet | o=toilettes s=boum
+Il a dit : « C'était une urgence. » | place, serré | maire:parle:inquiet | s=suspense
+La juge a dit : « Alors, c'est autorisé. » | tribunal, moyen | juge:parle:content | g=AUTORISÉ/vert s=applaudissements
+Depuis, pour courir, il faut une bonne raison. | rue, serré | moi:parle:content | s=pop
+Ce matin, toute la ville est passée en courant. | rue, large | foule:court:choqué | g=URGENCE/rouge s=whoosh
+Le maire a invité tout le monde à manger. | restaurant, moyen | maire:salue:content | s=applaudissements
+Des pruneaux. | restaurant, serré | maire:attend:clin | g=DES PRUNEAUX/jaune s=boum

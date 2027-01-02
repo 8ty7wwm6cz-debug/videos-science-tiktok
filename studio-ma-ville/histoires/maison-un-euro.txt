@@ -1,0 +1,26 @@
+# La maison à un euro
+% parc=0.1
+!vendeur {"nom":"Le vendeur","peau":"#e8b48c","haut":"#2c3e66","bas":"#23252b","cheveux":"#3a2418","coiffure":"courte","tenue":"simple"}
+Dans ma ville, il y a une maison à vendre un euro. Et personne n'en veut. | parc, survol | | p=À VENDRE 1 € o=maison s=suspense
+Deux étages. Un jardin. Des fleurs aux fenêtres. Un euro. | parc, large | moi:attend:content | o=maison
+J'ai demandé au vendeur : « Elle est hantée ? » | parc, moyen | moi:parle:inquiet@-2 ; vendeur:attend:content@2 | o=maison
+« Non. » « Elle s'écroule ? » « Non plus. » | parc, serré | vendeur:parle:content | o=maison
+« Alors, c'est quoi, le problème ? » | parc, serré | moi:parle:inquiet | o=maison
+Il a regardé ses chaussures. | parc, serré | vendeur:attend:inquiet | o=maison s=suspense
+« Il y a un trou dans le salon. » | salon, large | | o=trou s=boum
+Un trou. Pour un euro. J'ai signé tout de suite. | parc, moyen | moi:porte:rire | p=ACHETÉ o=papier+maison s=pop
+La première nuit, j'ai entendu une voix. | salon, large, nuit | moi:attend:choqué@-2.6 | o=trou s=suspense
+Elle venait du trou. | salon, moyen, nuit | | o=trou
+Elle a dit : « Vous pouvez baisser la télé ? » | salon, serré, nuit | moi:tremble:choqué | s=boum
+J'ai baissé la télé. Le trou a dit : « Merci. » | salon, moyen, nuit | moi:attend:inquiet@-2.6 | o=trou
+Il était poli. Alors, le matin, j'ai jeté un croissant. | salon, large | moi:salue:content@-2.6 | o=trou s=whoosh
+Une minute plus tard, un café est remonté. Encore chaud. | salon, moyen | moi:attend:choqué@-2.6 | o=trou s=pop
+Et on est devenus amis. Il me racontait ses journées. | salon, large, couchant | moi:assis:rire@-2.6 | o=trou+chaise
+Moi, je lui lisais le journal. | salon, moyen, nuit | moi:lit:content@-2.6 | o=trou
+Un soir, j'ai osé lui demander : | salon, serré, nuit | moi:parle:inquiet |
+« Ça ne vous dérange pas, de vivre au fond d'un trou ? » | salon, moyen, nuit | moi:parle:inquiet@-2.6 | o=trou
+Il y a eu un long silence. | salon, large, nuit | | o=trou s=suspense
+Puis il m'a répondu : « Au fond ? Mais… c'est vous, qui êtes au fond. » | salon, serré, nuit | moi:attend:choqué | s=suspense
+J'ai levé la tête. | salon, moyen, nuit | moi:regarde en haut:choqué |
+Au plafond, il y avait un trou. | salon, ciel, nuit | | o=trou-plafond s=boum
+Et quelqu'un venait de me jeter un croissant. | salon, moyen | moi:regarde en haut:choqué | o=croissant-tombe s=pop

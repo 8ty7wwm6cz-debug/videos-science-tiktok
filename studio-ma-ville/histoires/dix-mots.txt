@@ -1,0 +1,36 @@
+# Dix mots par jour
+!marchand {"nom":"Le marchand de mots","peau":"#d9a273","haut":"#3a4055","bas":"#23273a","cheveux":"#1c1410","coiffure":"pics","tenue":"simple","moustache":true,"lunettes":true}
+Dans ma ville, on a droit à dix mots par jour. | place, large | foule:attend:inquiet | g=10 MOTS/jaune s=ding
+Pas un de plus. | bureau, serré | policier:attend:fâché@0,3.4 | s=boum
+Si tu dépasses, tu passes la nuit au tribunal. | bureau, moyen | moi:tremble:choqué@0,3.4 | s=raté
+Avec des avocats. | bureau, moyen | docteur:parle:content@0,3.4 | s=suspense
+Muets. | bureau, serré | docteur:attend:blasé@0,3.4 | g=MUETS/rouge s=raté
+Le matin, je dis bonjour à ma voisine. | rue, moyen | moi:salue:content | g=RESTE : 9/jaune s=ding
+Elle me demande si ça va. | rue, serré | voisine:parle:clin | s=pop
+Je fais juste comme ça. | rue, moyen | moi:danse:content | s=whoosh
+Ça économise. | rue, serré | moi:attend:clin | g=RESTE : 9/vert s=ding
+Mais pourquoi ? | place, contre-plongée | moi:attend:blasé | s=pop
+Le maire a raté la fin d'un film. | salon, moyen, souvenir | maire:assis:fâché@0,1 | o=chaise s=raté
+Quelqu'un parlait. | salon, serré, souvenir | maire:attend:fâché@0,1 | s=suspense
+C'était lui. | salon, serré, souvenir | maire:parle:choqué@0,1 | g=LUI/rouge s=boum
+Au restaurant, on commande avec les mains. | restaurant, moyen | amie:pointe:inquiet | s=pop
+Lina voulait une soupe. | restaurant, serré | amie:salue:content | s=ding
+Elle a eu un cheval. | restaurant, moyen | amie:attend:choqué | g=UN CHEVAL/rouge s=raté
+Un soir, ma maison a brûlé. | rue, large, nuit | moi:court:choqué | s=sirène e=secousse
+J'appelle les pompiers. | rue, moyen, nuit | moi:téléphone:choqué | s=téléphone
+Il me restait un seul mot. | rue, serré, nuit | moi:téléphone:inquiet | g=RESTE : 1/rouge s=suspense
+J'ai dit : « Allô ? » | rue, contre-plongée, nuit | moi:téléphone:choqué | g=RESTE : 0/rouge s=boum
+Du coup, les gens achètent des mots. | rue, moyen, nuit | marchand:attend:clin | s=suspense
+« Oui », c'est deux euros. | rue, serré, nuit | marchand:parle:blasé | g=OUI : 2 €/vert s=ding
+« Je t'aime », c'est une voiture. | rue, large, nuit | marchand:pointe:clin | o=voiture s=whoosh
+Et le maire ? | place, serré | moi:attend:inquiet | s=pop
+Lui, il économise depuis trente ans. | bureau, moyen | maire:attend:clin@0,3.4 | g=30 ANS/jaune s=suspense
+Pour faire le plus beau discours du monde. | estrade, contre-plongée | maire:salue:content | s=applaudissements
+Lundi, toute la ville est venue. | place, large | foule:saute:rire | s=applaudissements
+Il est monté sur l'estrade. | estrade, large | maire:marche:content | s=ding
+Il a pris le micro. | estrade, moyen | maire:attend:content | o=micro s=suspense
+Cent mille mots. | estrade, serré | maire:attend:clin | o=micro g=100 000 MOTS/jaune s=ding
+Il a ouvert la bouche. | estrade, contre-plongée | maire:parle:content | o=micro s=suspense
+Et il a dit : « Euh. » | estrade, serré | maire:parle:inquiet | o=micro s=raté
+Depuis, il cherche la suite. | estrade, serré | maire:parle:choqué | o=micro s=pop
+On est jeudi. | place, large, nuit | foule:couché:dort | g=IL CONTINUE/rouge s=boum

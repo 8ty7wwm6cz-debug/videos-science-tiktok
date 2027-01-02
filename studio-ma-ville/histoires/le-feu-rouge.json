@@ -1,0 +1,1553 @@
+{
+ "titre": "Le feu rouge",
+ "troupe": {
+  "dame": {
+   "nom": "La dame",
+   "peau": "#d9a273",
+   "haut": "#c9502f",
+   "bas": "#33415e",
+   "cheveux": "#2a1b14",
+   "coiffure": "chignon",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, il y a un feu rouge qui n'est jamais passé au vert.",
+   "lieu": "feu rouge",
+   "plan": "avance",
+   "acteurs": [],
+   "objets": [
+    "feu"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Je suis arrivé devant un mardi, avec un colis urgent.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "content",
+     "x": 0.0,
+     "z": -1.0
+    }
+   ],
+   "objets": [
+    "colis",
+    "file",
+    "feu"
+   ]
+  },
+  {
+   "texte": "J'ai attendu une minute. Puis dix.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file"
+   ]
+  },
+  {
+   "texte": "Alors, j'ai demandé à la dame devant moi : « Il est long, non ? »",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "dame",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 2.0
+    }
+   ],
+   "objets": [
+    "file"
+   ]
+  },
+  {
+   "texte": "Elle m'a répondu : « Onze ans. »",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "dame",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file"
+   ],
+   "gros": "11 ANS",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "J'ai ri.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "file"
+   ]
+  },
+  {
+   "texte": "Pas elle.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "dame",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Derrière, entre les voitures, il y avait un marché, une école, et même un maire.",
+   "lieu": "feu rouge",
+   "plan": "survol",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Un vrai maire. Il était parti acheter du lait.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "J'ai demandé : « Mais pourquoi personne ne passe ? »",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Tout le monde m'a regardé.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Ben… parce que c'est rouge. »",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le premier soir, j'ai dormi dans ma camionnette.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "dort",
+     "x": 0.6
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "camionnette",
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Le deuxième, la voiture numéro quatre m'a invité à dîner.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content",
+     "x": -2.2
+    },
+    {
+     "qui": "amie",
+     "fait": "salue",
+     "air": "content",
+     "x": 2.2
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "C'est là que j'ai rencontré Lina. Elle attendait depuis trois ans.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Au printemps, on s'est mariés. Entre deux camions.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content",
+     "x": -1.5
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content",
+     "x": 1.5
+    }
+   ],
+   "objets": [
+    "arche",
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Et puis, un matin : clic.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le feu est passé au vert.",
+   "lieu": "feu rouge",
+   "plan": "avance",
+   "acteurs": [],
+   "temps": "couchant",
+   "objets": [
+    "feu-passe"
+   ],
+   "gros": "VERT",
+   "couleur": "vert",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Onze ans qu'on attendait ça.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Personne n'a bougé.",
+   "lieu": "feu rouge",
+   "plan": "survol",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie",
+    "feu-vert"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "On avait nos amis, ici. Nos dimanches. Notre vie.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 2.0
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Le maire pleurait. Il m'a dit : « Vas-y, toi. T'as un colis. »",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Alors, j'ai démarré. J'ai avancé d'un mètre.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "salue",
+     "air": "inquiet",
+     "x": 1.4
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "camionnette-avance",
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Et le feu est repassé au rouge.",
+   "lieu": "feu rouge",
+   "plan": "avance",
+   "acteurs": [],
+   "temps": "couchant",
+   "objets": [
+    "feu-repasse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Toute la ville a applaudi.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie",
+    "feu"
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Ah, et le colis ?",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il était pour la voiture de devant.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "dame",
+     "fait": "porte",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "colis",
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "boum"
+   ]
+  }
+ ],
+ "voix": "voix/le-feu-rouge.mp3",
+ "duree": 57.66,
+ "debuts": [
+  0,
+  3.0,
+  5.74,
+  7.48,
+  10.68,
+  12.78,
+  13.69,
+  14.36,
+  18.17,
+  20.73,
+  22.89,
+  24.24,
+  25.97,
+  27.91,
+  30.98,
+  33.35,
+  36.53,
+  38.45,
+  39.8,
+  41.24,
+  42.3,
+  45.63,
+  48.84,
+  51.5,
+  52.82,
+  54.58,
+  55.87
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.1,
+   0.21
+  ],
+  [
+   "ma",
+   0.21,
+   0.33
+  ],
+  [
+   "ville",
+   0.33,
+   0.97
+  ],
+  [
+   "il",
+   0.97,
+   1.08
+  ],
+  [
+   "y",
+   1.08,
+   1.15
+  ],
+  [
+   "a",
+   1.15,
+   1.23
+  ],
+  [
+   "un",
+   1.23,
+   1.3
+  ],
+  [
+   "feu",
+   1.3,
+   1.49
+  ],
+  [
+   "rouge",
+   1.49,
+   1.73
+  ],
+  [
+   "qui",
+   1.73,
+   1.89
+  ],
+  [
+   "n'est",
+   1.89,
+   2.03
+  ],
+  [
+   "jamais",
+   2.03,
+   2.21
+  ],
+  [
+   "passé",
+   2.21,
+   2.55
+  ],
+  [
+   "au",
+   2.55,
+   2.71
+  ],
+  [
+   "vert",
+   2.71,
+   3.05
+  ],
+  [
+   "Je",
+   3.05,
+   3.1
+  ],
+  [
+   "suis",
+   3.1,
+   3.22
+  ],
+  [
+   "arrivé",
+   3.22,
+   3.51
+  ],
+  [
+   "devant",
+   3.51,
+   3.71
+  ],
+  [
+   "un",
+   3.71,
+   3.87
+  ],
+  [
+   "mardi",
+   3.87,
+   4.53
+  ],
+  [
+   "avec",
+   4.53,
+   4.65
+  ],
+  [
+   "un",
+   4.65,
+   4.81
+  ],
+  [
+   "colis",
+   4.81,
+   5.05
+  ],
+  [
+   "urgent",
+   5.05,
+   5.79
+  ],
+  [
+   "J'ai",
+   5.79,
+   5.88
+  ],
+  [
+   "attendu",
+   5.88,
+   6.21
+  ],
+  [
+   "une",
+   6.21,
+   6.3
+  ],
+  [
+   "minute",
+   6.3,
+   7.01
+  ],
+  [
+   "Puis",
+   7.01,
+   7.04
+  ],
+  [
+   "dix",
+   7.04,
+   7.53
+  ],
+  [
+   "Alors",
+   7.53,
+   8.31
+  ],
+  [
+   "j'ai",
+   8.31,
+   8.39
+  ],
+  [
+   "demandé",
+   8.39,
+   8.64
+  ],
+  [
+   "à",
+   8.64,
+   8.78
+  ],
+  [
+   "la",
+   8.78,
+   8.87
+  ],
+  [
+   "dame",
+   8.87,
+   9.03
+  ],
+  [
+   "devant",
+   9.03,
+   9.21
+  ],
+  [
+   "moi",
+   9.21,
+   9.99
+  ],
+  [
+   "Il",
+   9.99,
+   10.08
+  ],
+  [
+   "est",
+   10.08,
+   10.17
+  ],
+  [
+   "long",
+   10.17,
+   10.41
+  ],
+  [
+   "non?",
+   10.41,
+   10.73
+  ],
+  [
+   "Elle",
+   10.73,
+   10.83
+  ],
+  [
+   "m'a",
+   10.83,
+   10.95
+  ],
+  [
+   "répondu",
+   10.95,
+   11.91
+  ],
+  [
+   "Onze",
+   11.91,
+   12.13
+  ],
+  [
+   "ans",
+   12.13,
+   12.83
+  ],
+  [
+   "J'ai",
+   12.83,
+   13.02
+  ],
+  [
+   "ri",
+   13.02,
+   13.74
+  ],
+  [
+   "Pas",
+   13.74,
+   13.86
+  ],
+  [
+   "elle",
+   13.86,
+   14.41
+  ],
+  [
+   "Derrière",
+   14.41,
+   14.95
+  ],
+  [
+   "entre",
+   14.95,
+   15.1
+  ],
+  [
+   "les",
+   15.1,
+   15.22
+  ],
+  [
+   "voitures",
+   15.22,
+   15.89
+  ],
+  [
+   "il",
+   15.89,
+   15.99
+  ],
+  [
+   "y",
+   15.99,
+   16.04
+  ],
+  [
+   "avait",
+   16.04,
+   16.15
+  ],
+  [
+   "un",
+   16.15,
+   16.25
+  ],
+  [
+   "marché",
+   16.25,
+   16.82
+  ],
+  [
+   "une",
+   16.82,
+   16.91
+  ],
+  [
+   "école",
+   16.91,
+   17.57
+  ],
+  [
+   "et",
+   17.57,
+   17.63
+  ],
+  [
+   "même",
+   17.63,
+   17.74
+  ],
+  [
+   "un",
+   17.74,
+   17.88
+  ],
+  [
+   "maire",
+   17.88,
+   18.22
+  ],
+  [
+   "Un",
+   18.22,
+   18.32
+  ],
+  [
+   "vrai",
+   18.32,
+   18.53
+  ],
+  [
+   "maire",
+   18.53,
+   19.22
+  ],
+  [
+   "Il",
+   19.22,
+   19.28
+  ],
+  [
+   "était",
+   19.28,
+   19.44
+  ],
+  [
+   "parti",
+   19.44,
+   19.73
+  ],
+  [
+   "acheter",
+   19.73,
+   20.0
+  ],
+  [
+   "du",
+   20.0,
+   20.09
+  ],
+  [
+   "lait",
+   20.09,
+   20.78
+  ],
+  [
+   "J'ai",
+   20.78,
+   20.87
+  ],
+  [
+   "demandé",
+   20.87,
+   21.74
+  ],
+  [
+   "Mais",
+   21.74,
+   21.83
+  ],
+  [
+   "pourquoi",
+   21.83,
+   22.06
+  ],
+  [
+   "personne",
+   22.06,
+   22.35
+  ],
+  [
+   "ne",
+   22.35,
+   22.54
+  ],
+  [
+   "passe?",
+   22.54,
+   22.94
+  ],
+  [
+   "Tout",
+   22.94,
+   23.02
+  ],
+  [
+   "le",
+   23.02,
+   23.13
+  ],
+  [
+   "monde",
+   23.13,
+   23.27
+  ],
+  [
+   "m'a",
+   23.27,
+   23.43
+  ],
+  [
+   "regardé",
+   23.43,
+   24.29
+  ],
+  [
+   "Ben",
+   24.29,
+   25.05
+  ],
+  [
+   "parce",
+   25.05,
+   25.14
+  ],
+  [
+   "que",
+   25.14,
+   25.25
+  ],
+  [
+   "c'est",
+   25.25,
+   25.39
+  ],
+  [
+   "rouge",
+   25.39,
+   26.02
+  ],
+  [
+   "Le",
+   26.02,
+   26.09
+  ],
+  [
+   "premier",
+   26.09,
+   26.29
+  ],
+  [
+   "soir",
+   26.29,
+   26.86
+  ],
+  [
+   "j'ai",
+   26.86,
+   26.95
+  ],
+  [
+   "dormi",
+   26.95,
+   27.2
+  ],
+  [
+   "dans",
+   27.2,
+   27.27
+  ],
+  [
+   "ma",
+   27.27,
+   27.36
+  ],
+  [
+   "camionnette",
+   27.36,
+   27.96
+  ],
+  [
+   "Le",
+   27.96,
+   28.06
+  ],
+  [
+   "deuxième",
+   28.06,
+   28.78
+  ],
+  [
+   "la",
+   28.78,
+   28.87
+  ],
+  [
+   "voiture",
+   28.87,
+   29.08
+  ],
+  [
+   "numéro",
+   29.08,
+   29.24
+  ],
+  [
+   "quatre",
+   29.24,
+   29.59
+  ],
+  [
+   "m'a",
+   29.59,
+   29.81
+  ],
+  [
+   "invité",
+   29.81,
+   30.08
+  ],
+  [
+   "à",
+   30.08,
+   30.17
+  ],
+  [
+   "dîner",
+   30.17,
+   31.03
+  ],
+  [
+   "C'est",
+   31.03,
+   31.12
+  ],
+  [
+   "là",
+   31.12,
+   31.2
+  ],
+  [
+   "que",
+   31.2,
+   31.33
+  ],
+  [
+   "j'ai",
+   31.33,
+   31.44
+  ],
+  [
+   "rencontré",
+   31.44,
+   31.76
+  ],
+  [
+   "Lina",
+   31.76,
+   32.33
+  ],
+  [
+   "Elle",
+   32.33,
+   32.4
+  ],
+  [
+   "attendait",
+   32.4,
+   32.7
+  ],
+  [
+   "depuis",
+   32.7,
+   32.85
+  ],
+  [
+   "trois",
+   32.85,
+   33.17
+  ],
+  [
+   "ans",
+   33.17,
+   33.4
+  ],
+  [
+   "Au",
+   33.4,
+   33.53
+  ],
+  [
+   "printemps",
+   33.53,
+   34.17
+  ],
+  [
+   "on",
+   34.17,
+   34.24
+  ],
+  [
+   "s'est",
+   34.24,
+   34.44
+  ],
+  [
+   "mariés",
+   34.44,
+   35.28
+  ],
+  [
+   "Entre",
+   35.28,
+   35.43
+  ],
+  [
+   "deux",
+   35.43,
+   35.67
+  ],
+  [
+   "camions",
+   35.67,
+   36.58
+  ],
+  [
+   "Et",
+   36.58,
+   36.72
+  ],
+  [
+   "puis",
+   36.72,
+   37.28
+  ],
+  [
+   "un",
+   37.28,
+   37.36
+  ],
+  [
+   "matin",
+   37.36,
+   38.07
+  ],
+  [
+   "clic",
+   38.07,
+   38.5
+  ],
+  [
+   "Le",
+   38.5,
+   38.58
+  ],
+  [
+   "feu",
+   38.58,
+   38.8
+  ],
+  [
+   "est",
+   38.8,
+   38.94
+  ],
+  [
+   "passé",
+   38.94,
+   39.1
+  ],
+  [
+   "au",
+   39.1,
+   39.28
+  ],
+  [
+   "vert",
+   39.28,
+   39.85
+  ],
+  [
+   "Onze",
+   39.85,
+   40.05
+  ],
+  [
+   "ans",
+   40.05,
+   40.14
+  ],
+  [
+   "qu'on",
+   40.14,
+   40.3
+  ],
+  [
+   "attendait",
+   40.3,
+   40.62
+  ],
+  [
+   "ça",
+   40.62,
+   41.29
+  ],
+  [
+   "Personne",
+   41.29,
+   41.6
+  ],
+  [
+   "n'a",
+   41.6,
+   41.67
+  ],
+  [
+   "bougé",
+   41.67,
+   42.35
+  ],
+  [
+   "On",
+   42.35,
+   42.45
+  ],
+  [
+   "avait",
+   42.45,
+   42.58
+  ],
+  [
+   "nos",
+   42.58,
+   42.72
+  ],
+  [
+   "amis",
+   42.72,
+   43.19
+  ],
+  [
+   "ici",
+   43.19,
+   44.01
+  ],
+  [
+   "Nos",
+   44.01,
+   44.08
+  ],
+  [
+   "dimanches",
+   44.08,
+   44.85
+  ],
+  [
+   "Notre",
+   44.85,
+   44.96
+  ],
+  [
+   "vie",
+   44.96,
+   45.68
+  ],
+  [
+   "Le",
+   45.68,
+   45.76
+  ],
+  [
+   "maire",
+   45.76,
+   46.0
+  ],
+  [
+   "pleurait",
+   46.0,
+   46.67
+  ],
+  [
+   "Il",
+   46.67,
+   46.74
+  ],
+  [
+   "m'a",
+   46.74,
+   46.88
+  ],
+  [
+   "dit",
+   46.88,
+   47.5
+  ],
+  [
+   "Vas-y",
+   47.5,
+   47.84
+  ],
+  [
+   "toi",
+   47.84,
+   48.26
+  ],
+  [
+   "T'as",
+   48.26,
+   48.4
+  ],
+  [
+   "un",
+   48.4,
+   48.47
+  ],
+  [
+   "colis",
+   48.47,
+   48.89
+  ],
+  [
+   "Alors",
+   48.89,
+   49.12
+  ],
+  [
+   "j'ai",
+   49.12,
+   49.25
+  ],
+  [
+   "démarré",
+   49.25,
+   50.23
+  ],
+  [
+   "J'ai",
+   50.23,
+   50.32
+  ],
+  [
+   "avancé",
+   50.32,
+   50.64
+  ],
+  [
+   "d'un",
+   50.64,
+   50.79
+  ],
+  [
+   "mètre",
+   50.79,
+   51.55
+  ],
+  [
+   "Et",
+   51.55,
+   51.61
+  ],
+  [
+   "le",
+   51.61,
+   51.7
+  ],
+  [
+   "feu",
+   51.7,
+   51.89
+  ],
+  [
+   "est",
+   51.89,
+   51.98
+  ],
+  [
+   "repassé",
+   51.98,
+   52.37
+  ],
+  [
+   "au",
+   52.37,
+   52.45
+  ],
+  [
+   "rouge",
+   52.45,
+   52.87
+  ],
+  [
+   "Toute",
+   52.87,
+   53.04
+  ],
+  [
+   "la",
+   53.04,
+   53.15
+  ],
+  [
+   "ville",
+   53.15,
+   53.31
+  ],
+  [
+   "a",
+   53.31,
+   53.49
+  ],
+  [
+   "applaudi",
+   53.49,
+   54.59
+  ],
+  [
+   "Ah",
+   54.63,
+   54.93
+  ],
+  [
+   "et",
+   54.93,
+   54.99
+  ],
+  [
+   "le",
+   54.99,
+   55.12
+  ],
+  [
+   "colis?",
+   55.12,
+   55.92
+  ],
+  [
+   "Il",
+   55.92,
+   55.99
+  ],
+  [
+   "était",
+   55.99,
+   56.13
+  ],
+  [
+   "pour",
+   56.13,
+   56.29
+  ],
+  [
+   "la",
+   56.29,
+   56.38
+  ],
+  [
+   "voiture",
+   56.38,
+   56.62
+  ],
+  [
+   "de",
+   56.62,
+   56.74
+  ],
+  [
+   "devant",
+   56.74,
+   57.36
+  ]
+ ]
+}

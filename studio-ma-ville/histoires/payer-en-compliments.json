@@ -1,0 +1,1581 @@
+{
+ "titre": "On paie en compliments",
+ "troupe": {
+  "pieds": {
+   "nom": "Le docteur, pieds nus",
+   "peau": "#8a5637",
+   "haut": "#ffffff",
+   "bas": "#5bb8c9",
+   "cheveux": "#1c1410",
+   "coiffure": "courte",
+   "chapeau": "docteur",
+   "tenue": "blouse",
+   "lunettes": true,
+   "chaussures": "#8a5637"
+  },
+  "bandit": {
+   "nom": "Le voleur",
+   "peau": "#d9a273",
+   "haut": "#2b2b33",
+   "bas": "#2b2b33",
+   "cheveux": "#1c1410",
+   "coiffure": "chauve",
+   "chapeau": "casquette",
+   "logo": "BANDIT",
+   "tenue": "simple",
+   "chaussures": "#fff"
+  },
+  "caissiere": {
+   "nom": "La caissière",
+   "peau": "#8a5637",
+   "haut": "#e8402a",
+   "bas": "#33507d",
+   "cheveux": "#1c1410",
+   "coiffure": "afro",
+   "tenue": "simple",
+   "chaussures": "#fff"
+  },
+  "riche": {
+   "nom": "Le beau parleur",
+   "peau": "#f0b98d",
+   "haut": "#5a2d82",
+   "bas": "#5a2d82",
+   "cheveux": "#f0cf6a",
+   "coiffure": "pics",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "chaussures": "#f7c93b"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, on ne paie pas avec de l'argent.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On paie avec des compliments.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "gros": "COMPLIMENTS",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "« Vos yeux sont magnifiques. »",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "caissiere",
+     "fait": "attend",
+     "air": "rire",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Une baguette.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "baguette"
+   ],
+   "gros": "1 BAGUETTE",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "« Vous sentez bon. »",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un café.",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "rire"
+    }
+   ],
+   "gros": "1 CAFÉ",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "« Vous êtes moins bête que votre frère. »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Ça, c'est de la petite monnaie.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "gros": "2 CENTIMES",
+   "couleur": "rouge",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire avait perdu son portefeuille.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Pas son charme.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Depuis, les riches, ce sont les menteurs.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Lui, il a une piscine.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "salue",
+     "air": "clin",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "gros": "RICHE",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il a dit à un lampadaire qu'il était élégant.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.5
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Mme Biscotte, elle, dit toujours la vérité.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle vit dans un carton.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "tremble",
+     "air": "fâché"
+    }
+   ],
+   "temps": "pluie",
+   "objets": [
+    "colis"
+   ],
+   "gros": "PAUVRE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Hier, il y a eu un braquage.",
+   "lieu": "magasin",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "pointe",
+     "air": "fâché",
+     "x": -1.7
+    },
+    {
+     "qui": "caissiere",
+     "fait": "tremble",
+     "air": "choqué",
+     "x": 1.7
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "« Dites-moi que je suis beau !",
+   "lieu": "magasin",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Vite ! »",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "gros": "VITE !",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Il est reparti avec quatre-vingts compliments.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "court",
+     "air": "rire",
+     "vers": "droite"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "+ 80",
+   "couleur": "vert",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Et il pleurait un peu.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "bandit",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Moi, je suis nul en compliments.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Une fois, j'ai dit : « Jolies chaussures. »",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "docteur",
+     "fait": "regarde en haut",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il était pieds nus.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "pieds",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "J'ai une dette de trois ans.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "3 ANS",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, ce matin, je suis allé voir Lina.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "inquiet",
+     "vers": "droite",
+     "x": -1.8
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content",
+     "x": 2.2
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "J'ai respiré un grand coup.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et j'ai dit : « Je t'aime. »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content",
+     "x": -1.9
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "temps": "couchant",
+   "gros": "JE T'AIME",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Silence.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": -1.9
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "C'est le plus gros billet qui existe.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "ÉNORME",
+   "couleur": "vert",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Elle m'a regardé.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Elle a cherché dans ses poches.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et elle a répondu :",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Désolée, je n'ai pas la monnaie. »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "PAS LA MONNAIE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  }
+ ],
+ "voix": "voix/payer-en-compliments.mp3",
+ "duree": 48.96,
+ "debuts": [
+  0,
+  1.91,
+  3.51,
+  4.83,
+  5.81,
+  6.63,
+  7.43,
+  9.01,
+  10.55,
+  11.49,
+  13.17,
+  14.15,
+  16.37,
+  17.77,
+  19.69,
+  22.07,
+  23.23,
+  24.77,
+  25.85,
+  26.35,
+  28.29,
+  29.07,
+  31.25,
+  33.33,
+  34.35,
+  35.69,
+  37.49,
+  38.63,
+  40.75,
+  41.65,
+  43.53,
+  44.51,
+  45.53,
+  46.89
+ ],
+ "mots": [
+  [
+   "Dans",
+   0,
+   0.12
+  ],
+  [
+   "ma",
+   0.12,
+   0.24
+  ],
+  [
+   "ville",
+   0.24,
+   0.66
+  ],
+  [
+   "on",
+   0.66,
+   0.76
+  ],
+  [
+   "ne",
+   0.76,
+   0.86
+  ],
+  [
+   "paie",
+   0.86,
+   0.96
+  ],
+  [
+   "pas",
+   0.96,
+   1.14
+  ],
+  [
+   "avec",
+   1.14,
+   1.28
+  ],
+  [
+   "de",
+   1.28,
+   1.42
+  ],
+  [
+   "l'argent",
+   1.42,
+   1.96
+  ],
+  [
+   "On",
+   1.96,
+   2.06
+  ],
+  [
+   "paie",
+   2.06,
+   2.26
+  ],
+  [
+   "avec",
+   2.26,
+   2.48
+  ],
+  [
+   "des",
+   2.48,
+   2.64
+  ],
+  [
+   "compliments",
+   2.64,
+   3.56
+  ],
+  [
+   "Vos",
+   3.56,
+   3.7
+  ],
+  [
+   "yeux",
+   3.7,
+   3.84
+  ],
+  [
+   "sont",
+   3.84,
+   4.02
+  ],
+  [
+   "magnifiques",
+   4.02,
+   4.88
+  ],
+  [
+   "Une",
+   4.88,
+   5.0
+  ],
+  [
+   "baguette",
+   5.0,
+   5.86
+  ],
+  [
+   "Vous",
+   5.86,
+   5.96
+  ],
+  [
+   "sentez",
+   5.96,
+   6.16
+  ],
+  [
+   "bon",
+   6.16,
+   6.68
+  ],
+  [
+   "Un",
+   6.68,
+   6.8
+  ],
+  [
+   "café",
+   6.8,
+   7.48
+  ],
+  [
+   "Vous",
+   7.48,
+   7.6
+  ],
+  [
+   "êtes",
+   7.6,
+   7.74
+  ],
+  [
+   "moins",
+   7.74,
+   7.9
+  ],
+  [
+   "bête",
+   7.9,
+   8.06
+  ],
+  [
+   "que",
+   8.06,
+   8.2
+  ],
+  [
+   "votre",
+   8.2,
+   8.36
+  ],
+  [
+   "frère",
+   8.36,
+   9.06
+  ],
+  [
+   "Ça",
+   9.06,
+   9.56
+  ],
+  [
+   "c'est",
+   9.56,
+   9.62
+  ],
+  [
+   "de",
+   9.62,
+   9.68
+  ],
+  [
+   "la",
+   9.68,
+   9.76
+  ],
+  [
+   "petite",
+   9.76,
+   9.94
+  ],
+  [
+   "monnaie",
+   9.94,
+   10.6
+  ],
+  [
+   "Mais",
+   10.6,
+   10.76
+  ],
+  [
+   "pourquoi?",
+   10.76,
+   11.54
+  ],
+  [
+   "Le",
+   11.54,
+   11.66
+  ],
+  [
+   "maire",
+   11.66,
+   11.86
+  ],
+  [
+   "avait",
+   11.86,
+   12.0
+  ],
+  [
+   "perdu",
+   12.0,
+   12.22
+  ],
+  [
+   "son",
+   12.22,
+   12.38
+  ],
+  [
+   "portefeuille",
+   12.38,
+   13.22
+  ],
+  [
+   "Pas",
+   13.22,
+   13.36
+  ],
+  [
+   "son",
+   13.36,
+   13.5
+  ],
+  [
+   "charme",
+   13.5,
+   14.2
+  ],
+  [
+   "Depuis",
+   14.2,
+   14.74
+  ],
+  [
+   "les",
+   14.74,
+   14.86
+  ],
+  [
+   "riches",
+   14.86,
+   15.15
+  ],
+  [
+   "ce",
+   15.15,
+   15.38
+  ],
+  [
+   "sont",
+   15.38,
+   15.52
+  ],
+  [
+   "les",
+   15.52,
+   15.62
+  ],
+  [
+   "menteurs",
+   15.62,
+   16.42
+  ],
+  [
+   "Lui",
+   16.42,
+   16.86
+  ],
+  [
+   "il",
+   16.86,
+   16.94
+  ],
+  [
+   "a",
+   16.94,
+   17.02
+  ],
+  [
+   "une",
+   17.02,
+   17.12
+  ],
+  [
+   "piscine",
+   17.12,
+   17.82
+  ],
+  [
+   "Il",
+   17.82,
+   17.94
+  ],
+  [
+   "a",
+   17.94,
+   18.02
+  ],
+  [
+   "dit",
+   18.02,
+   18.14
+  ],
+  [
+   "à",
+   18.14,
+   18.22
+  ],
+  [
+   "un",
+   18.22,
+   18.28
+  ],
+  [
+   "lampadaire",
+   18.28,
+   18.7
+  ],
+  [
+   "qu'il",
+   18.7,
+   18.82
+  ],
+  [
+   "était",
+   18.82,
+   18.98
+  ],
+  [
+   "élégant",
+   18.98,
+   19.74
+  ],
+  [
+   "Mme",
+   19.74,
+   19.96
+  ],
+  [
+   "Biscotte",
+   19.96,
+   20.46
+  ],
+  [
+   "elle",
+   20.46,
+   20.72
+  ],
+  [
+   "dit",
+   20.72,
+   21.02
+  ],
+  [
+   "toujours",
+   21.02,
+   21.34
+  ],
+  [
+   "la",
+   21.34,
+   21.5
+  ],
+  [
+   "vérité",
+   21.5,
+   22.12
+  ],
+  [
+   "Elle",
+   22.12,
+   22.26
+  ],
+  [
+   "vit",
+   22.26,
+   22.36
+  ],
+  [
+   "dans",
+   22.36,
+   22.48
+  ],
+  [
+   "un",
+   22.48,
+   22.64
+  ],
+  [
+   "carton",
+   22.64,
+   23.28
+  ],
+  [
+   "Hier",
+   23.28,
+   23.7
+  ],
+  [
+   "il",
+   23.7,
+   23.8
+  ],
+  [
+   "y",
+   23.8,
+   23.9
+  ],
+  [
+   "a",
+   23.9,
+   23.92
+  ],
+  [
+   "eu",
+   23.92,
+   24.0
+  ],
+  [
+   "un",
+   24.0,
+   24.1
+  ],
+  [
+   "braquage",
+   24.1,
+   24.82
+  ],
+  [
+   "Dites-moi",
+   24.82,
+   25.12
+  ],
+  [
+   "que",
+   25.12,
+   25.2
+  ],
+  [
+   "je",
+   25.2,
+   25.28
+  ],
+  [
+   "suis",
+   25.28,
+   25.44
+  ],
+  [
+   "beau!",
+   25.44,
+   25.9
+  ],
+  [
+   "Vite!",
+   25.9,
+   26.4
+  ],
+  [
+   "Il",
+   26.4,
+   26.56
+  ],
+  [
+   "est",
+   26.56,
+   26.62
+  ],
+  [
+   "reparti",
+   26.62,
+   26.94
+  ],
+  [
+   "avec",
+   26.94,
+   27.08
+  ],
+  [
+   "quatre-vingts",
+   27.08,
+   27.46
+  ],
+  [
+   "compliments",
+   27.46,
+   28.34
+  ],
+  [
+   "Et",
+   28.34,
+   28.5
+  ],
+  [
+   "il",
+   28.5,
+   28.58
+  ],
+  [
+   "pleurait",
+   28.58,
+   28.86
+  ],
+  [
+   "un",
+   28.86,
+   29.02
+  ],
+  [
+   "peu",
+   29.02,
+   29.12
+  ],
+  [
+   "Moi",
+   29.12,
+   30.06
+  ],
+  [
+   "je",
+   30.06,
+   30.18
+  ],
+  [
+   "suis",
+   30.18,
+   30.26
+  ],
+  [
+   "nul",
+   30.26,
+   30.46
+  ],
+  [
+   "en",
+   30.46,
+   30.58
+  ],
+  [
+   "compliments",
+   30.58,
+   31.3
+  ],
+  [
+   "Une",
+   31.3,
+   31.46
+  ],
+  [
+   "fois",
+   31.46,
+   31.74
+  ],
+  [
+   "j'ai",
+   31.74,
+   31.84
+  ],
+  [
+   "dit",
+   31.84,
+   32.4
+  ],
+  [
+   "Jolies",
+   32.4,
+   32.6
+  ],
+  [
+   "chaussures",
+   32.6,
+   33.38
+  ],
+  [
+   "Il",
+   33.38,
+   33.48
+  ],
+  [
+   "était",
+   33.48,
+   33.62
+  ],
+  [
+   "pieds",
+   33.62,
+   33.88
+  ],
+  [
+   "nus",
+   33.88,
+   34.4
+  ],
+  [
+   "J'ai",
+   34.4,
+   34.58
+  ],
+  [
+   "une",
+   34.58,
+   34.68
+  ],
+  [
+   "dette",
+   34.68,
+   34.8
+  ],
+  [
+   "de",
+   34.8,
+   34.95
+  ],
+  [
+   "trois",
+   34.95,
+   35.24
+  ],
+  [
+   "ans",
+   35.24,
+   35.74
+  ],
+  [
+   "Alors",
+   35.74,
+   35.84
+  ],
+  [
+   "ce",
+   35.84,
+   36.0
+  ],
+  [
+   "matin",
+   36.0,
+   36.44
+  ],
+  [
+   "je",
+   36.44,
+   36.52
+  ],
+  [
+   "suis",
+   36.52,
+   36.64
+  ],
+  [
+   "allé",
+   36.64,
+   36.82
+  ],
+  [
+   "voir",
+   36.82,
+   36.96
+  ],
+  [
+   "Lina",
+   36.96,
+   37.54
+  ],
+  [
+   "J'ai",
+   37.54,
+   37.7
+  ],
+  [
+   "respiré",
+   37.7,
+   38.08
+  ],
+  [
+   "un",
+   38.08,
+   38.18
+  ],
+  [
+   "grand",
+   38.18,
+   38.4
+  ],
+  [
+   "coup",
+   38.4,
+   38.68
+  ],
+  [
+   "Et",
+   38.68,
+   39.16
+  ],
+  [
+   "j'ai",
+   39.16,
+   39.3
+  ],
+  [
+   "dit",
+   39.3,
+   39.94
+  ],
+  [
+   "Je",
+   39.94,
+   40.06
+  ],
+  [
+   "t'aime",
+   40.06,
+   40.8
+  ],
+  [
+   "Silence",
+   40.8,
+   41.7
+  ],
+  [
+   "C'est",
+   41.7,
+   41.86
+  ],
+  [
+   "le",
+   41.86,
+   41.94
+  ],
+  [
+   "plus",
+   41.94,
+   42.1
+  ],
+  [
+   "gros",
+   42.1,
+   42.42
+  ],
+  [
+   "billet",
+   42.42,
+   42.68
+  ],
+  [
+   "qui",
+   42.68,
+   42.78
+  ],
+  [
+   "existe",
+   42.78,
+   43.58
+  ],
+  [
+   "Elle",
+   43.58,
+   43.7
+  ],
+  [
+   "m'a",
+   43.7,
+   43.84
+  ],
+  [
+   "regardé",
+   43.84,
+   44.56
+  ],
+  [
+   "Elle",
+   44.56,
+   44.64
+  ],
+  [
+   "a",
+   44.64,
+   44.72
+  ],
+  [
+   "cherché",
+   44.72,
+   45.0
+  ],
+  [
+   "dans",
+   45.0,
+   45.1
+  ],
+  [
+   "ses",
+   45.1,
+   45.24
+  ],
+  [
+   "poches",
+   45.24,
+   45.58
+  ],
+  [
+   "Et",
+   45.58,
+   45.92
+  ],
+  [
+   "elle",
+   45.92,
+   46.0
+  ],
+  [
+   "a",
+   46.0,
+   46.06
+  ],
+  [
+   "répondu",
+   46.06,
+   46.94
+  ],
+  [
+   "Désolée",
+   46.94,
+   47.58
+  ],
+  [
+   "je",
+   47.58,
+   47.66
+  ],
+  [
+   "n'ai",
+   47.66,
+   47.72
+  ],
+  [
+   "pas",
+   47.72,
+   47.82
+  ],
+  [
+   "la",
+   47.82,
+   47.92
+  ],
+  [
+   "monnaie",
+   47.92,
+   48.66
+  ]
+ ]
+}

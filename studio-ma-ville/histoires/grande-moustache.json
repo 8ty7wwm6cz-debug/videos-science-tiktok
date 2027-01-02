@@ -1,0 +1,1543 @@
+{
+ "titre": "La plus longue moustache",
+ "troupe": {
+  "mairem": {
+   "nom": "Le maire, grande moustache",
+   "peau": "#f6cfae",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#f08a3c",
+   "coiffure": "courte",
+   "tenue": "maire",
+   "chaussures": "#2a1b14",
+   "chapeau": "maire",
+   "moustache": 4
+  },
+  "mairenu": {
+   "nom": "Le maire, sans moustache",
+   "peau": "#f6cfae",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#e9e4da",
+   "coiffure": "courte",
+   "tenue": "maire",
+   "chaussures": "#2a1b14",
+   "chapeau": "maire",
+   "moustache": false
+  },
+  "moim": {
+   "nom": "Moi, trois poils",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "chaussures": "#e8402a",
+   "moustache": 0.5
+  },
+  "voisinem": {
+   "nom": "Mme Biscotte à moustache",
+   "peau": "#f2c5a5",
+   "haut": "#b48be8",
+   "bas": "#f2c5a5",
+   "cheveux": "#e6e0f0",
+   "coiffure": "bigoudis",
+   "tenue": "robe",
+   "lunettes": true,
+   "chaussures": "#ff7fb0",
+   "moustache": 2
+  },
+  "policierm": {
+   "nom": "Le policier à moustache",
+   "peau": "#7a4a30",
+   "haut": "#27408f",
+   "bas": "#1a2b5e",
+   "cheveux": "#1c1410",
+   "coiffure": "chauve",
+   "chapeau": "police",
+   "tenue": "uniforme",
+   "chaussures": "#15182a",
+   "moustache": 1.4
+  },
+  "bebe": {
+   "nom": "Le bébé à moustache",
+   "peau": "#f3c29b",
+   "haut": "#8fd3ff",
+   "bas": "#8fd3ff",
+   "cheveux": "#7a4a2a",
+   "coiffure": "chauve",
+   "tenue": "simple",
+   "moustache": 2.6
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, plus ta moustache est longue,",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policierm",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "plus tu commandes.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policierm",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "gros": "CHEF",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai trois poils.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "gros": "3 POILS",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors je porte les courses de tout le monde.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "porte",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Même celles de Mme Biscotte.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisinem",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Elle, sa moustache fait un mètre.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisinem",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "gros": "1 MÈTRE",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Elle est chef de la police.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisinem",
+     "fait": "parle",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Mais le plus grand chef,",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "c'est le maire.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "gros": "LE MAIRE",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Sa moustache a sa propre place de parking.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "clin",
+     "x": -1.6
+    }
+   ],
+   "panneau": "RÉSERVÉ",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Quand il tourne la tête,",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "danse",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "trois personnes tombent.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "tombe",
+     "air": "choqué",
+     "x": -2.4
+    },
+    {
+     "qui": "policierm",
+     "fait": "tombe",
+     "air": "choqué",
+     "x": 0.0
+    },
+    {
+     "qui": "amie",
+     "fait": "tombe",
+     "air": "choqué",
+     "x": 2.4
+    }
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un jour, quelqu'un lui a dit :",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "pointe",
+     "air": "rire"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Jolie, votre petite moustache. »",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Petite.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "PETITE ?",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Il a pleuré pendant un an.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "couché",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Et il est revenu comme ça.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Un matin, un bébé est né.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Avec une moustache.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "assis",
+     "air": "content",
+     "taille": 0.6
+    }
+   ],
+   "gros": "NÉ CE MATIN",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a été nommé ministre.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "salue",
+     "air": "rire",
+     "taille": 0.6
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le maire était jaloux.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a crié : « La mienne est plus longue ! »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Et là, sa moustache a bougé.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Toute seule.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "TOUTE SEULE",
+   "couleur": "rouge",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle a dit : « Miaou. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairem",
+     "fait": "saute",
+     "air": "choqué"
+    }
+   ],
+   "gros": "MIAOU",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "C'était son chat.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il dormait là depuis deux ans.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "gros": "2 ANS",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "En dessous, il n'y avait rien.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "ZÉRO POIL",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Le maire a perdu son travail.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "porte",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "pluie",
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Maintenant, c'est lui qui porte mes courses.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "porte",
+     "air": "blasé",
+     "x": -1.6
+    },
+    {
+     "qui": "moim",
+     "fait": "pointe",
+     "air": "rire",
+     "x": 1.6
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et le nouveau maire, c'est le chat.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "gros": "LE CHAT",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Première loi :",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policierm",
+     "fait": "lit",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "la sieste est obligatoire.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moim",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "gros": "20 HEURES PAR JOUR",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  }
+ ],
+ "voix": "voix/grande-moustache.mp3",
+ "duree": 46.82,
+ "debuts": [
+  0,
+  2.13,
+  3.33,
+  4.54,
+  6.42,
+  7.83,
+  9.94,
+  11.36,
+  12.35,
+  13.16,
+  15.53,
+  16.7,
+  17.66,
+  18.73,
+  20.27,
+  21.78,
+  22.58,
+  23.79,
+  24.87,
+  26.29,
+  27.56,
+  28.98,
+  30.02,
+  31.8,
+  33.54,
+  34.19,
+  35.64,
+  36.54,
+  37.97,
+  39.37,
+  40.88,
+  42.64,
+  44.08,
+  45.01
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.1,
+   0.21
+  ],
+  [
+   "ma",
+   0.21,
+   0.33
+  ],
+  [
+   "ville",
+   0.33,
+   0.92
+  ],
+  [
+   "plus",
+   0.92,
+   1.03
+  ],
+  [
+   "ta",
+   1.03,
+   1.19
+  ],
+  [
+   "moustache",
+   1.19,
+   1.51
+  ],
+  [
+   "est",
+   1.51,
+   1.62
+  ],
+  [
+   "longue",
+   1.62,
+   2.18
+  ],
+  [
+   "plus",
+   2.18,
+   2.28
+  ],
+  [
+   "tu",
+   2.28,
+   2.42
+  ],
+  [
+   "commandes",
+   2.42,
+   3.38
+  ],
+  [
+   "Moi",
+   3.38,
+   3.89
+  ],
+  [
+   "j'ai",
+   3.89,
+   4.01
+  ],
+  [
+   "trois",
+   4.01,
+   4.22
+  ],
+  [
+   "poils",
+   4.22,
+   4.59
+  ],
+  [
+   "Alors",
+   4.59,
+   4.75
+  ],
+  [
+   "je",
+   4.75,
+   4.95
+  ],
+  [
+   "porte",
+   4.95,
+   5.22
+  ],
+  [
+   "les",
+   5.22,
+   5.41
+  ],
+  [
+   "courses",
+   5.41,
+   5.52
+  ],
+  [
+   "de",
+   5.52,
+   5.73
+  ],
+  [
+   "tout",
+   5.73,
+   5.8
+  ],
+  [
+   "le",
+   5.8,
+   5.84
+  ],
+  [
+   "monde",
+   5.84,
+   6.47
+  ],
+  [
+   "Même",
+   6.47,
+   6.62
+  ],
+  [
+   "celles",
+   6.62,
+   6.95
+  ],
+  [
+   "de",
+   6.95,
+   7.02
+  ],
+  [
+   "Mme",
+   7.02,
+   7.22
+  ],
+  [
+   "Biscotte",
+   7.22,
+   7.88
+  ],
+  [
+   "Elle",
+   7.88,
+   8.56
+  ],
+  [
+   "sa",
+   8.56,
+   8.58
+  ],
+  [
+   "moustache",
+   8.58,
+   9.01
+  ],
+  [
+   "fait",
+   9.01,
+   9.15
+  ],
+  [
+   "un",
+   9.15,
+   9.28
+  ],
+  [
+   "mètre",
+   9.28,
+   9.99
+  ],
+  [
+   "Elle",
+   9.99,
+   10.08
+  ],
+  [
+   "est",
+   10.08,
+   10.17
+  ],
+  [
+   "chef",
+   10.17,
+   10.4
+  ],
+  [
+   "de",
+   10.4,
+   10.55
+  ],
+  [
+   "la",
+   10.55,
+   10.64
+  ],
+  [
+   "police",
+   10.64,
+   11.41
+  ],
+  [
+   "Mais",
+   11.41,
+   11.48
+  ],
+  [
+   "le",
+   11.48,
+   11.69
+  ],
+  [
+   "plus",
+   11.69,
+   11.74
+  ],
+  [
+   "grand",
+   11.74,
+   11.92
+  ],
+  [
+   "chef",
+   11.92,
+   12.4
+  ],
+  [
+   "c'est",
+   12.4,
+   12.67
+  ],
+  [
+   "le",
+   12.67,
+   12.76
+  ],
+  [
+   "maire",
+   12.76,
+   13.21
+  ],
+  [
+   "Sa",
+   13.21,
+   13.24
+  ],
+  [
+   "moustache",
+   13.24,
+   13.69
+  ],
+  [
+   "a",
+   13.69,
+   13.83
+  ],
+  [
+   "sa",
+   13.83,
+   13.96
+  ],
+  [
+   "propre",
+   13.96,
+   14.22
+  ],
+  [
+   "place",
+   14.22,
+   14.49
+  ],
+  [
+   "de",
+   14.49,
+   14.58
+  ],
+  [
+   "parking",
+   14.58,
+   15.58
+  ],
+  [
+   "Quand",
+   15.58,
+   15.65
+  ],
+  [
+   "il",
+   15.65,
+   15.8
+  ],
+  [
+   "tourne",
+   15.8,
+   16.05
+  ],
+  [
+   "la",
+   16.05,
+   16.17
+  ],
+  [
+   "tête",
+   16.17,
+   16.75
+  ],
+  [
+   "trois",
+   16.75,
+   16.96
+  ],
+  [
+   "personnes",
+   16.96,
+   17.14
+  ],
+  [
+   "tombent",
+   17.14,
+   17.71
+  ],
+  [
+   "Mais",
+   17.71,
+   17.88
+  ],
+  [
+   "pourquoi?",
+   17.88,
+   18.78
+  ],
+  [
+   "Un",
+   18.78,
+   18.87
+  ],
+  [
+   "jour",
+   18.87,
+   19.22
+  ],
+  [
+   "quelqu'un",
+   19.22,
+   19.51
+  ],
+  [
+   "lui",
+   19.51,
+   19.62
+  ],
+  [
+   "a",
+   19.62,
+   19.7
+  ],
+  [
+   "dit",
+   19.7,
+   20.32
+  ],
+  [
+   "Jolie",
+   20.32,
+   20.8
+  ],
+  [
+   "votre",
+   20.8,
+   20.89
+  ],
+  [
+   "petite",
+   20.89,
+   21.17
+  ],
+  [
+   "moustache",
+   21.17,
+   21.83
+  ],
+  [
+   "Petite",
+   21.83,
+   22.63
+  ],
+  [
+   "Il",
+   22.63,
+   22.7
+  ],
+  [
+   "a",
+   22.7,
+   22.88
+  ],
+  [
+   "pleuré",
+   22.88,
+   23.13
+  ],
+  [
+   "pendant",
+   23.13,
+   23.2
+  ],
+  [
+   "un",
+   23.2,
+   23.41
+  ],
+  [
+   "an",
+   23.41,
+   23.84
+  ],
+  [
+   "Et",
+   23.84,
+   23.89
+  ],
+  [
+   "il",
+   23.89,
+   23.97
+  ],
+  [
+   "est",
+   23.97,
+   24.06
+  ],
+  [
+   "revenu",
+   24.06,
+   24.32
+  ],
+  [
+   "comme",
+   24.32,
+   24.41
+  ],
+  [
+   "ça",
+   24.41,
+   24.92
+  ],
+  [
+   "Un",
+   24.92,
+   25.0
+  ],
+  [
+   "matin",
+   25.0,
+   25.6
+  ],
+  [
+   "un",
+   25.6,
+   25.68
+  ],
+  [
+   "bébé",
+   25.68,
+   25.91
+  ],
+  [
+   "est",
+   25.91,
+   26.02
+  ],
+  [
+   "né",
+   26.02,
+   26.34
+  ],
+  [
+   "Avec",
+   26.34,
+   26.49
+  ],
+  [
+   "une",
+   26.49,
+   26.67
+  ],
+  [
+   "moustache",
+   26.67,
+   27.61
+  ],
+  [
+   "Il",
+   27.61,
+   27.68
+  ],
+  [
+   "a",
+   27.68,
+   27.77
+  ],
+  [
+   "été",
+   27.77,
+   27.9
+  ],
+  [
+   "nommé",
+   27.9,
+   28.18
+  ],
+  [
+   "ministre",
+   28.18,
+   29.03
+  ],
+  [
+   "Le",
+   29.03,
+   29.11
+  ],
+  [
+   "maire",
+   29.11,
+   29.31
+  ],
+  [
+   "était",
+   29.31,
+   29.43
+  ],
+  [
+   "jaloux",
+   29.43,
+   30.07
+  ],
+  [
+   "Il",
+   30.07,
+   30.15
+  ],
+  [
+   "a",
+   30.15,
+   30.27
+  ],
+  [
+   "crié",
+   30.27,
+   30.87
+  ],
+  [
+   "La",
+   30.87,
+   30.95
+  ],
+  [
+   "mienne",
+   30.95,
+   31.15
+  ],
+  [
+   "est",
+   31.15,
+   31.29
+  ],
+  [
+   "plus",
+   31.29,
+   31.38
+  ],
+  [
+   "longue!",
+   31.38,
+   31.85
+  ],
+  [
+   "Et",
+   31.85,
+   31.94
+  ],
+  [
+   "là",
+   31.94,
+   32.39
+  ],
+  [
+   "sa",
+   32.39,
+   32.46
+  ],
+  [
+   "moustache",
+   32.46,
+   32.79
+  ],
+  [
+   "a",
+   32.79,
+   32.9
+  ],
+  [
+   "bougé",
+   32.9,
+   33.59
+  ],
+  [
+   "Toute",
+   33.59,
+   33.79
+  ],
+  [
+   "seule",
+   33.79,
+   34.24
+  ],
+  [
+   "Elle",
+   34.24,
+   34.31
+  ],
+  [
+   "a",
+   34.31,
+   34.42
+  ],
+  [
+   "dit",
+   34.42,
+   35.1
+  ],
+  [
+   "Miaou",
+   35.1,
+   35.69
+  ],
+  [
+   "C'était",
+   35.69,
+   35.83
+  ],
+  [
+   "son",
+   35.83,
+   35.99
+  ],
+  [
+   "chat",
+   35.99,
+   36.59
+  ],
+  [
+   "Il",
+   36.59,
+   36.67
+  ],
+  [
+   "dormait",
+   36.67,
+   36.99
+  ],
+  [
+   "là",
+   36.99,
+   37.06
+  ],
+  [
+   "depuis",
+   37.06,
+   37.25
+  ],
+  [
+   "deux",
+   37.25,
+   37.47
+  ],
+  [
+   "ans",
+   37.47,
+   38.02
+  ],
+  [
+   "En",
+   38.02,
+   38.1
+  ],
+  [
+   "dessous",
+   38.1,
+   38.75
+  ],
+  [
+   "il",
+   38.75,
+   38.83
+  ],
+  [
+   "n'y",
+   38.83,
+   38.96
+  ],
+  [
+   "avait",
+   38.96,
+   39.03
+  ],
+  [
+   "rien",
+   39.03,
+   39.42
+  ],
+  [
+   "Le",
+   39.42,
+   39.51
+  ],
+  [
+   "maire",
+   39.51,
+   39.69
+  ],
+  [
+   "a",
+   39.69,
+   39.82
+  ],
+  [
+   "perdu",
+   39.82,
+   39.94
+  ],
+  [
+   "son",
+   39.94,
+   40.1
+  ],
+  [
+   "travail",
+   40.1,
+   40.93
+  ],
+  [
+   "Maintenant",
+   40.93,
+   41.3
+  ],
+  [
+   "c'est",
+   41.3,
+   41.41
+  ],
+  [
+   "lui",
+   41.41,
+   41.5
+  ],
+  [
+   "qui",
+   41.5,
+   41.64
+  ],
+  [
+   "porte",
+   41.64,
+   41.85
+  ],
+  [
+   "mes",
+   41.85,
+   41.99
+  ],
+  [
+   "courses",
+   41.99,
+   42.69
+  ],
+  [
+   "Et",
+   42.69,
+   42.75
+  ],
+  [
+   "le",
+   42.75,
+   42.84
+  ],
+  [
+   "nouveau",
+   42.84,
+   42.98
+  ],
+  [
+   "maire",
+   42.98,
+   43.63
+  ],
+  [
+   "c'est",
+   43.63,
+   43.71
+  ],
+  [
+   "le",
+   43.71,
+   43.8
+  ],
+  [
+   "chat",
+   43.8,
+   44.13
+  ],
+  [
+   "Première",
+   44.13,
+   44.43
+  ],
+  [
+   "loi",
+   44.43,
+   45.06
+  ],
+  [
+   "la",
+   45.06,
+   45.18
+  ],
+  [
+   "sieste",
+   45.18,
+   45.54
+  ],
+  [
+   "est",
+   45.54,
+   45.66
+  ],
+  [
+   "obligatoire",
+   45.66,
+   46.52
+  ]
+ ]
+}

@@ -1,0 +1,29 @@
+# Le feu rouge
+!dame {"nom":"La dame","peau":"#d9a273","haut":"#c9502f","bas":"#33415e","cheveux":"#2a1b14","coiffure":"chignon","tenue":"simple"}
+Dans ma ville, il y a un feu rouge qui n'est jamais passé au vert. | feu rouge, avance | | o=feu s=suspense
+Je suis arrivé devant un mardi, avec un colis urgent. | feu rouge, large | moi:porte:content@0,-1 | o=colis+file+feu
+J'ai attendu une minute. Puis dix. | feu rouge, serré | moi:attend:blasé | o=file
+Alors, j'ai demandé à la dame devant moi : « Il est long, non ? » | feu rouge, moyen | moi:parle:inquiet@-2 ; dame:attend:blasé@2 | o=file
+Elle m'a répondu : « Onze ans. » | feu rouge, serré | dame:parle:blasé | o=file g=11 ANS/rouge s=boum
+J'ai ri. | feu rouge, serré | moi:attend:rire | o=file
+Pas elle. | feu rouge, serré | dame:attend:blasé | o=file s=suspense
+Derrière, entre les voitures, il y avait un marché, une école, et même un maire. | feu rouge, survol | foule:attend:content | o=file+vie
+Un vrai maire. Il était parti acheter du lait. | feu rouge, moyen | maire:salue:content | o=file+vie s=pop
+J'ai demandé : « Mais pourquoi personne ne passe ? » | feu rouge, moyen | moi:parle:inquiet | o=file+vie
+Tout le monde m'a regardé. | feu rouge, large | foule:attend:choqué | o=file+vie s=suspense
+« Ben… parce que c'est rouge. » | feu rouge, serré | maire:parle:blasé | o=file+vie s=raté
+Le premier soir, j'ai dormi dans ma camionnette. | feu rouge, large, nuit | moi:attend:dort@0.6 | o=camionnette+file+vie
+Le deuxième, la voiture numéro quatre m'a invité à dîner. | feu rouge, moyen, nuit | moi:salue:content@-2.2 ; amie:salue:content@2.2 | o=file+vie s=pop
+C'est là que j'ai rencontré Lina. Elle attendait depuis trois ans. | feu rouge, serré, nuit | amie:attend:content | o=file+vie
+Au printemps, on s'est mariés. Entre deux camions. | feu rouge, large | moi:attend:content@-1.5 ; amie:attend:content@1.5 | o=arche+file+vie s=applaudissements
+Et puis, un matin : clic. | feu rouge, serré, couchant | moi:regarde en haut:choqué | o=file+vie s=suspense
+Le feu est passé au vert. | feu rouge, avance, couchant | | o=feu-passe g=VERT/vert s=boum
+Onze ans qu'on attendait ça. | feu rouge, large, couchant | foule:regarde en haut:choqué | o=file+vie
+Personne n'a bougé. | feu rouge, survol, couchant | foule:attend:inquiet | o=file+vie+feu-vert s=suspense
+On avait nos amis, ici. Nos dimanches. Notre vie. | feu rouge, moyen, couchant | moi:attend:inquiet@-2 ; amie:attend:inquiet@2 | o=file+vie
+Le maire pleurait. Il m'a dit : « Vas-y, toi. T'as un colis. » | feu rouge, serré, couchant | maire:parle:inquiet | o=file+vie
+Alors, j'ai démarré. J'ai avancé d'un mètre. | feu rouge, large, couchant | amie:salue:inquiet@1.4 | o=camionnette-avance+file+vie s=whoosh
+Et le feu est repassé au rouge. | feu rouge, avance, couchant | | o=feu-repasse s=boum
+Toute la ville a applaudi. | feu rouge, large, couchant | foule:applaudit:rire | o=file+vie+feu s=applaudissements
+Ah, et le colis ? | feu rouge, serré | moi:attend:blasé | o=file+vie s=pop
+Il était pour la voiture de devant. | feu rouge, moyen | dame:porte:blasé | o=colis+file+vie s=boum

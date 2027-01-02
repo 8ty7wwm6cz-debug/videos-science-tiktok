@@ -1,0 +1,1525 @@
+{
+ "titre": "On applaudit tout",
+ "troupe": {
+  "voleur": {
+   "nom": "Le voleur",
+   "peau": "#e0a87c",
+   "haut": "#2b2b33",
+   "bas": "#1d1d24",
+   "cheveux": "#1c1410",
+   "coiffure": "chauve",
+   "tenue": "simple",
+   "moustache": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, on doit applaudir tout ce que font les gens.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "content"
+    }
+   ],
+   "gros": "BRAVO !",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Absolument tout.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "applaudit",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Ce matin, j'ai mis une chaussette.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Ma voisine a pleuré.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "applaudit",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "J'ai mis la deuxième.",
+   "lieu": "chambre",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "LA DEUXIÈME",
+   "couleur": "vert",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle s'est évanouie.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "À six ans, le maire a joué de la flûte.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "content",
+     "taille": 0.6
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Personne n'a applaudi.",
+   "lieu": "ecole",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "taille": 0.6
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Même sa mère a dit : « Moyen. »",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "MOYEN",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Hier, le docteur a raté une opération.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Standing ovation.",
+   "lieu": "hopital",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "salue",
+     "air": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire",
+     "x": 0.0,
+     "z": -2.0
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le patient applaudissait aussi.",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "applaudit",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le soir, un voleur est entré chez moi.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "marche",
+     "air": "clin",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a pris ma télé.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "porte",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "J'ai applaudi.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "applaudit",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "C'est la loi.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "applaudit",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il a salué.",
+   "lieu": "salon",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "salue",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Et il est revenu pour un rappel.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "danse",
+     "air": "rire",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "gros": "RAPPEL",
+   "couleur": "jaune",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Il a pris le canapé.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "court",
+     "air": "content"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Et le maire ?",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire, lui, se fait applaudir quand il respire.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Et le premier qui arrête va en prison.",
+   "lieu": "prison",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "gros": "PRISON",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, mardi, personne n'a arrêté.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Pendant neuf heures.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "9 HEURES",
+   "couleur": "rouge",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "On avait les mains comme des steaks.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "applaudit",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors, j'ai crié : « Stop ! »",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "STOP",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Silence.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le maire est devenu tout pâle.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a sorti sa flûte.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il a joué.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "C'était atroce.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "se cache",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors, il a démissionné.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "marche",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "FINI",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et là, pour la première fois, on a applaudi pour de vrai.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Du coup, il est revenu.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "RAPPEL",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  }
+ ],
+ "voix": "voix/on-applaudit-tout.mp3",
+ "duree": 50.78,
+ "debuts": [
+  0,
+  2.64,
+  3.66,
+  5.6,
+  6.72,
+  7.54,
+  8.83,
+  9.83,
+  11.35,
+  12.84,
+  15.11,
+  17.24,
+  18.45,
+  20.06,
+  22.0,
+  23.12,
+  23.89,
+  24.78,
+  25.97,
+  27.22,
+  28.47,
+  29.44,
+  31.55,
+  33.55,
+  35.81,
+  36.46,
+  38.15,
+  40.04,
+  40.82,
+  42.31,
+  43.4,
+  44.09,
+  45.3,
+  46.73,
+  49.09
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.1,
+   0.21
+  ],
+  [
+   "ma",
+   0.21,
+   0.33
+  ],
+  [
+   "ville",
+   0.33,
+   0.67
+  ],
+  [
+   "on",
+   0.67,
+   0.74
+  ],
+  [
+   "doit",
+   0.74,
+   0.87
+  ],
+  [
+   "applaudir",
+   0.87,
+   1.56
+  ],
+  [
+   "tout",
+   1.56,
+   1.67
+  ],
+  [
+   "ce",
+   1.67,
+   1.77
+  ],
+  [
+   "que",
+   1.77,
+   1.83
+  ],
+  [
+   "font",
+   1.83,
+   1.99
+  ],
+  [
+   "les",
+   1.99,
+   2.11
+  ],
+  [
+   "gens",
+   2.11,
+   2.69
+  ],
+  [
+   "Absolument",
+   2.69,
+   3.19
+  ],
+  [
+   "tout",
+   3.19,
+   3.71
+  ],
+  [
+   "Ce",
+   3.71,
+   3.75
+  ],
+  [
+   "matin",
+   3.75,
+   4.39
+  ],
+  [
+   "j'ai",
+   4.39,
+   4.5
+  ],
+  [
+   "mis",
+   4.5,
+   4.59
+  ],
+  [
+   "une",
+   4.59,
+   4.71
+  ],
+  [
+   "chaussette",
+   4.71,
+   5.65
+  ],
+  [
+   "Ma",
+   5.65,
+   5.71
+  ],
+  [
+   "voisine",
+   5.71,
+   6.02
+  ],
+  [
+   "a",
+   6.02,
+   6.14
+  ],
+  [
+   "pleuré",
+   6.14,
+   6.77
+  ],
+  [
+   "J'ai",
+   6.77,
+   6.84
+  ],
+  [
+   "mis",
+   6.84,
+   6.91
+  ],
+  [
+   "la",
+   6.91,
+   7.04
+  ],
+  [
+   "deuxième",
+   7.04,
+   7.59
+  ],
+  [
+   "Elle",
+   7.59,
+   7.7
+  ],
+  [
+   "s'est",
+   7.7,
+   7.96
+  ],
+  [
+   "évanouie",
+   7.96,
+   8.88
+  ],
+  [
+   "Mais",
+   8.88,
+   8.95
+  ],
+  [
+   "pourquoi?",
+   8.95,
+   9.88
+  ],
+  [
+   "À",
+   9.88,
+   9.97
+  ],
+  [
+   "six",
+   9.97,
+   10.11
+  ],
+  [
+   "ans",
+   10.11,
+   10.32
+  ],
+  [
+   "le",
+   10.32,
+   10.38
+  ],
+  [
+   "maire",
+   10.38,
+   10.55
+  ],
+  [
+   "a",
+   10.55,
+   10.61
+  ],
+  [
+   "joué",
+   10.61,
+   10.79
+  ],
+  [
+   "de",
+   10.79,
+   10.84
+  ],
+  [
+   "la",
+   10.84,
+   11.03
+  ],
+  [
+   "flûte",
+   11.03,
+   11.4
+  ],
+  [
+   "Personne",
+   11.4,
+   11.77
+  ],
+  [
+   "n'a",
+   11.77,
+   11.86
+  ],
+  [
+   "applaudi",
+   11.86,
+   12.89
+  ],
+  [
+   "Même",
+   12.89,
+   13.09
+  ],
+  [
+   "sa",
+   13.09,
+   13.27
+  ],
+  [
+   "mère",
+   13.27,
+   13.42
+  ],
+  [
+   "a",
+   13.42,
+   13.56
+  ],
+  [
+   "dit",
+   13.56,
+   14.08
+  ],
+  [
+   "Moyen",
+   14.08,
+   15.16
+  ],
+  [
+   "Hier",
+   15.16,
+   15.53
+  ],
+  [
+   "le",
+   15.53,
+   15.59
+  ],
+  [
+   "docteur",
+   15.59,
+   16.02
+  ],
+  [
+   "a",
+   16.02,
+   16.11
+  ],
+  [
+   "raté",
+   16.11,
+   16.41
+  ],
+  [
+   "une",
+   16.41,
+   16.52
+  ],
+  [
+   "opération",
+   16.52,
+   17.29
+  ],
+  [
+   "Standing",
+   17.29,
+   17.48
+  ],
+  [
+   "ovation",
+   17.48,
+   18.5
+  ],
+  [
+   "Le",
+   18.5,
+   18.58
+  ],
+  [
+   "patient",
+   18.58,
+   18.87
+  ],
+  [
+   "applaudissait",
+   18.87,
+   19.4
+  ],
+  [
+   "aussi",
+   19.4,
+   20.11
+  ],
+  [
+   "Le",
+   20.11,
+   20.15
+  ],
+  [
+   "soir",
+   20.15,
+   20.88
+  ],
+  [
+   "un",
+   20.88,
+   20.96
+  ],
+  [
+   "voleur",
+   20.96,
+   21.23
+  ],
+  [
+   "est",
+   21.23,
+   21.36
+  ],
+  [
+   "entré",
+   21.36,
+   21.6
+  ],
+  [
+   "chez",
+   21.6,
+   21.67
+  ],
+  [
+   "moi",
+   21.67,
+   22.05
+  ],
+  [
+   "Il",
+   22.05,
+   22.13
+  ],
+  [
+   "a",
+   22.13,
+   22.29
+  ],
+  [
+   "pris",
+   22.29,
+   22.4
+  ],
+  [
+   "ma",
+   22.4,
+   22.6
+  ],
+  [
+   "télé",
+   22.6,
+   23.17
+  ],
+  [
+   "J'ai",
+   23.17,
+   23.31
+  ],
+  [
+   "applaudi",
+   23.31,
+   23.94
+  ],
+  [
+   "C'est",
+   23.94,
+   24.12
+  ],
+  [
+   "la",
+   24.12,
+   24.21
+  ],
+  [
+   "loi",
+   24.21,
+   24.83
+  ],
+  [
+   "Il",
+   24.83,
+   24.9
+  ],
+  [
+   "a",
+   24.9,
+   25.01
+  ],
+  [
+   "salué",
+   25.01,
+   26.02
+  ],
+  [
+   "Et",
+   26.02,
+   26.09
+  ],
+  [
+   "il",
+   26.09,
+   26.16
+  ],
+  [
+   "est",
+   26.16,
+   26.26
+  ],
+  [
+   "revenu",
+   26.26,
+   26.59
+  ],
+  [
+   "pour",
+   26.59,
+   26.63
+  ],
+  [
+   "un",
+   26.63,
+   26.74
+  ],
+  [
+   "rappel",
+   26.74,
+   27.27
+  ],
+  [
+   "Il",
+   27.27,
+   27.38
+  ],
+  [
+   "a",
+   27.38,
+   27.5
+  ],
+  [
+   "pris",
+   27.5,
+   27.61
+  ],
+  [
+   "le",
+   27.61,
+   27.72
+  ],
+  [
+   "canapé",
+   27.72,
+   28.52
+  ],
+  [
+   "Et",
+   28.52,
+   28.58
+  ],
+  [
+   "le",
+   28.58,
+   28.7
+  ],
+  [
+   "maire?",
+   28.7,
+   29.49
+  ],
+  [
+   "Le",
+   29.49,
+   29.58
+  ],
+  [
+   "maire",
+   29.58,
+   29.81
+  ],
+  [
+   "lui",
+   29.81,
+   30.25
+  ],
+  [
+   "se",
+   30.25,
+   30.31
+  ],
+  [
+   "fait",
+   30.31,
+   30.43
+  ],
+  [
+   "applaudir",
+   30.43,
+   30.81
+  ],
+  [
+   "quand",
+   30.81,
+   30.93
+  ],
+  [
+   "il",
+   30.93,
+   31.06
+  ],
+  [
+   "respire",
+   31.06,
+   31.6
+  ],
+  [
+   "Et",
+   31.6,
+   31.66
+  ],
+  [
+   "le",
+   31.66,
+   31.75
+  ],
+  [
+   "premier",
+   31.75,
+   31.97
+  ],
+  [
+   "qui",
+   31.97,
+   32.13
+  ],
+  [
+   "arrête",
+   32.13,
+   32.34
+  ],
+  [
+   "va",
+   32.34,
+   32.45
+  ],
+  [
+   "en",
+   32.45,
+   32.55
+  ],
+  [
+   "prison",
+   32.55,
+   33.6
+  ],
+  [
+   "Alors",
+   33.6,
+   34.08
+  ],
+  [
+   "mardi",
+   34.08,
+   34.72
+  ],
+  [
+   "personne",
+   34.72,
+   34.89
+  ],
+  [
+   "n'a",
+   34.89,
+   35.09
+  ],
+  [
+   "arrêté",
+   35.09,
+   35.86
+  ],
+  [
+   "Pendant",
+   35.86,
+   36.04
+  ],
+  [
+   "neuf",
+   36.04,
+   36.2
+  ],
+  [
+   "heures",
+   36.2,
+   36.51
+  ],
+  [
+   "On",
+   36.51,
+   36.61
+  ],
+  [
+   "avait",
+   36.61,
+   36.75
+  ],
+  [
+   "les",
+   36.75,
+   36.89
+  ],
+  [
+   "mains",
+   36.89,
+   37.0
+  ],
+  [
+   "comme",
+   37.0,
+   37.18
+  ],
+  [
+   "des",
+   37.18,
+   37.32
+  ],
+  [
+   "steaks",
+   37.32,
+   38.2
+  ],
+  [
+   "Alors",
+   38.2,
+   38.63
+  ],
+  [
+   "j'ai",
+   38.63,
+   38.83
+  ],
+  [
+   "crié",
+   38.83,
+   39.64
+  ],
+  [
+   "Stop!",
+   39.64,
+   40.09
+  ],
+  [
+   "Silence",
+   40.09,
+   40.87
+  ],
+  [
+   "Le",
+   40.87,
+   40.95
+  ],
+  [
+   "maire",
+   40.95,
+   41.16
+  ],
+  [
+   "est",
+   41.16,
+   41.25
+  ],
+  [
+   "devenu",
+   41.25,
+   41.63
+  ],
+  [
+   "tout",
+   41.63,
+   41.79
+  ],
+  [
+   "pâle",
+   41.79,
+   42.36
+  ],
+  [
+   "Il",
+   42.36,
+   42.43
+  ],
+  [
+   "a",
+   42.43,
+   42.55
+  ],
+  [
+   "sorti",
+   42.55,
+   42.8
+  ],
+  [
+   "sa",
+   42.8,
+   42.91
+  ],
+  [
+   "flûte",
+   42.91,
+   43.45
+  ],
+  [
+   "Il",
+   43.45,
+   43.52
+  ],
+  [
+   "a",
+   43.52,
+   43.61
+  ],
+  [
+   "joué",
+   43.61,
+   44.14
+  ],
+  [
+   "C'était",
+   44.14,
+   44.33
+  ],
+  [
+   "atroce",
+   44.33,
+   45.35
+  ],
+  [
+   "Alors",
+   45.35,
+   45.68
+  ],
+  [
+   "il",
+   45.68,
+   45.74
+  ],
+  [
+   "a",
+   45.74,
+   45.83
+  ],
+  [
+   "démissionné",
+   45.83,
+   46.78
+  ],
+  [
+   "Et",
+   46.78,
+   46.85
+  ],
+  [
+   "là",
+   46.85,
+   47.06
+  ],
+  [
+   "pour",
+   47.06,
+   47.14
+  ],
+  [
+   "la",
+   47.14,
+   47.23
+  ],
+  [
+   "première",
+   47.23,
+   47.46
+  ],
+  [
+   "fois",
+   47.46,
+   48.03
+  ],
+  [
+   "on",
+   48.03,
+   48.1
+  ],
+  [
+   "a",
+   48.1,
+   48.21
+  ],
+  [
+   "applaudi",
+   48.21,
+   48.55
+  ],
+  [
+   "pour",
+   48.55,
+   48.69
+  ],
+  [
+   "de",
+   48.69,
+   48.8
+  ],
+  [
+   "vrai",
+   48.8,
+   49.14
+  ],
+  [
+   "Du",
+   49.14,
+   49.2
+  ],
+  [
+   "coup",
+   49.2,
+   49.65
+  ],
+  [
+   "il",
+   49.65,
+   49.73
+  ],
+  [
+   "est",
+   49.73,
+   49.82
+  ],
+  [
+   "revenu",
+   49.82,
+   50.48
+  ]
+ ]
+}

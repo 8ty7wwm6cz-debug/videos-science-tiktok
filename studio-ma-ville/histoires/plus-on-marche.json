@@ -1,0 +1,1360 @@
+{
+ "titre": "Plus on marche, plus on est riche",
+ "troupe": {
+  "moi": {
+   "nom": "Moi",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "aucun",
+   "tenue": "simple",
+   "chaussures": "#e8402a"
+  },
+  "gerard": {
+   "nom": "Gérard",
+   "peau": "#e8b48c",
+   "haut": "#7d4a8f",
+   "bas": "#33507d",
+   "cheveux": "#8a8a8a",
+   "coiffure": "pics",
+   "chapeau": "couronne",
+   "tenue": "simple",
+   "moustache": true,
+   "chaussures": "#5b3a22"
+  },
+  "riche": {
+   "nom": "Mme Biscotte, millionnaire",
+   "peau": "#f2c5a5",
+   "haut": "#f7c93b",
+   "bas": "#f2c5a5",
+   "cheveux": "#e6e0f0",
+   "coiffure": "chignon",
+   "chapeau": "couronne",
+   "tenue": "robe",
+   "lunettes": true,
+   "chaussures": "#ff7fb0"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans cette ville,",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "marche",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "plus on marche, plus on est riche.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "rire",
+     "vers": "droite"
+    }
+   ],
+   "gros": "RICHE !",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Un pas, un euro.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "content",
+     "vers": "droite"
+    }
+   ],
+   "gros": "+1 €",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Du coup, plus personne ne s'assoit.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "court",
+     "air": "inquiet",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Au restaurant, on mange en marchant.",
+   "lieu": "restaurant",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "marche",
+     "air": "content",
+     "vers": "droite"
+    },
+    {
+     "qui": "plombier",
+     "fait": "marche",
+     "air": "blasé",
+     "vers": "gauche"
+    }
+   ]
+  },
+  {
+   "texte": "La nuit, on dort en marchant.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "temps": "nuit",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "marche",
+     "air": "dort",
+     "vers": "droite"
+    }
+   ],
+   "gros": "ZZZ",
+   "couleur": "blanc"
+  },
+  {
+   "texte": "Et le docteur t'opère en courant.",
+   "lieu": "hopital",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "court",
+     "air": "rire",
+     "vers": "droite"
+    },
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Parce qu'un jour, le maire",
+   "lieu": "place",
+   "plan": "large",
+   "temps": "souvenir",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "a perdu ses clés de voiture.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "temps": "souvenir",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "gros": "OUPS",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "« Si je marche,",
+   "lieu": "bureau",
+   "plan": "serré",
+   "temps": "souvenir",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "fâché",
+     "z": 3.4
+    }
+   ]
+  },
+  {
+   "texte": "tout le monde marche ! »",
+   "lieu": "estrade",
+   "plan": "large",
+   "temps": "souvenir",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    },
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Le plus riche de la ville, c'est Gérard.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "GÉRARD",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Gérard n'est pas sportif.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "tombe",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il est juste perdu depuis 2009.",
+   "lieu": "horizon",
+   "plan": "large",
+   "temps": "couchant",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "marche",
+     "air": "inquiet",
+     "vers": "droite"
+    }
+   ],
+   "gros": "2009",
+   "couleur": "blanc"
+  },
+  {
+   "texte": "Il a acheté douze maisons.",
+   "lieu": "rue",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "pointe",
+     "air": "rire"
+    }
+   ],
+   "gros": "x 12",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il n'en a jamais retrouvé une seule.",
+   "lieu": "horizon",
+   "plan": "moyen",
+   "temps": "pluie",
+   "acteurs": [
+    {
+     "qui": "gerard",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai voulu tricher.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "J'ai caché mon compteur de pas",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "clin",
+     "z": 3
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "dans la poche de Mme Biscotte.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "content"
+    },
+    {
+     "qui": "moi",
+     "fait": "se cache",
+     "air": "clin"
+    }
+   ]
+  },
+  {
+   "texte": "Le lendemain, elle était millionnaire.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "gros": "1 000 000 €",
+   "couleur": "vert",
+   "sons": [
+    "pouf",
+    "applaudissements"
+   ],
+   "effets": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Le surlendemain,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "marche",
+     "air": "content",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "elle a acheté ma maison.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "riche",
+     "fait": "pointe",
+     "air": "rire"
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "VENDU !",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Maintenant, je lui paie un loyer.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "temps": "pluie",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "valise"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors je suis allé voir le maire.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "fâché",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Il était ruiné.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "se cache",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "0 €",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il n'avait pas bougé depuis dix ans.",
+   "lieu": "place",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "se cache",
+     "air": "blasé"
+    }
+   ]
+  },
+  {
+   "texte": "« Pourquoi vous ne marchez pas ? »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "fâché"
+    },
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ]
+  },
+  {
+   "texte": "Il a répondu :",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Bah, j'ai retrouvé mes clés. »",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "voiture"
+   ],
+   "gros": "VROUM !",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  }
+ ],
+ "modif": 1798655900000,
+ "voix": "voix/plus-on-marche.mp3",
+ "duree": 41.66,
+ "debuts": [
+  0,
+  1.05,
+  3.23,
+  4.39,
+  6.62,
+  8.75,
+  10.03,
+  11.61,
+  12.44,
+  13.38,
+  14.49,
+  15.31,
+  16.78,
+  18.69,
+  20.02,
+  21.72,
+  22.71,
+  24.67,
+  26.04,
+  27.04,
+  28.15,
+  30.08,
+  30.77,
+  32.04,
+  33.23,
+  34.85,
+  35.82,
+  37.08,
+  38.7,
+  39.81
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.11,
+   0.19
+  ],
+  [
+   "cette",
+   0.19,
+   0.35
+  ],
+  [
+   "ville",
+   0.35,
+   1.1
+  ],
+  [
+   "plus",
+   1.1,
+   1.17
+  ],
+  [
+   "on",
+   1.17,
+   1.31
+  ],
+  [
+   "marche",
+   1.31,
+   2.09
+  ],
+  [
+   "plus",
+   2.09,
+   2.16
+  ],
+  [
+   "on",
+   2.16,
+   2.31
+  ],
+  [
+   "est",
+   2.31,
+   2.44
+  ],
+  [
+   "riche",
+   2.44,
+   3.28
+  ],
+  [
+   "Un",
+   3.28,
+   3.39
+  ],
+  [
+   "pas",
+   3.39,
+   3.92
+  ],
+  [
+   "un",
+   3.92,
+   4.01
+  ],
+  [
+   "euro",
+   4.01,
+   4.44
+  ],
+  [
+   "Du",
+   4.44,
+   4.59
+  ],
+  [
+   "coup",
+   4.59,
+   5.09
+  ],
+  [
+   "plus",
+   5.09,
+   5.14
+  ],
+  [
+   "personne",
+   5.14,
+   5.45
+  ],
+  [
+   "ne",
+   5.45,
+   5.59
+  ],
+  [
+   "s'assoit",
+   5.59,
+   6.67
+  ],
+  [
+   "Au",
+   6.67,
+   6.73
+  ],
+  [
+   "restaurant",
+   6.73,
+   7.35
+  ],
+  [
+   "on",
+   7.35,
+   7.41
+  ],
+  [
+   "mange",
+   7.41,
+   7.62
+  ],
+  [
+   "en",
+   7.62,
+   7.71
+  ],
+  [
+   "marchant",
+   7.71,
+   8.8
+  ],
+  [
+   "La",
+   8.8,
+   8.9
+  ],
+  [
+   "nuit",
+   8.9,
+   9.32
+  ],
+  [
+   "on",
+   9.32,
+   9.39
+  ],
+  [
+   "dort",
+   9.39,
+   9.53
+  ],
+  [
+   "en",
+   9.53,
+   9.64
+  ],
+  [
+   "marchant",
+   9.64,
+   10.08
+  ],
+  [
+   "Et",
+   10.08,
+   10.14
+  ],
+  [
+   "le",
+   10.14,
+   10.21
+  ],
+  [
+   "docteur",
+   10.21,
+   10.6
+  ],
+  [
+   "t'opère",
+   10.6,
+   10.82
+  ],
+  [
+   "en",
+   10.82,
+   10.91
+  ],
+  [
+   "courant",
+   10.91,
+   11.66
+  ],
+  [
+   "Mais",
+   11.66,
+   11.73
+  ],
+  [
+   "pourquoi?",
+   11.73,
+   12.49
+  ],
+  [
+   "Parce",
+   12.49,
+   12.57
+  ],
+  [
+   "qu'un",
+   12.57,
+   12.73
+  ],
+  [
+   "jour",
+   12.73,
+   13.18
+  ],
+  [
+   "le",
+   13.18,
+   13.26
+  ],
+  [
+   "maire",
+   13.26,
+   13.43
+  ],
+  [
+   "a",
+   13.43,
+   13.53
+  ],
+  [
+   "perdu",
+   13.53,
+   13.65
+  ],
+  [
+   "ses",
+   13.65,
+   13.8
+  ],
+  [
+   "clés",
+   13.8,
+   13.96
+  ],
+  [
+   "de",
+   13.96,
+   13.98
+  ],
+  [
+   "voiture",
+   13.98,
+   14.54
+  ],
+  [
+   "Si",
+   14.54,
+   14.62
+  ],
+  [
+   "je",
+   14.62,
+   14.73
+  ],
+  [
+   "marche",
+   14.73,
+   15.36
+  ],
+  [
+   "tout",
+   15.36,
+   15.44
+  ],
+  [
+   "le",
+   15.44,
+   15.51
+  ],
+  [
+   "monde",
+   15.51,
+   15.68
+  ],
+  [
+   "marche!",
+   15.68,
+   16.78
+  ],
+  [
+   "Le",
+   16.83,
+   16.89
+  ],
+  [
+   "plus",
+   16.89,
+   17.07
+  ],
+  [
+   "riche",
+   17.07,
+   17.34
+  ],
+  [
+   "de",
+   17.34,
+   17.39
+  ],
+  [
+   "la",
+   17.39,
+   17.5
+  ],
+  [
+   "ville",
+   17.5,
+   18.11
+  ],
+  [
+   "c'est",
+   18.11,
+   18.17
+  ],
+  [
+   "Gérard",
+   18.17,
+   18.74
+  ],
+  [
+   "Gérard",
+   18.74,
+   19.02
+  ],
+  [
+   "n'est",
+   19.02,
+   19.18
+  ],
+  [
+   "pas",
+   19.18,
+   19.25
+  ],
+  [
+   "sportif",
+   19.25,
+   20.07
+  ],
+  [
+   "Il",
+   20.07,
+   20.12
+  ],
+  [
+   "est",
+   20.12,
+   20.21
+  ],
+  [
+   "juste",
+   20.21,
+   20.34
+  ],
+  [
+   "perdu",
+   20.34,
+   20.64
+  ],
+  [
+   "depuis",
+   20.64,
+   20.85
+  ],
+  [
+   "2009",
+   20.85,
+   21.77
+  ],
+  [
+   "Il",
+   21.77,
+   21.82
+  ],
+  [
+   "a",
+   21.82,
+   21.91
+  ],
+  [
+   "acheté",
+   21.91,
+   22.1
+  ],
+  [
+   "douze",
+   22.1,
+   22.33
+  ],
+  [
+   "maisons",
+   22.33,
+   22.76
+  ],
+  [
+   "Il",
+   22.76,
+   22.88
+  ],
+  [
+   "n'en",
+   22.88,
+   23.02
+  ],
+  [
+   "a",
+   23.02,
+   23.13
+  ],
+  [
+   "jamais",
+   23.13,
+   23.34
+  ],
+  [
+   "retrouvé",
+   23.34,
+   23.75
+  ],
+  [
+   "une",
+   23.75,
+   23.86
+  ],
+  [
+   "seule",
+   23.86,
+   24.72
+  ],
+  [
+   "Moi",
+   24.72,
+   25.04
+  ],
+  [
+   "j'ai",
+   25.04,
+   25.16
+  ],
+  [
+   "voulu",
+   25.16,
+   25.39
+  ],
+  [
+   "tricher",
+   25.39,
+   26.09
+  ],
+  [
+   "J'ai",
+   26.09,
+   26.22
+  ],
+  [
+   "caché",
+   26.22,
+   26.48
+  ],
+  [
+   "mon",
+   26.48,
+   26.54
+  ],
+  [
+   "compteur",
+   26.54,
+   26.85
+  ],
+  [
+   "de",
+   26.85,
+   26.95
+  ],
+  [
+   "pas",
+   26.95,
+   27.09
+  ],
+  [
+   "dans",
+   27.09,
+   27.22
+  ],
+  [
+   "la",
+   27.22,
+   27.39
+  ],
+  [
+   "poche",
+   27.39,
+   27.55
+  ],
+  [
+   "de",
+   27.55,
+   27.59
+  ],
+  [
+   "Mme",
+   27.59,
+   27.73
+  ],
+  [
+   "Biscotte",
+   27.73,
+   28.2
+  ],
+  [
+   "Le",
+   28.2,
+   28.28
+  ],
+  [
+   "lendemain",
+   28.28,
+   28.93
+  ],
+  [
+   "elle",
+   28.93,
+   29.0
+  ],
+  [
+   "était",
+   29.0,
+   29.14
+  ],
+  [
+   "millionnaire",
+   29.14,
+   30.13
+  ],
+  [
+   "Le",
+   30.13,
+   30.2
+  ],
+  [
+   "surlendemain",
+   30.2,
+   30.82
+  ],
+  [
+   "elle",
+   30.82,
+   30.89
+  ],
+  [
+   "a",
+   30.89,
+   30.98
+  ],
+  [
+   "acheté",
+   30.98,
+   31.21
+  ],
+  [
+   "ma",
+   31.21,
+   31.3
+  ],
+  [
+   "maison",
+   31.3,
+   32.09
+  ],
+  [
+   "Maintenant",
+   32.09,
+   32.44
+  ],
+  [
+   "je",
+   32.44,
+   32.48
+  ],
+  [
+   "lui",
+   32.48,
+   32.57
+  ],
+  [
+   "paie",
+   32.57,
+   32.73
+  ],
+  [
+   "un",
+   32.73,
+   32.8
+  ],
+  [
+   "loyer",
+   32.8,
+   33.28
+  ],
+  [
+   "Alors",
+   33.28,
+   33.4
+  ],
+  [
+   "je",
+   33.4,
+   33.55
+  ],
+  [
+   "suis",
+   33.55,
+   33.69
+  ],
+  [
+   "allé",
+   33.69,
+   33.92
+  ],
+  [
+   "voir",
+   33.92,
+   34.01
+  ],
+  [
+   "le",
+   34.01,
+   34.12
+  ],
+  [
+   "maire",
+   34.12,
+   34.9
+  ],
+  [
+   "Il",
+   34.9,
+   34.96
+  ],
+  [
+   "était",
+   34.96,
+   35.1
+  ],
+  [
+   "ruiné",
+   35.1,
+   35.87
+  ],
+  [
+   "Il",
+   35.87,
+   35.92
+  ],
+  [
+   "n'avait",
+   35.92,
+   36.07
+  ],
+  [
+   "pas",
+   36.07,
+   36.23
+  ],
+  [
+   "bougé",
+   36.23,
+   36.48
+  ],
+  [
+   "depuis",
+   36.48,
+   36.63
+  ],
+  [
+   "dix",
+   36.63,
+   36.83
+  ],
+  [
+   "ans",
+   36.83,
+   37.13
+  ],
+  [
+   "Pourquoi",
+   37.13,
+   37.33
+  ],
+  [
+   "vous",
+   37.33,
+   37.51
+  ],
+  [
+   "ne",
+   37.51,
+   37.58
+  ],
+  [
+   "marchez",
+   37.58,
+   37.93
+  ],
+  [
+   "pas?",
+   37.93,
+   38.75
+  ],
+  [
+   "Il",
+   38.75,
+   38.83
+  ],
+  [
+   "a",
+   38.83,
+   38.92
+  ],
+  [
+   "répondu",
+   38.92,
+   39.86
+  ],
+  [
+   "Bah",
+   39.86,
+   40.19
+  ],
+  [
+   "j'ai",
+   40.19,
+   40.35
+  ],
+  [
+   "retrouvé",
+   40.35,
+   40.69
+  ],
+  [
+   "mes",
+   40.69,
+   40.76
+  ],
+  [
+   "clés",
+   40.76,
+   41.36
+  ]
+ ]
+}

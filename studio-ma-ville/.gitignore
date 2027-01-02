@@ -1,0 +1,4 @@
+modele/
+# Les nouvelles vidéos et voix passent par Zernio, pas par git
+videos/
+voix/

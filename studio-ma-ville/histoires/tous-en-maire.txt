@@ -1,0 +1,41 @@
+# Tout le monde ressemble au maire
+!grandmere {"nom":"Mme Biscotte en maire","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","tenue":"maire","chaussures":"#2a1b14","chapeau":"maire","moustache":true,"lunettes":true,"coiffure":"bigoudis","cheveux":"#e6e0f0","peau":"#f2c5a5"}
+!moimaire {"nom":"Moi, en maire","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","tenue":"maire","chaussures":"#2a1b14","chapeau":"maire","moustache":true,"peau":"#f0b98d","cheveux":"#3a2418"}
+!docmaire {"nom":"Le docteur en maire","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","tenue":"maire","chaussures":"#2a1b14","chapeau":"maire","moustache":true,"peau":"#8a5637","cheveux":"#1c1410","lunettes":true}
+!linamaire {"nom":"Lina en maire","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","tenue":"maire","chaussures":"#2a1b14","chapeau":"maire","moustache":true,"peau":"#c98a5e","cheveux":"#4a1f1a","coiffure":"longue"}
+!bebe {"nom":"Le bébé en maire","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","tenue":"maire","chaussures":"#2a1b14","chapeau":"maire","moustache":true}
+!femme {"nom":"La femme du maire","peau":"#f2c5a5","haut":"#e0567f","bas":"#5a55b8","cheveux":"#c9782e","coiffure":"chignon","tenue":"robe","chaussures":"#fff"}
+!impots {"nom":"Le monsieur des impôts","peau":"#e8b48c","haut":"#3a4055","bas":"#23273a","cheveux":"#26201d","coiffure":"courte","tenue":"simple","lunettes":true}
+!moinu {"nom":"Le maire en livreur","peau":"#f6cfae","haut":"#ffb51f","bas":"#2f5d9b","cheveux":"#e9e4da","coiffure":"courte","chapeau":"casquette","tenue":"livreur","moustache":true,"chaussures":"#e8402a"}
+Dans ma ville, tout le monde doit ressembler au maire. | place, large | docmaire:attend:content@-2.6 ; maire:attend:rire@0 ; linamaire:attend:content@2.6 | g=OBLIGATOIRE/rouge s=applaudissements
+Le chapeau. L'écharpe. La moustache. | place, moyen | maire:salue:clin | s=ding
+Même Mme Biscotte. | rue, moyen | grandmere:attend:blasé | s=raté
+Même le bébé de la voisine. | rue, moyen | bebe:attend:content*0.55 | g=3 KILOS/jaune s=pop
+Mais pourquoi ? | rue, serré | moimaire:attend:blasé | s=pop
+Le maire a perdu un concours. | estrade, moyen, souvenir | maire:attend:inquiet | s=raté
+Le concours du sosie du maire. | place, large, souvenir | foule:applaudit:rire | s=applaudissements
+Il a fini quatrième. | estrade, serré, souvenir | maire:attend:choqué | g=4e/rouge s=boum
+Il était vexé. | estrade, contre-plongée, souvenir | maire:tremble:fâché | s=suspense
+Il a dit : « Entraînez-vous tous ! » | estrade, moyen, souvenir | maire:crie:fâché | e=secousse s=boum
+Depuis, c'est le bazar. | place, large | grandmere:court:choqué@-2.4 ; docmaire:court:choqué@0 ; moimaire:court:choqué@2.4 | s=whoosh
+À l'école, il y a trente maires dans la classe. | ecole, large | bebe:saute:rire@-2.4*0.7 ; linamaire:attend:inquiet@0 ; docmaire:attend:blasé@2.4 | g=30/jaune s=ding
+Un maire a volé une voiture. | rue, large | grandmere:court:rire>droite | o=voiture s=whoosh
+Un maire l'a poursuivi. | rue, moyen | docmaire:court:fâché>droite | s=sirène
+Un maire a tout vu. | rue, serré | linamaire:pointe:choqué | s=pop
+Il a décrit le voleur. | bureau, moyen | linamaire:parle:inquiet@0,3.4 | s=pop
+Un chapeau. Une moustache. | bureau, serré | linamaire:parle:clin@0,3.4 | g=UTILE/vert s=raté
+Un soir, le vrai maire rentre chez lui. | rue, moyen, nuit | maire:marche:content | s=ding
+Il y avait déjà un maire à table. | salon, moyen, nuit | docmaire:assis:content@0,1 | o=chaise s=suspense
+Sa femme a regardé les deux. | salon, serré, nuit | femme:attend:inquiet@0,1 | s=suspense
+Longtemps. | salon, contre-plongée, nuit | femme:attend:blasé@0,1 | s=pop
+Elle a gardé l'autre. | salon, large, nuit | femme:salue:rire@-1.5,1 ; docmaire:salue:rire@1.5,1 | g=L'AUTRE/vert s=applaudissements
+Il fait mieux la vaisselle. | restaurant, moyen | docmaire:porte:clin | s=ding
+Puis, un monsieur est arrivé. | place, moyen | impots:marche:blasé | s=suspense
+Il a demandé : « Qui est le maire ? | place, serré | impots:parle:fâché | s=pop
+Il doit un million aux impôts. » | place, contre-plongée | impots:lit:fâché | g=1 000 000 €/rouge s=boum
+Silence. | place, large | grandmere:attend:choqué@-2.4 ; moimaire:attend:choqué@0 ; linamaire:attend:choqué@2.4 | s=suspense
+Quatre mille maires ont enlevé leur moustache. | place, large | voisine:attend:clin@-2.4 ; moi:attend:clin@0 ; amie:attend:clin@2.4 | e=pouf s=pouf
+Il n'en restait qu'un. | place, moyen | maire:attend:choqué | g=1/rouge s=raté
+Le lendemain, nouvelle règle : | estrade, moyen | maire:parle:inquiet | s=ding
+tout le monde doit ressembler au livreur. | rue, moyen | moi:attend:choqué | s=boum
+Lui, il a commencé cette nuit. | rue, serré | moinu:attend:clin | g=BONJOUR/jaune s=raté

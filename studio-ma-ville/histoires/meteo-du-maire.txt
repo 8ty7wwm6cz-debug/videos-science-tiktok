@@ -1,0 +1,35 @@
+# La météo dépend du maire
+!facteur {"nom":"La boulangère","peau":"#e6b088","haut":"#ffffff","bas":"#c9782e","cheveux":"#c9782e","coiffure":"chignon","tenue":"robe","chaussures":"#fff"}
+Dans ma ville, la météo, c'est l'humeur du maire. | place, large | maire:attend:content | g=LE MAIRE/jaune s=ding
+Il sourit, il fait beau. | place, moyen | maire:saute:rire | s=applaudissements
+Il pleure, il pleut. | place, moyen, pluie | maire:tremble:inquiet | s=raté
+Il boude, il fait nuit. | place, moyen, nuit | maire:attend:fâché | g=14 HEURES/bleu s=boum
+Même à deux heures de l'après-midi. | rue, moyen, nuit | moi:porte:blasé | o=colis s=pop
+Mais pourquoi ? | rue, contre-plongée, nuit | moi:attend:blasé | s=suspense
+Personne ne sait. | hopital, moyen | docteur:attend:inquiet | s=pop
+Le docteur a dit : « C'est un rhume. » | hopital, serré | docteur:parle:clin | g=UN RHUME/vert s=raté
+Du coup, à la télé, | salon, moyen | amie:parle:content@0,1 | s=ding
+on ne parle plus des nuages. | salon, serré | amie:parle:clin@0,1 | s=pop
+On dit : « Il a bien dormi. Sortez les maillots. » | rue, large | foule:danse:rire | s=applaudissements
+Un jour, il a marché sur une brique de jouet. | bureau, moyen | maire:saute:choqué@0,3.4 | s=boum e=secousse
+Pieds nus. | bureau, serré | maire:crie:choqué@0,3.4 | g=AÏE/rouge s=boum
+On a eu trois tempêtes. | rue, large, pluie | voisine:court:choqué>droite | e=secousse s=sirène
+Mme Biscotte s'est envolée. | rue, large, pluie | voisine:tremble:choqué@0,-2^2.4 | s=whoosh
+Une autre fois, il est tombé amoureux. | place, serré, couchant | maire:attend:clin | s=ding
+De la boulangère. | place, moyen, couchant | facteur:salue:rire | s=pop
+Quarante-cinq degrés. | place, large, couchant | foule:tremble:choqué | g=45 °C/rouge s=suspense
+En janvier. | rue, serré, couchant | moi:attend:choqué | g=EN JANVIER/jaune s=raté
+Les baguettes cuisaient toutes seules. | rue, moyen, couchant | facteur:porte:rire | o=baguette s=ding
+Puis elle a dit : « On reste amis. » | place, moyen | facteur:parle:inquiet | s=suspense
+On a ressorti les bateaux. | rue, large, pluie | pompier:crie:choqué | s=sirène
+Alors, on a tout fait pour lui plaire. | place, large | foule:applaudit:rire | s=applaudissements
+Des câlins. Des gâteaux. | place, moyen | maire:danse:rire | s=ding
+Il était tellement heureux | place, serré | maire:saute:rire | s=pop
+qu'il n'a pas plu pendant six mois. | horizon, large | moi:attend:inquiet | g=6 MOIS/jaune s=suspense
+Plus d'eau. Plus de tomates. | magasin, moyen | amie:tremble:inquiet | s=raté
+Il fallait qu'il pleure. | place, large | foule:regarde en haut:inquiet | s=suspense
+On a essayé les oignons. Rien. | restaurant, moyen | maire:attend:content | s=raté
+Un film triste. Il a ri. | salon, moyen | maire:assis:rire@0,1 | o=chaise s=pop
+Alors, Mme Biscotte s'est approchée. | place, moyen | voisine:marche:clin | s=suspense
+Elle a dit : « Vous avez grossi. » | place, serré | voisine:parle:blasé | s=boum
+Il pleut depuis mardi. | rue, large, pluie | foule:saute:rire | g=MERCI/vert s=applaudissements

@@ -1,0 +1,39 @@
+# On paie en compliments
+!pieds {"nom":"Le docteur, pieds nus","peau":"#8a5637","haut":"#ffffff","bas":"#5bb8c9","cheveux":"#1c1410","coiffure":"courte","chapeau":"docteur","tenue":"blouse","lunettes":true,"chaussures":"#8a5637"}
+!bandit {"nom":"Le voleur","peau":"#d9a273","haut":"#2b2b33","bas":"#2b2b33","cheveux":"#1c1410","coiffure":"chauve","chapeau":"casquette","logo":"BANDIT","tenue":"simple","chaussures":"#fff"}
+!caissiere {"nom":"La caissière","peau":"#8a5637","haut":"#e8402a","bas":"#33507d","cheveux":"#1c1410","coiffure":"afro","tenue":"simple","chaussures":"#fff"}
+!riche {"nom":"Le beau parleur","peau":"#f0b98d","haut":"#5a2d82","bas":"#5a2d82","cheveux":"#f0cf6a","coiffure":"pics","chapeau":"aucun","tenue":"simple","chaussures":"#f7c93b"}
+Dans ma ville, on ne paie pas avec de l'argent. | magasin, moyen | moi:parle:content | s=pop
+On paie avec des compliments. | magasin, serré | moi:pointe:clin | g=COMPLIMENTS/jaune s=ding
+« Vos yeux sont magnifiques. » | magasin, moyen | moi:parle:content@-1.9 ; caissiere:attend:rire@1.9 | s=pop
+Une baguette. | magasin, moyen | moi:porte:rire | o=baguette g=1 BAGUETTE/vert s=ding
+« Vous sentez bon. » | restaurant, moyen | amie:parle:content@-1.9 ; docteur:attend:choqué@1.9 | s=pop
+Un café. | restaurant, serré | amie:attend:rire | g=1 CAFÉ/vert s=ding
+« Vous êtes moins bête que votre frère. » | rue, moyen | voisine:parle:content@-1.9 ; policier:attend:blasé@1.9 | s=raté
+Ça, c'est de la petite monnaie. | rue, serré | policier:attend:blasé | g=2 CENTIMES/rouge s=pop
+Mais pourquoi ? | rue, contre-plongée | moi:attend:blasé | s=pop
+Le maire avait perdu son portefeuille. | place, moyen, souvenir | maire:tremble:inquiet | s=raté
+Pas son charme. | place, serré, souvenir | maire:attend:clin | s=ding
+Depuis, les riches, ce sont les menteurs. | rue, large | riche:danse:rire | s=applaudissements
+Lui, il a une piscine. | salon, moyen | riche:salue:clin@0,1 | g=RICHE/vert s=ding
+Il a dit à un lampadaire qu'il était élégant. | rue, large, nuit | riche:parle:content@-1.5 | s=pop
+Mme Biscotte, elle, dit toujours la vérité. | rue, serré | voisine:parle:blasé | s=pop
+Elle vit dans un carton. | rue, moyen, pluie | voisine:tremble:fâché | o=colis g=PAUVRE/rouge s=raté
+Hier, il y a eu un braquage. | magasin, large | bandit:pointe:fâché@-1.7 ; caissiere:tremble:choqué@1.7 | s=sirène
+« Dites-moi que je suis beau ! | magasin, contre-plongée | bandit:crie:fâché | e=secousse s=boum
+Vite ! » | magasin, serré | bandit:crie:choqué | g=VITE !/rouge
+Il est reparti avec quatre-vingts compliments. | rue, large, nuit | bandit:court:rire>droite | g=+ 80/vert s=whoosh
+Et il pleurait un peu. | rue, serré, nuit | bandit:tremble:inquiet | s=raté
+Moi, je suis nul en compliments. | rue, moyen | moi:attend:inquiet | s=pop
+Une fois, j'ai dit : « Jolies chaussures. » | hopital, moyen | moi:parle:content@-1.9 ; docteur:regarde en haut:blasé@1.9 | s=pop
+Il était pieds nus. | hopital, moyen | pieds:attend:fâché | s=raté
+J'ai une dette de trois ans. | bureau, moyen | moi:lit:choqué@0,3.4 | g=3 ANS/rouge s=boum
+Alors, ce matin, je suis allé voir Lina. | rue, large, couchant | moi:marche:inquiet>droite@-1.8 ; amie:attend:content@2.2 | s=whoosh
+J'ai respiré un grand coup. | rue, serré, couchant | moi:regarde en haut:inquiet | s=suspense
+Et j'ai dit : « Je t'aime. » | rue, moyen, couchant | moi:parle:content@-1.9 ; amie:attend:choqué@1.9 | g=JE T'AIME/jaune s=ding
+Silence. | place, très large, couchant | moi:attend:inquiet@-1.9 ; amie:attend:choqué@1.9 | s=suspense
+C'est le plus gros billet qui existe. | bureau, contre-plongée | maire:attend:choqué@0,3.4 | g=ÉNORME/vert e=secousse s=boum
+Elle m'a regardé. | rue, serré, couchant | amie:attend:content
+Elle a cherché dans ses poches. | rue, moyen, couchant | amie:tremble:inquiet | s=pop
+Et elle a répondu : | rue, serré, couchant | moi:attend:rire | s=suspense
+« Désolée, je n'ai pas la monnaie. » | rue, serré, couchant | amie:parle:inquiet | g=PAS LA MONNAIE/rouge s=raté

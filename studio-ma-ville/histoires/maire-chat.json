@@ -1,0 +1,1421 @@
+{
+ "titre": "Le maire est un chat",
+ "troupe": {
+  "ancien": {
+   "nom": "L'ancien maire",
+   "peau": "#f6d2b3",
+   "haut": "#5a4a7a",
+   "bas": "#3a3540",
+   "cheveux": "#5a3a22",
+   "coiffure": "courte",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, le maire est un chat. Et c'est le meilleur qu'on ait eu.",
+   "lieu": "bureau",
+   "plan": "avance",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-bureau"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Au début, c'était une erreur.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le jour du vote, il s'est endormi sur les bulletins.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-dort"
+   ]
+  },
+  {
+   "texte": "Personne n'a osé le réveiller. Alors, il a gagné.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le premier jour, on lui a demandé : « On augmente les impôts ? »",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ]
+  },
+  {
+   "texte": "Il a fermé les yeux.",
+   "lieu": "bureau",
+   "plan": "avance",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-dort"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "On a dit : c'est non.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "« On construit une autoroute dans le parc ? »",
+   "lieu": "parc",
+   "plan": "avance",
+   "acteurs": []
+  },
+  {
+   "texte": "Il a poussé le dossier de la table. Par terre.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-bureau"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Refusé.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "REFUSÉ",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "En un an, la ville n'avait jamais été aussi calme.",
+   "lieu": "parc",
+   "plan": "survol",
+   "acteurs": [],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Mais l'ancien maire était furieux. Il a exigé un débat.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Toute la ville est venue.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-chaise",
+    "micro"
+   ]
+  },
+  {
+   "texte": "L'ancien maire a parlé deux heures. Des chiffres. Des promesses.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "parle",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "micro"
+   ]
+  },
+  {
+   "texte": "Et puis, ce fut au tour du chat.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-chaise"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a regardé la foule. Longtemps. Il n'a rien dit.",
+   "lieu": "estrade",
+   "plan": "avance",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-chaise"
+   ]
+  },
+  {
+   "texte": "Une dame s'est mise à pleurer : « Enfin quelqu'un qui nous écoute ! »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "rire"
+    }
+   ]
+  },
+  {
+   "texte": "Il a été réélu.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le soir, j'ai vu l'ancien maire, tout seul, sur un banc.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "assis",
+     "air": "inquiet",
+     "x": -1.3
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le chat est venu s'installer à côté de lui.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "assis",
+     "air": "choqué",
+     "x": -1.3
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc",
+    "chatmaire-banc"
+   ]
+  },
+  {
+   "texte": "Il lui a dit : « Tu sais, c'est dur, comme travail. »",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Et le chat a posé sa patte sur sa main.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "assis",
+     "air": "content",
+     "x": -1.3
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc",
+    "chatmaire-banc"
+   ]
+  },
+  {
+   "texte": "Le lendemain, l'ancien maire avait retrouvé un poste à la mairie.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un poste très important.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "C'est lui qui ouvre les boîtes.",
+   "lieu": "bureau",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "attend",
+     "air": "content",
+     "x": -2.5
+    }
+   ],
+   "objets": [
+    "chatmaire-bureau"
+   ],
+   "sons": [
+    "boum"
+   ]
+  }
+ ],
+ "coins": {
+  "place": 0.0,
+  "parc": 0.1
+ },
+ "voix": "voix/maire-chat.mp3",
+ "duree": 59.21,
+ "debuts": [
+  0,
+  3.37,
+  5.54,
+  7.79,
+  11.42,
+  14.52,
+  15.66,
+  17.42,
+  18.91,
+  21.66,
+  22.63,
+  24.65,
+  27.97,
+  28.9,
+  32.55,
+  34.18,
+  37.7,
+  40.6,
+  42.01,
+  45.39,
+  47.75,
+  50.41,
+  52.54,
+  55.58,
+  57.01
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.11,
+   0.19
+  ],
+  [
+   "ma",
+   0.19,
+   0.33
+  ],
+  [
+   "ville",
+   0.33,
+   1.12
+  ],
+  [
+   "le",
+   1.12,
+   1.21
+  ],
+  [
+   "maire",
+   1.21,
+   1.44
+  ],
+  [
+   "est",
+   1.44,
+   1.55
+  ],
+  [
+   "un",
+   1.55,
+   1.65
+  ],
+  [
+   "chat",
+   1.65,
+   2.39
+  ],
+  [
+   "Et",
+   2.39,
+   2.44
+  ],
+  [
+   "c'est",
+   2.44,
+   2.56
+  ],
+  [
+   "le",
+   2.56,
+   2.64
+  ],
+  [
+   "meilleur",
+   2.64,
+   2.81
+  ],
+  [
+   "qu'on",
+   2.81,
+   3.05
+  ],
+  [
+   "ait",
+   3.05,
+   3.15
+  ],
+  [
+   "eu",
+   3.15,
+   3.42
+  ],
+  [
+   "Au",
+   3.42,
+   3.5
+  ],
+  [
+   "début",
+   3.5,
+   4.31
+  ],
+  [
+   "c'était",
+   4.31,
+   4.47
+  ],
+  [
+   "une",
+   4.47,
+   4.63
+  ],
+  [
+   "erreur",
+   4.63,
+   5.59
+  ],
+  [
+   "Le",
+   5.59,
+   5.65
+  ],
+  [
+   "jour",
+   5.65,
+   5.83
+  ],
+  [
+   "du",
+   5.83,
+   5.99
+  ],
+  [
+   "vote",
+   5.99,
+   6.54
+  ],
+  [
+   "il",
+   6.54,
+   6.61
+  ],
+  [
+   "s'est",
+   6.61,
+   6.79
+  ],
+  [
+   "endormi",
+   6.79,
+   7.15
+  ],
+  [
+   "sur",
+   7.15,
+   7.27
+  ],
+  [
+   "les",
+   7.27,
+   7.38
+  ],
+  [
+   "bulletins",
+   7.38,
+   7.84
+  ],
+  [
+   "Personne",
+   7.84,
+   8.24
+  ],
+  [
+   "n'a",
+   8.24,
+   8.41
+  ],
+  [
+   "osé",
+   8.41,
+   8.65
+  ],
+  [
+   "le",
+   8.65,
+   8.71
+  ],
+  [
+   "réveiller",
+   8.71,
+   9.73
+  ],
+  [
+   "Alors",
+   9.73,
+   10.49
+  ],
+  [
+   "il",
+   10.49,
+   10.55
+  ],
+  [
+   "a",
+   10.55,
+   10.64
+  ],
+  [
+   "gagné",
+   10.64,
+   11.47
+  ],
+  [
+   "Le",
+   11.47,
+   11.52
+  ],
+  [
+   "premier",
+   11.52,
+   11.76
+  ],
+  [
+   "jour",
+   11.76,
+   12.53
+  ],
+  [
+   "on",
+   12.53,
+   12.58
+  ],
+  [
+   "lui",
+   12.58,
+   12.71
+  ],
+  [
+   "a",
+   12.71,
+   12.78
+  ],
+  [
+   "demandé",
+   12.78,
+   13.7
+  ],
+  [
+   "On",
+   13.7,
+   13.76
+  ],
+  [
+   "augmente",
+   13.76,
+   14.1
+  ],
+  [
+   "les",
+   14.1,
+   14.17
+  ],
+  [
+   "impôts?",
+   14.17,
+   14.57
+  ],
+  [
+   "Il",
+   14.57,
+   14.68
+  ],
+  [
+   "a",
+   14.68,
+   14.8
+  ],
+  [
+   "fermé",
+   14.8,
+   14.97
+  ],
+  [
+   "les",
+   14.97,
+   15.07
+  ],
+  [
+   "yeux",
+   15.07,
+   15.71
+  ],
+  [
+   "On",
+   15.71,
+   15.79
+  ],
+  [
+   "a",
+   15.79,
+   15.91
+  ],
+  [
+   "dit",
+   15.91,
+   16.68
+  ],
+  [
+   "c'est",
+   16.68,
+   16.77
+  ],
+  [
+   "non",
+   16.77,
+   17.47
+  ],
+  [
+   "On",
+   17.47,
+   17.52
+  ],
+  [
+   "construit",
+   17.52,
+   17.91
+  ],
+  [
+   "une",
+   17.91,
+   18.0
+  ],
+  [
+   "autoroute",
+   18.0,
+   18.38
+  ],
+  [
+   "dans",
+   18.38,
+   18.45
+  ],
+  [
+   "le",
+   18.45,
+   18.54
+  ],
+  [
+   "parc?",
+   18.54,
+   18.96
+  ],
+  [
+   "Il",
+   18.96,
+   19.03
+  ],
+  [
+   "a",
+   19.03,
+   19.17
+  ],
+  [
+   "poussé",
+   19.17,
+   19.37
+  ],
+  [
+   "le",
+   19.37,
+   19.44
+  ],
+  [
+   "dossier",
+   19.44,
+   19.71
+  ],
+  [
+   "de",
+   19.71,
+   19.77
+  ],
+  [
+   "la",
+   19.77,
+   19.96
+  ],
+  [
+   "table",
+   19.96,
+   20.72
+  ],
+  [
+   "Par",
+   20.72,
+   20.92
+  ],
+  [
+   "terre",
+   20.92,
+   21.71
+  ],
+  [
+   "Refusé",
+   21.71,
+   22.68
+  ],
+  [
+   "En",
+   22.68,
+   22.77
+  ],
+  [
+   "un",
+   22.77,
+   22.89
+  ],
+  [
+   "an",
+   22.89,
+   23.21
+  ],
+  [
+   "la",
+   23.21,
+   23.3
+  ],
+  [
+   "ville",
+   23.3,
+   23.43
+  ],
+  [
+   "n'avait",
+   23.43,
+   23.64
+  ],
+  [
+   "jamais",
+   23.64,
+   23.8
+  ],
+  [
+   "été",
+   23.8,
+   24.05
+  ],
+  [
+   "aussi",
+   24.05,
+   24.21
+  ],
+  [
+   "calme",
+   24.21,
+   24.7
+  ],
+  [
+   "Mais",
+   24.7,
+   24.82
+  ],
+  [
+   "l'ancien",
+   24.82,
+   25.18
+  ],
+  [
+   "maire",
+   25.18,
+   25.41
+  ],
+  [
+   "était",
+   25.41,
+   25.55
+  ],
+  [
+   "furieux",
+   25.55,
+   26.58
+  ],
+  [
+   "Il",
+   26.58,
+   26.66
+  ],
+  [
+   "a",
+   26.66,
+   26.76
+  ],
+  [
+   "exigé",
+   26.76,
+   27.18
+  ],
+  [
+   "un",
+   27.18,
+   27.25
+  ],
+  [
+   "débat",
+   27.25,
+   28.02
+  ],
+  [
+   "Toute",
+   28.02,
+   28.19
+  ],
+  [
+   "la",
+   28.19,
+   28.27
+  ],
+  [
+   "ville",
+   28.27,
+   28.41
+  ],
+  [
+   "est",
+   28.41,
+   28.53
+  ],
+  [
+   "venue",
+   28.53,
+   28.95
+  ],
+  [
+   "L'ancien",
+   28.95,
+   29.31
+  ],
+  [
+   "maire",
+   29.31,
+   29.58
+  ],
+  [
+   "a",
+   29.58,
+   29.71
+  ],
+  [
+   "parlé",
+   29.71,
+   29.86
+  ],
+  [
+   "deux",
+   29.86,
+   30.1
+  ],
+  [
+   "heures",
+   30.1,
+   30.7
+  ],
+  [
+   "Des",
+   30.7,
+   30.74
+  ],
+  [
+   "chiffres",
+   30.74,
+   31.53
+  ],
+  [
+   "Des",
+   31.53,
+   31.6
+  ],
+  [
+   "promesses",
+   31.6,
+   32.6
+  ],
+  [
+   "Et",
+   32.6,
+   32.75
+  ],
+  [
+   "puis",
+   32.75,
+   33.24
+  ],
+  [
+   "ce",
+   33.24,
+   33.33
+  ],
+  [
+   "fut",
+   33.33,
+   33.44
+  ],
+  [
+   "au",
+   33.44,
+   33.68
+  ],
+  [
+   "tour",
+   33.68,
+   33.76
+  ],
+  [
+   "du",
+   33.76,
+   33.88
+  ],
+  [
+   "chat",
+   33.88,
+   34.23
+  ],
+  [
+   "Il",
+   34.23,
+   34.3
+  ],
+  [
+   "a",
+   34.3,
+   34.39
+  ],
+  [
+   "regardé",
+   34.39,
+   34.73
+  ],
+  [
+   "la",
+   34.73,
+   34.82
+  ],
+  [
+   "foule",
+   34.82,
+   35.69
+  ],
+  [
+   "Longtemps",
+   35.69,
+   36.57
+  ],
+  [
+   "Il",
+   36.57,
+   36.64
+  ],
+  [
+   "n'a",
+   36.64,
+   36.78
+  ],
+  [
+   "rien",
+   36.78,
+   36.96
+  ],
+  [
+   "dit",
+   36.96,
+   37.75
+  ],
+  [
+   "Une",
+   37.75,
+   37.84
+  ],
+  [
+   "dame",
+   37.84,
+   38.08
+  ],
+  [
+   "s'est",
+   38.08,
+   38.25
+  ],
+  [
+   "mise",
+   38.25,
+   38.35
+  ],
+  [
+   "à",
+   38.35,
+   38.53
+  ],
+  [
+   "pleurer",
+   38.53,
+   39.37
+  ],
+  [
+   "Enfin",
+   39.37,
+   39.55
+  ],
+  [
+   "quelqu'un",
+   39.55,
+   39.96
+  ],
+  [
+   "qui",
+   39.96,
+   40.01
+  ],
+  [
+   "nous",
+   40.01,
+   40.12
+  ],
+  [
+   "écoute!",
+   40.12,
+   40.65
+  ],
+  [
+   "Il",
+   40.65,
+   40.75
+  ],
+  [
+   "a",
+   40.75,
+   40.86
+  ],
+  [
+   "été",
+   40.86,
+   41.02
+  ],
+  [
+   "réélu",
+   41.02,
+   42.06
+  ],
+  [
+   "Le",
+   42.06,
+   42.11
+  ],
+  [
+   "soir",
+   42.11,
+   42.75
+  ],
+  [
+   "j'ai",
+   42.75,
+   42.86
+  ],
+  [
+   "vu",
+   42.86,
+   42.99
+  ],
+  [
+   "l'ancien",
+   42.99,
+   43.33
+  ],
+  [
+   "maire",
+   43.33,
+   43.99
+  ],
+  [
+   "tout",
+   43.99,
+   44.09
+  ],
+  [
+   "seul",
+   44.09,
+   44.88
+  ],
+  [
+   "sur",
+   44.88,
+   45.02
+  ],
+  [
+   "un",
+   45.02,
+   45.15
+  ],
+  [
+   "banc",
+   45.15,
+   45.44
+  ],
+  [
+   "Le",
+   45.44,
+   45.56
+  ],
+  [
+   "chat",
+   45.56,
+   45.76
+  ],
+  [
+   "est",
+   45.76,
+   45.9
+  ],
+  [
+   "venu",
+   45.9,
+   46.1
+  ],
+  [
+   "s'installer",
+   46.1,
+   46.46
+  ],
+  [
+   "à",
+   46.46,
+   46.64
+  ],
+  [
+   "côté",
+   46.64,
+   46.76
+  ],
+  [
+   "de",
+   46.76,
+   46.9
+  ],
+  [
+   "lui",
+   46.9,
+   47.8
+  ],
+  [
+   "Il",
+   47.8,
+   47.9
+  ],
+  [
+   "lui",
+   47.9,
+   48.04
+  ],
+  [
+   "a",
+   48.04,
+   48.15
+  ],
+  [
+   "dit",
+   48.15,
+   48.76
+  ],
+  [
+   "Tu",
+   48.76,
+   48.83
+  ],
+  [
+   "sais",
+   48.83,
+   49.24
+  ],
+  [
+   "c'est",
+   49.24,
+   49.35
+  ],
+  [
+   "dur",
+   49.35,
+   49.85
+  ],
+  [
+   "comme",
+   49.85,
+   49.93
+  ],
+  [
+   "travail",
+   49.93,
+   50.46
+  ],
+  [
+   "Et",
+   50.46,
+   50.53
+  ],
+  [
+   "le",
+   50.53,
+   50.62
+  ],
+  [
+   "chat",
+   50.62,
+   50.85
+  ],
+  [
+   "a",
+   50.85,
+   51.05
+  ],
+  [
+   "posé",
+   51.05,
+   51.36
+  ],
+  [
+   "sa",
+   51.36,
+   51.4
+  ],
+  [
+   "patte",
+   51.4,
+   51.69
+  ],
+  [
+   "sur",
+   51.69,
+   51.79
+  ],
+  [
+   "sa",
+   51.79,
+   51.94
+  ],
+  [
+   "main",
+   51.94,
+   52.59
+  ],
+  [
+   "Le",
+   52.59,
+   52.67
+  ],
+  [
+   "lendemain",
+   52.67,
+   53.6
+  ],
+  [
+   "l'ancien",
+   53.6,
+   53.92
+  ],
+  [
+   "maire",
+   53.92,
+   54.15
+  ],
+  [
+   "avait",
+   54.15,
+   54.26
+  ],
+  [
+   "retrouvé",
+   54.26,
+   54.69
+  ],
+  [
+   "un",
+   54.69,
+   54.78
+  ],
+  [
+   "poste",
+   54.78,
+   55.1
+  ],
+  [
+   "à",
+   55.1,
+   55.13
+  ],
+  [
+   "la",
+   55.13,
+   55.21
+  ],
+  [
+   "mairie",
+   55.21,
+   55.63
+  ],
+  [
+   "Un",
+   55.63,
+   55.72
+  ],
+  [
+   "poste",
+   55.72,
+   56.14
+  ],
+  [
+   "très",
+   56.14,
+   56.33
+  ],
+  [
+   "important",
+   56.33,
+   57.06
+  ],
+  [
+   "C'est",
+   57.06,
+   57.51
+  ],
+  [
+   "lui",
+   57.51,
+   57.64
+  ],
+  [
+   "qui",
+   57.64,
+   57.87
+  ],
+  [
+   "ouvre",
+   57.87,
+   58.13
+  ],
+  [
+   "les",
+   58.13,
+   58.24
+  ],
+  [
+   "boîtes",
+   58.24,
+   58.91
+  ]
+ ]
+}

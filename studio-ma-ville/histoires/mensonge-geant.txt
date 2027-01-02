@@ -1,0 +1,34 @@
+# Chaque mensonge te fait grandir
+!copine {"nom":"La petite Zoé","peau":"#c98a5e","haut":"#ff7fb0","bas":"#40356f","cheveux":"#1c1410","coiffure":"afro","tenue":"robe","chaussures":"#fff"}
+Dans ma ville, quand tu mens, tu grandis. | rue, moyen | moi:attend:content | s=ding
+« Oui, j'adore ta coiffure. » | rue, large | moi:parle:clin@-1.6 ; voisine:salue:rire@1.6 | s=pop
+Plus dix centimètres. | rue, large | moi:attend:choqué@-1.6*1.35 ; voisine:attend:rire@1.6 | g=+10 CM/rouge e=pouf s=pouf
+« J'ai lu les conditions d'utilisation. » | bureau, moyen | amie:parle:clin@0,3.4 | s=pop
+Plus deux mètres. | bureau, large | amie:attend:choqué@0,3.4*1.25 | g=+2 M/rouge s=boum e=secousse
+Le dentiste a dit : « Ça ne fait pas mal. » | hopital, moyen | docteur:parle:content | s=suspense
+Il a traversé le plafond. | rue, large | docteur:regarde en haut:choqué@0,-2*1.6 | g=OUPS/jaune s=boum e=secousse
+Mais pourquoi ? | rue, serré | moi:attend:blasé | s=pop
+Le maire voulait savoir qui avait mangé son flan. | restaurant, moyen, souvenir | maire:pointe:fâché | s=suspense
+Il a demandé une loi contre le mensonge. | bureau, moyen, souvenir | maire:lit:content@0,3.4 | g=LA LOI/jaune s=ding
+Ça a marché. | place, large | foule:regarde en haut:choqué | s=raté
+Trop bien. | place, serré | policier:regarde en haut:inquiet | s=pop
+Les menteurs, on les voit de loin. | horizon, large | plombier:attend:inquiet@0,-3*1.7 | s=ding
+Le plombier avait dit : « J'arrive dans une heure. » | rue, large | plombier:téléphone:clin@0,-2*1.6 | s=téléphone
+Il change les ampoules des lampadaires. | rue, contre-plongée | plombier:pointe:blasé*1.9 | s=pop
+Et le maire ? | place, serré | moi:regarde en haut:choqué | s=suspense
+Le maire, il touche les nuages. | place, très large | maire:attend:content@0,-2*3 ; moi:regarde en haut:choqué@4,3 | g=300 MÈTRES/rouge s=boum e=secousse
+Chaque lundi, il promet une piscine. | place, très large | maire:crie:clin@0,-2*2.6 ; moi:attend:blasé@4,3 | s=applaudissements
+Chaque lundi, il grandit. | place, très large | maire:salue:rire@0,-2*3 ; amie:tremble:choqué@4,3 | e=secousse s=boum
+Un matin, il a marché sur l'école. | ecole, large | copine:tremble:choqué*0.7 | e=secousse s=boum
+On était dimanche. Ouf. | ecole, serré | copine:attend:content*0.7 | g=OUF/vert s=ding
+On lui a dit : « Pour rapetisser, il faut dire la vérité. » | place, très large | maire:attend:inquiet@0,-2*3 ; moi:crie:inquiet@4,3 | s=suspense
+Il a réfléchi trois jours. | place, contre-plongée, nuit | maire:attend:inquiet | g=3 JOURS/jaune s=pop
+« Il n'y aura pas de piscine. » | place, large | maire:parle:inquiet@-1,-2*1.5 ; moi:attend:choqué@2.4,1 | e=pouf s=pouf
+« Je ne sais pas ce que je fais. » | place, moyen | maire:parle:inquiet@-1 ; moi:attend:choqué@1.8,1 | e=pouf s=pouf
+« Je dors avec une peluche. » | place, large | maire:parle:choqué@-1.4*0.6 ; moi:attend:inquiet@1.4 | g=MONSIEUR CANARD/jaune s=raté
+Il ne s'arrêtait plus. | place, large | maire:parle:content@-1.4*0.35 ; moi:pointe:choqué@1.4 | s=whoosh
+Il est devenu tout petit. | place, large | maire:crie:choqué@-1.4*0.2 ; moi:regarde en haut:inquiet@1.4 | g=4 CM/rouge s=pop
+Il vit dans ma poche. | rue, serré | moi:attend:clin | s=ding
+Hier, j'ai demandé : « Et le flan, c'était qui ? » | restaurant, moyen | moi:parle:blasé | s=suspense
+Une petite voix a répondu : « Pas moi. » | rue, serré | moi:attend:inquiet | g=PAS MOI/jaune s=raté
+J'ai perdu mon pantalon. | rue, très large | maire:attend:choqué@0,-2*3 ; moi:tombe:choqué@4,3 | e=secousse+pouf s=boum

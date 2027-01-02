@@ -1,0 +1,1427 @@
+{
+ "titre": "Le lundi est interdit",
+ "troupe": {
+  "dodo": {
+   "nom": "Moi, au lit",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "tenue": "simple"
+  },
+  "bellemere": {
+   "nom": "La belle-mère",
+   "peau": "#e8b48c",
+   "haut": "#8f2f3a",
+   "bas": "#8f2f3a",
+   "cheveux": "#6b3a1e",
+   "coiffure": "chignon",
+   "tenue": "robe",
+   "lunettes": true,
+   "chaussures": "#2a1b14"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, le lundi est interdit.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "gros": "LUNDI",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "On se couche dimanche,",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "dodo",
+     "fait": "couché",
+     "air": "dort",
+     "x": 0.0,
+     "z": -1.7
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "on se réveille mardi.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "saute",
+     "air": "rire",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "gros": "MARDI",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire a dit : « Tout le monde déteste le lundi. »",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "content"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Au début, c'était génial.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le docteur donne tous ses rendez-vous le lundi.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "parle",
+     "air": "rire"
+    }
+   ],
+   "gros": "LUNDI 9H",
+   "couleur": "blanc",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il n'a plus vu un malade depuis deux ans.",
+   "lieu": "hopital",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Le plombier, pareil.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "téléphone",
+     "air": "clin"
+    }
+   ],
+   "objets": [
+    "telephone"
+   ],
+   "sons": [
+    "téléphone"
+   ]
+  },
+  {
+   "texte": "« Je passe lundi, promis. »",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "gros": "PROMIS",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Lina est née un lundi.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Pour la mairie, elle n'existe pas.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "lit",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "INCONNUE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Donc elle ne paie rien.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "porte",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "gros": "GRATUIT",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Elle est très heureuse.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Mais le mardi, tout le monde était fatigué.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "tremble",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le mardi, c'était devenu le nouveau lundi.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Interdit.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "INTERDIT",
+   "couleur": "rouge",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Puis mercredi.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "gros": "INTERDIT",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Puis jeudi.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "gros": "INTERDIT",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il ne restait que le dimanche.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "DIMANCHE",
+   "couleur": "jaune",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Dimanche, dimanche, dimanche.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "danse",
+     "air": "rire",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Sauf que le dimanche,",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "tout est fermé.",
+   "lieu": "magasin",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": -1.3
+    }
+   ],
+   "gros": "FERMÉ",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "J'ai mangé la même pizza pendant huit mois.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "blasé"
+    }
+   ],
+   "gros": "8 MOIS",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Et tous les midis, on mange chez ma belle-mère.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "bellemere",
+     "fait": "parle",
+     "air": "fâché",
+     "x": -1.8,
+     "z": 1.0
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 1.8,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Tous. Les. Midis.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "bellemere",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "gros": "ENCORE",
+   "couleur": "rouge",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, j'ai fouillé dans les papiers de la mairie.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Et j'ai compris.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Le jour de son élection,",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "rire"
+    },
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "c'était écrit en tout petit :",
+   "lieu": "bureau",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "lit",
+     "air": "clin",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Le maire est élu",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "jusqu'à lundi prochain. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "gros": "LUNDI",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  }
+ ],
+ "voix": "voix/lundi-interdit.mp3",
+ "duree": 46.68,
+ "debuts": [
+  0,
+  1.97,
+  2.85,
+  3.75,
+  4.59,
+  7.21,
+  8.65,
+  10.55,
+  12.35,
+  13.47,
+  14.89,
+  16.29,
+  17.71,
+  18.81,
+  19.97,
+  22.13,
+  24.33,
+  24.95,
+  26.05,
+  26.85,
+  28.97,
+  30.79,
+  32.01,
+  32.83,
+  34.99,
+  37.01,
+  38.57,
+  40.63,
+  41.47,
+  42.63,
+  44.03,
+  44.87
+ ],
+ "mots": [
+  [
+   "Dans",
+   0,
+   0.12
+  ],
+  [
+   "ma",
+   0.12,
+   0.26
+  ],
+  [
+   "ville",
+   0.26,
+   0.68
+  ],
+  [
+   "le",
+   0.68,
+   0.78
+  ],
+  [
+   "lundi",
+   0.78,
+   1.12
+  ],
+  [
+   "est",
+   1.12,
+   1.3
+  ],
+  [
+   "interdit",
+   1.3,
+   2.02
+  ],
+  [
+   "On",
+   2.02,
+   2.12
+  ],
+  [
+   "se",
+   2.12,
+   2.24
+  ],
+  [
+   "couche",
+   2.24,
+   2.34
+  ],
+  [
+   "dimanche",
+   2.34,
+   2.9
+  ],
+  [
+   "on",
+   2.9,
+   2.96
+  ],
+  [
+   "se",
+   2.96,
+   3.06
+  ],
+  [
+   "réveille",
+   3.06,
+   3.2
+  ],
+  [
+   "mardi",
+   3.2,
+   3.8
+  ],
+  [
+   "Mais",
+   3.8,
+   3.92
+  ],
+  [
+   "pourquoi?",
+   3.92,
+   4.64
+  ],
+  [
+   "Le",
+   4.64,
+   4.74
+  ],
+  [
+   "maire",
+   4.74,
+   4.92
+  ],
+  [
+   "a",
+   4.92,
+   5.02
+  ],
+  [
+   "dit",
+   5.02,
+   5.48
+  ],
+  [
+   "Tout",
+   5.48,
+   5.58
+  ],
+  [
+   "le",
+   5.58,
+   5.74
+  ],
+  [
+   "monde",
+   5.74,
+   5.92
+  ],
+  [
+   "déteste",
+   5.92,
+   6.44
+  ],
+  [
+   "le",
+   6.44,
+   6.62
+  ],
+  [
+   "lundi",
+   6.62,
+   7.26
+  ],
+  [
+   "Au",
+   7.26,
+   7.38
+  ],
+  [
+   "début",
+   7.38,
+   7.72
+  ],
+  [
+   "c'était",
+   7.72,
+   7.96
+  ],
+  [
+   "génial",
+   7.96,
+   8.7
+  ],
+  [
+   "Le",
+   8.7,
+   8.84
+  ],
+  [
+   "docteur",
+   8.84,
+   9.12
+  ],
+  [
+   "donne",
+   9.12,
+   9.26
+  ],
+  [
+   "tous",
+   9.26,
+   9.5
+  ],
+  [
+   "ses",
+   9.5,
+   9.66
+  ],
+  [
+   "rendez-vous",
+   9.66,
+   9.96
+  ],
+  [
+   "le",
+   9.96,
+   10.08
+  ],
+  [
+   "lundi",
+   10.08,
+   10.6
+  ],
+  [
+   "Il",
+   10.6,
+   10.68
+  ],
+  [
+   "n'a",
+   10.68,
+   10.82
+  ],
+  [
+   "plus",
+   10.82,
+   11.0
+  ],
+  [
+   "vu",
+   11.0,
+   11.14
+  ],
+  [
+   "un",
+   11.14,
+   11.24
+  ],
+  [
+   "malade",
+   11.24,
+   11.48
+  ],
+  [
+   "depuis",
+   11.48,
+   11.68
+  ],
+  [
+   "deux",
+   11.68,
+   11.94
+  ],
+  [
+   "ans",
+   11.94,
+   12.4
+  ],
+  [
+   "Le",
+   12.4,
+   12.5
+  ],
+  [
+   "plombier",
+   12.5,
+   12.92
+  ],
+  [
+   "pareil",
+   12.92,
+   13.52
+  ],
+  [
+   "Je",
+   13.52,
+   13.62
+  ],
+  [
+   "passe",
+   13.62,
+   13.78
+  ],
+  [
+   "lundi",
+   13.78,
+   14.24
+  ],
+  [
+   "promis",
+   14.24,
+   14.94
+  ],
+  [
+   "Lina",
+   14.94,
+   15.18
+  ],
+  [
+   "est",
+   15.18,
+   15.44
+  ],
+  [
+   "née",
+   15.44,
+   15.64
+  ],
+  [
+   "un",
+   15.64,
+   15.76
+  ],
+  [
+   "lundi",
+   15.76,
+   16.34
+  ],
+  [
+   "Pour",
+   16.34,
+   16.44
+  ],
+  [
+   "la",
+   16.44,
+   16.56
+  ],
+  [
+   "mairie",
+   16.56,
+   16.94
+  ],
+  [
+   "elle",
+   16.94,
+   17.02
+  ],
+  [
+   "n'existe",
+   17.02,
+   17.32
+  ],
+  [
+   "pas",
+   17.32,
+   17.76
+  ],
+  [
+   "Donc",
+   17.76,
+   18.06
+  ],
+  [
+   "elle",
+   18.06,
+   18.2
+  ],
+  [
+   "ne",
+   18.2,
+   18.34
+  ],
+  [
+   "paie",
+   18.34,
+   18.42
+  ],
+  [
+   "rien",
+   18.42,
+   18.86
+  ],
+  [
+   "Elle",
+   18.86,
+   18.98
+  ],
+  [
+   "est",
+   18.98,
+   19.1
+  ],
+  [
+   "très",
+   19.1,
+   19.32
+  ],
+  [
+   "heureuse",
+   19.32,
+   20.02
+  ],
+  [
+   "Mais",
+   20.02,
+   20.18
+  ],
+  [
+   "le",
+   20.18,
+   20.4
+  ],
+  [
+   "mardi",
+   20.4,
+   20.8
+  ],
+  [
+   "tout",
+   20.8,
+   21.02
+  ],
+  [
+   "le",
+   21.02,
+   21.14
+  ],
+  [
+   "monde",
+   21.14,
+   21.26
+  ],
+  [
+   "était",
+   21.26,
+   21.42
+  ],
+  [
+   "fatigué",
+   21.42,
+   22.18
+  ],
+  [
+   "Le",
+   22.18,
+   22.32
+  ],
+  [
+   "mardi",
+   22.32,
+   22.7
+  ],
+  [
+   "c'était",
+   22.7,
+   22.98
+  ],
+  [
+   "devenu",
+   22.98,
+   23.3
+  ],
+  [
+   "le",
+   23.3,
+   23.42
+  ],
+  [
+   "nouveau",
+   23.42,
+   23.62
+  ],
+  [
+   "lundi",
+   23.62,
+   24.38
+  ],
+  [
+   "Interdit",
+   24.38,
+   25.0
+  ],
+  [
+   "Puis",
+   25.0,
+   25.24
+  ],
+  [
+   "mercredi",
+   25.24,
+   26.1
+  ],
+  [
+   "Puis",
+   26.1,
+   26.2
+  ],
+  [
+   "jeudi",
+   26.2,
+   26.9
+  ],
+  [
+   "Il",
+   26.9,
+   27.02
+  ],
+  [
+   "ne",
+   27.02,
+   27.12
+  ],
+  [
+   "restait",
+   27.12,
+   27.4
+  ],
+  [
+   "que",
+   27.4,
+   27.62
+  ],
+  [
+   "le",
+   27.62,
+   27.78
+  ],
+  [
+   "dimanche",
+   27.78,
+   28.88
+  ],
+  [
+   "Dimanche",
+   29.02,
+   29.42
+  ],
+  [
+   "dimanche",
+   29.42,
+   29.9
+  ],
+  [
+   "dimanche",
+   29.9,
+   30.84
+  ],
+  [
+   "Sauf",
+   30.84,
+   31.06
+  ],
+  [
+   "que",
+   31.06,
+   31.24
+  ],
+  [
+   "le",
+   31.24,
+   31.44
+  ],
+  [
+   "dimanche",
+   31.44,
+   32.06
+  ],
+  [
+   "tout",
+   32.06,
+   32.12
+  ],
+  [
+   "est",
+   32.12,
+   32.28
+  ],
+  [
+   "fermé",
+   32.28,
+   32.88
+  ],
+  [
+   "J'ai",
+   32.88,
+   33.08
+  ],
+  [
+   "mangé",
+   33.08,
+   33.34
+  ],
+  [
+   "la",
+   33.34,
+   33.42
+  ],
+  [
+   "même",
+   33.42,
+   33.64
+  ],
+  [
+   "pizza",
+   33.64,
+   34.0
+  ],
+  [
+   "pendant",
+   34.0,
+   34.27
+  ],
+  [
+   "huit",
+   34.27,
+   34.52
+  ],
+  [
+   "mois",
+   34.52,
+   35.04
+  ],
+  [
+   "Et",
+   35.04,
+   35.1
+  ],
+  [
+   "tous",
+   35.1,
+   35.28
+  ],
+  [
+   "les",
+   35.28,
+   35.4
+  ],
+  [
+   "midis",
+   35.4,
+   35.88
+  ],
+  [
+   "on",
+   35.88,
+   35.94
+  ],
+  [
+   "mange",
+   35.94,
+   36.14
+  ],
+  [
+   "chez",
+   36.14,
+   36.28
+  ],
+  [
+   "ma",
+   36.28,
+   36.36
+  ],
+  [
+   "belle-mère",
+   36.36,
+   37.06
+  ],
+  [
+   "Tous",
+   37.06,
+   37.18
+  ],
+  [
+   "Les",
+   37.18,
+   37.72
+  ],
+  [
+   "Midis",
+   37.72,
+   38.62
+  ],
+  [
+   "Alors",
+   38.62,
+   38.8
+  ],
+  [
+   "j'ai",
+   38.8,
+   39.22
+  ],
+  [
+   "fouillé",
+   39.22,
+   39.5
+  ],
+  [
+   "dans",
+   39.5,
+   39.6
+  ],
+  [
+   "les",
+   39.6,
+   39.68
+  ],
+  [
+   "papiers",
+   39.68,
+   39.96
+  ],
+  [
+   "de",
+   39.96,
+   40.04
+  ],
+  [
+   "la",
+   40.04,
+   40.1
+  ],
+  [
+   "mairie",
+   40.1,
+   40.68
+  ],
+  [
+   "Et",
+   40.68,
+   40.74
+  ],
+  [
+   "j'ai",
+   40.74,
+   40.88
+  ],
+  [
+   "compris",
+   40.88,
+   41.52
+  ],
+  [
+   "Le",
+   41.52,
+   41.64
+  ],
+  [
+   "jour",
+   41.64,
+   41.84
+  ],
+  [
+   "de",
+   41.84,
+   41.96
+  ],
+  [
+   "son",
+   41.96,
+   42.08
+  ],
+  [
+   "élection",
+   42.08,
+   42.68
+  ],
+  [
+   "c'était",
+   42.68,
+   42.82
+  ],
+  [
+   "écrit",
+   42.82,
+   43.1
+  ],
+  [
+   "en",
+   43.1,
+   43.24
+  ],
+  [
+   "tout",
+   43.24,
+   43.4
+  ],
+  [
+   "petit",
+   43.4,
+   44.08
+  ],
+  [
+   "Le",
+   44.08,
+   44.2
+  ],
+  [
+   "maire",
+   44.2,
+   44.54
+  ],
+  [
+   "est",
+   44.54,
+   44.72
+  ],
+  [
+   "élu",
+   44.72,
+   44.92
+  ],
+  [
+   "jusqu'à",
+   44.92,
+   45.28
+  ],
+  [
+   "lundi",
+   45.28,
+   45.58
+  ],
+  [
+   "prochain",
+   45.58,
+   46.38
+  ]
+ ]
+}

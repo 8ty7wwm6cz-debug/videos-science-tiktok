@@ -1,0 +1,37 @@
+# Tout le monde assis
+!mairenu {"nom":"Le maire, sans chapeau","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","chapeau":"aucun","tenue":"maire","moustache":true,"chaussures":"#2a1b14"}
+!niece {"nom":"La nièce du maire","peau":"#f6cfae","haut":"#ff7fb0","bas":"#5a55b8","cheveux":"#c9782e","coiffure":"chignon","tenue":"robe","chaussures":"#fff"}
+!vendeur {"nom":"Le vendeur de chaises","peau":"#d9a273","haut":"#f7c93b","bas":"#2b2b33","cheveux":"#1c1410","coiffure":"pics","tenue":"simple","moustache":true}
+Dans ma ville, quand la cloche sonne, | place, large | foule:attend:inquiet | g=DING DONG/jaune s=ding
+tu as trois secondes pour t'asseoir. | rue, moyen | moi:court:choqué | g=3… 2… 1…/rouge s=suspense
+Celui qui reste debout | rue, serré | moi:tremble:inquiet | s=pop
+fait la vaisselle de toute la ville. | restaurant, moyen | moi:porte:choqué | g=TOUTE LA VILLE/rouge s=boum e=secousse
+Pendant un an. | restaurant, serré | moi:attend:blasé | g=1 AN/rouge s=raté
+Mais pourquoi ? | rue, contre-plongée | moi:attend:blasé | s=pop
+Le maire a perdu aux chaises musicales. | place, moyen, souvenir | maire:tombe:choqué | s=raté
+Il avait quarante-deux ans. | place, serré, souvenir | maire:attend:inquiet | g=42 ANS/jaune s=pop
+C'était l'anniversaire de sa nièce. | place, moyen, souvenir | niece:danse:rire | s=applaudissements
+Depuis, il s'entraîne. | bureau, moyen | maire:court:fâché@0,3.4 | s=whoosh
+Et nous aussi. | place, large | foule:saute:inquiet | s=applaudissements
+Le docteur opère assis. | hopital, moyen | docteur:assis:content | o=chaise s=pop
+Le policier poursuit les voleurs assis. | rue, moyen | policier:assis:fâché | o=chaise g=SIRÈNE/rouge s=sirène
+Il n'en attrape pas beaucoup. | rue, serré | policier:assis:blasé | o=chaise s=raté
+Mme Biscotte a cousu un coussin sur sa robe. | rue, moyen | voisine:salue:clin | s=ding
+Une chaise, ça vaut plus cher qu'une maison. | magasin, moyen | vendeur:assis:rire | o=chaise g=900 000 €/vert s=ding
+Moi, un jour, la cloche sonne. | rue, serré | moi:attend:choqué | g=DING DONG/jaune s=ding
+Pas de chaise. | rue, large | moi:tremble:choqué | s=suspense
+Trois. Pas de banc. | place, large | moi:court:choqué>droite | g=3/jaune s=pop
+Deux. Pas de mur. | rue, large | moi:court:inquiet>gauche | g=2/jaune s=pop
+Un. | rue, serré | moi:crie:choqué | g=1/rouge s=boum
+Je me suis assis sur le maire. | place, large | mairenu:attend:choqué@0,0 ; moi:assis:content@0,-0.2^4.1 | s=raté e=secousse
+Sa tête compte comme un tabouret. | place, moyen | mairenu:attend:fâché@0,0 ; moi:assis:rire@0,-0.2^4.1 | g=C'EST LÉGAL/vert s=ding
+C'est écrit dans la loi. | ecole, moyen | moi:pointe:clin@0,2 | s=pop
+Lui, il était debout. | place, moyen | maire:attend:inquiet | s=suspense
+Il a couru partout. | place, large | maire:court:choqué>droite | s=whoosh
+Toutes les chaises étaient prises. | restaurant, moyen | amie:assis:rire | o=chaise s=pop
+Toutes. | hopital, serré | docteur:assis:clin | o=chaise s=pop
+Sauf une. | salon, large, nuit | maire:attend:choqué@0,2 | s=suspense
+Depuis trois mois, | bureau, large | maire:assis:inquiet@0,4.6 | o=toilettes g=3 MOIS/jaune s=ding
+le maire dirige la ville depuis les toilettes. | salon, moyen | maire:assis:blasé@0,2 | o=toilettes s=raté
+Et si tu veux lui parler, | rue, moyen | moi:parle:content | s=pop
+c'est occupé. | salon, serré | maire:assis:fâché@0,2 | o=toilettes g=OCCUPÉ/rouge s=boum

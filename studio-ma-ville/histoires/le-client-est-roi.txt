@@ -1,0 +1,38 @@
+# Le client est roi
+!roi {"nom":"Moi, roi","peau":"#f0b98d","haut":"#ffb51f","bas":"#2f5d9b","cheveux":"#3a2418","coiffure":"courte","chapeau":"couronne","tenue":"livreur","chaussures":"#e8402a"}
+!reine {"nom":"Mme Biscotte, reine","peau":"#f2c5a5","haut":"#b48be8","bas":"#f2c5a5","cheveux":"#e6e0f0","coiffure":"chauve","chapeau":"couronne","tenue":"robe","lunettes":true,"chaussures":"#ff7fb0"}
+!roib {"nom":"Le plombier, roi","peau":"#e8b48c","haut":"#f4e6c8","bas":"#e0702a","cheveux":"#26201d","coiffure":"chauve","chapeau":"couronne","tenue":"salopette","moustache":true,"chaussures":"#5b3a22"}
+!caissiere {"nom":"Brigitte, la caissière","peau":"#8a5637","haut":"#ffffff","bas":"#33507d","cheveux":"#1c1410","coiffure":"longue","chapeau":"caisse","tenue":"simple","chaussures":"#fff"}
+!mairenu {"nom":"Le maire, sans chapeau","peau":"#f6cfae","haut":"#2f7a63","bas":"#1d4d3c","cheveux":"#e9e4da","coiffure":"courte","chapeau":"aucun","tenue":"maire","moustache":true,"chaussures":"#2a1b14"}
+Dans ma ville, le client est roi. | magasin, moyen | reine:salue:content | g=ROI/jaune s=ding
+Pour de vrai. | magasin, serré | reine:attend:clin | s=pop
+Tu achètes un yaourt, | magasin, moyen | moi:porte:content | s=pop
+tu reçois une couronne. | magasin, moyen | roi:saute:rire | e=pouf s=pouf+ding
+Et un petit bout du pays. | horizon, large | roi:pointe:rire@-1.4 | p=À MOI s=whoosh
+Moi, j'ai le rond-point. | rue, contre-plongée | roi:attend:content | g=LE ROND-POINT/vert s=ding
+Mais pourquoi ? | rue, serré | moi:attend:blasé | s=pop
+Un jour, le maire a voulu se faire rembourser un yaourt déjà mangé. | magasin, moyen, souvenir | maire:pointe:fâché@-1.9 ; caissiere:attend:blasé@1.9 | s=raté
+Il a crié : « Le client est roi ! » | magasin, contre-plongée, souvenir | maire:crie:fâché | e=secousse s=boum
+Et il l'a écrit dans la loi. | bureau, moyen, souvenir | maire:lit:clin@0,3.4 | g=LA LOI/rouge s=ding
+Résultat, on est quatre mille rois. | place, large | roi:attend:content@-2.6 ; reine:attend:fâché@0 ; roib:attend:fâché@2.6 | g=4 000 ROIS/jaune s=boum
+Et zéro peuple. | place, très large |  | g=ZÉRO PEUPLE/rouge s=raté
+Le samedi, au supermarché, c'est la guerre. | magasin, large | reine:crie:fâché@-1.8 ; roib:crie:fâché@1.8 | e=secousse s=sirène
+Mme Biscotte a conquis le rayon fromage. | magasin, serré | reine:crie:rire | g=VICTOIRE/vert s=applaudissements
+Le plombier a perdu les surgelés. | magasin, moyen | roib:tombe:choqué | s=raté
+Il a eu froid. | magasin, serré | roib:tremble:inquiet | s=pop
+Et personne ne veut plus travailler. | restaurant, large | roib:attend:blasé@-1.8 ; reine:attend:blasé@1.8 | s=raté
+Un roi, ça ne débouche pas un évier. | salon, moyen | roib:attend:blasé@0,1 | o=toilettes s=pop
+Un roi, ça ne livre pas de colis. | rue, moyen | roi:attend:blasé | o=colis s=pop
+On allait tous mourir de faim, | place, large, couchant | reine:tremble:inquiet@-1.8 ; roi:tremble:inquiet@1.8 | s=suspense
+très bien habillés. | place, serré, couchant | roi:attend:inquiet | s=raté
+Une seule personne n'avait jamais rien acheté. | magasin, large, nuit | caissiere:attend:blasé | s=suspense
+Brigitte. | magasin, serré | caissiere:attend:blasé | g=BRIGITTE/blanc s=ding
+La caissière. | magasin, contre-plongée | caissiere:attend:content | s=pop
+Elle nous a regardés. | magasin, serré | caissiere:attend:fâché | s=suspense
+Elle a pris son micro. | magasin, moyen | caissiere:parle:blasé | o=micro s=pop
+« Tous les articles sont repris, | magasin, contre-plongée | caissiere:crie:fâché | o=micro s=boum
+couronnes comprises. » | rue, moyen | moi:regarde en haut:choqué | e=pouf s=pouf
+Le maire a hurlé : « Mais je suis le roi ! » | magasin, moyen | mairenu:crie:fâché | e=secousse
+Elle a répondu : | magasin, serré | caissiere:attend:blasé | s=suspense
+« Vous avez le ticket ? » | magasin, contre-plongée | caissiere:parle:clin | g=LE TICKET ?/jaune s=ding
+Il n'avait pas le ticket. | magasin, serré | mairenu:attend:choqué | g=NON/rouge s=raté

@@ -1,0 +1,30 @@
+# Le bus pour hier
+% rue=0.1 place=0
+!moi2 {"nom":"Moi","peau":"#f0b98d","haut":"#ffb51f","bas":"#2f5d9b","cheveux":"#3a2418","coiffure":"courte","chapeau":"casquette","tenue":"livreur","chaussures":"#e8402a"}
+!moi3 {"nom":"Moi","peau":"#f0b98d","haut":"#ffb51f","bas":"#2f5d9b","cheveux":"#3a2418","coiffure":"courte","chapeau":"casquette","tenue":"livreur","chaussures":"#e8402a"}
+!moi4 {"nom":"Moi","peau":"#f0b98d","haut":"#ffb51f","bas":"#2f5d9b","cheveux":"#3a2418","coiffure":"courte","chapeau":"casquette","tenue":"livreur","chaussures":"#e8402a"}
+Dans ma ville, le bus numéro douze t'emmène à hier. | feu rouge, large | | o=bus-arrive s=whoosh
+Pas loin. Juste hier. Deux euros le ticket. | feu rouge, moyen | moi:porte:content | p=HIER 2 € o=papier+abribus s=pop
+Les gens le prennent pour des petites choses. | feu rouge, large | foule:attend:content | o=abribus
+Un parapluie oublié. Un four allumé. Un œuf trop cuit. | feu rouge, moyen | voisine:attend:inquiet@-2 ; plombier:attend:blasé@2 | o=abribus
+Moi, je ne l'avais jamais pris. Jusqu'à mardi. | feu rouge, moyen | moi:attend:inquiet@0,-1 | o=abribus s=suspense
+Lundi, mon amie Lina m'avait dit : « Je déménage demain. » | place, moyen, couchant | amie:parle:inquiet |
+Et moi, j'avais répondu : « Ah. D'accord. » | place, serré, couchant | moi:parle:blasé | s=raté
+C'est tout. « D'accord. » | place, large, couchant | moi:attend:inquiet |
+Alors, mardi, j'ai couru jusqu'à l'arrêt. | feu rouge, large | moi:court:inquiet | s=whoosh
+J'ai dit au chauffeur : « Un hier, s'il vous plaît. » | feu rouge, moyen | moi:parle:inquiet | o=bus
+Le bus a tourné au coin de la rue. | feu rouge, large | | o=bus-part s=whoosh
+Et on était lundi. | place, avance, couchant | | s=boum
+Elle était là, sur la place. Avec sa valise. | place, large, couchant | amie:attend:inquiet | o=valise
+J'ai couru. J'ai crié : « Lina ! Reste ! » | place, moyen, couchant | moi:crie:inquiet |
+Elle m'a regardé bizarrement. | place, serré, couchant | amie:attend:blasé | s=suspense
+« Encore ? » | place, serré, couchant | amie:parle:blasé | s=boum
+« Comment ça, encore ? » | place, serré, couchant | moi:parle:choqué |
+« C'est la neuvième fois que tu viens me le dire. » | place, serré, couchant | amie:parle:blasé | g=9 FOIS/rouge
+Derrière elle, il y avait moi. Huit fois. | place, large, couchant | moi:salue:content@-3.3 ; moi2:salue:rire@-1.1 ; moi3:attend:blasé@1.1 ; moi4:salue:content@3.3 | s=boum
+On s'est dit bonjour. C'était un peu gênant. | place, moyen, couchant | moi:salue:inquiet@-2 ; moi2:salue:inquiet@2 | s=raté
+J'ai demandé à Lina : « Et à chaque fois, tu réponds quoi ? » | place, serré, couchant | moi:parle:inquiet | s=suspense
+Elle a souri : « Que je déménage dans la rue d'à côté. » | place, serré, couchant | amie:parle:rire | s=pop
+« Mais j'aime bien quand tu viens. » | place, moyen, couchant | amie:attend:content@2 ; moi:attend:content@-2 |
+Alors, je suis rentré à mardi. Tout content. | feu rouge, large | moi:marche:rire |
+Et mercredi, j'ai repris le bus. | feu rouge, large | | o=bus-arrive s=boum

@@ -1,0 +1,1496 @@
+{
+ "titre": "On vote pour tout",
+ "troupe": {
+  "copain": {
+   "nom": "Le copain de Lina",
+   "peau": "#e8b48c",
+   "haut": "#3f7fd0",
+   "bas": "#2b2b33",
+   "cheveux": "#c9782e",
+   "coiffure": "pics",
+   "tenue": "simple",
+   "chaussures": "#fff"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, on vote pour tout.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "VOTEZ !",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Même pour mon petit déjeuner.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Ce matin, je voulais des croissants.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Soixante pour cent ont choisi la soupe.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "gros": "60 % SOUPE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Ma voisine a changé de coiffure.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle est au deuxième tour.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "2e TOUR",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "À l'hôpital, le docteur demande :",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Alors, on le soigne, ou pas ? »",
+   "lieu": "hopital",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "gros": "OUI OU NON ?",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un soir, le maire n'arrivait pas à choisir sa pizza.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il a demandé l'avis de toute la ville.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "content"
+    },
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Elle est arrivée quatre mois plus tard.",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "4 MOIS",
+   "couleur": "rouge",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Froide.",
+   "lieu": "restaurant",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Lina a demandé son copain en mariage.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "rire",
+     "x": -1.9
+    },
+    {
+     "qui": "copain",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il a dit oui.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "copain",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "OUI",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "La ville a dit non.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "NON",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Puis il y a eu un incendie.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "court",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "On a voté.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le feu a gagné.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "LE FEU : 51 %",
+   "couleur": "rouge",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai demandé le droit de sortir de chez moi.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Refusé.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "gros": "REFUSÉ",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, les gens en ont eu marre.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "On a fait un dernier vote,",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "content"
+    }
+   ],
+   "gros": "LE DERNIER",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "pour arrêter de voter.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Deux mille pour.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "gros": "2 000 POUR",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Deux mille contre.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "gros": "2 000 CONTRE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il manquait une seule voix.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "1 VOIX",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "La mienne.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Toute la ville est venue sous ma fenêtre.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "regarde en haut",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "« Sors ! Viens voter ! »",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "couchant",
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "J'ai répondu : « Je n'ai pas le droit. »",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le maire a réfléchi.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "regarde en haut",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et il a dit : « Bon. On vote ? »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "ON VOTE ?",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  }
+ ],
+ "voix": "voix/on-vote-pour-tout.mp3",
+ "duree": 50.32,
+ "debuts": [
+  0,
+  1.85,
+  3.38,
+  5.1,
+  7.24,
+  8.95,
+  9.98,
+  12.08,
+  14.21,
+  15.28,
+  18.13,
+  19.52,
+  21.35,
+  22.12,
+  23.9,
+  25.01,
+  26.18,
+  27.41,
+  28.41,
+  29.76,
+  31.75,
+  32.53,
+  34.56,
+  35.53,
+  36.38,
+  37.32,
+  38.48,
+  39.96,
+  40.83,
+  42.55,
+  44.13,
+  45.69,
+  47.52
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.1,
+   0.19
+  ],
+  [
+   "ma",
+   0.19,
+   0.33
+  ],
+  [
+   "ville",
+   0.33,
+   0.9
+  ],
+  [
+   "on",
+   0.9,
+   0.99
+  ],
+  [
+   "vote",
+   0.99,
+   1.26
+  ],
+  [
+   "pour",
+   1.26,
+   1.33
+  ],
+  [
+   "tout",
+   1.33,
+   1.9
+  ],
+  [
+   "Même",
+   1.9,
+   2.05
+  ],
+  [
+   "pour",
+   2.05,
+   2.24
+  ],
+  [
+   "mon",
+   2.24,
+   2.35
+  ],
+  [
+   "petit",
+   2.35,
+   2.56
+  ],
+  [
+   "déjeuner",
+   2.56,
+   3.43
+  ],
+  [
+   "Ce",
+   3.43,
+   3.51
+  ],
+  [
+   "matin",
+   3.51,
+   4.13
+  ],
+  [
+   "je",
+   4.13,
+   4.22
+  ],
+  [
+   "voulais",
+   4.22,
+   4.39
+  ],
+  [
+   "des",
+   4.39,
+   4.57
+  ],
+  [
+   "croissants",
+   4.57,
+   5.15
+  ],
+  [
+   "Soixante",
+   5.15,
+   5.52
+  ],
+  [
+   "pour",
+   5.52,
+   5.64
+  ],
+  [
+   "cent",
+   5.64,
+   5.84
+  ],
+  [
+   "ont",
+   5.84,
+   6.05
+  ],
+  [
+   "choisi",
+   6.05,
+   6.34
+  ],
+  [
+   "la",
+   6.34,
+   6.44
+  ],
+  [
+   "soupe",
+   6.44,
+   7.29
+  ],
+  [
+   "Ma",
+   7.29,
+   7.37
+  ],
+  [
+   "voisine",
+   7.37,
+   7.73
+  ],
+  [
+   "a",
+   7.73,
+   7.82
+  ],
+  [
+   "changé",
+   7.82,
+   8.09
+  ],
+  [
+   "de",
+   8.09,
+   8.16
+  ],
+  [
+   "coiffure",
+   8.16,
+   9.0
+  ],
+  [
+   "Elle",
+   9.0,
+   9.07
+  ],
+  [
+   "est",
+   9.07,
+   9.19
+  ],
+  [
+   "au",
+   9.19,
+   9.27
+  ],
+  [
+   "deuxième",
+   9.27,
+   9.46
+  ],
+  [
+   "tour",
+   9.46,
+   10.03
+  ],
+  [
+   "À",
+   10.03,
+   10.11
+  ],
+  [
+   "l'hôpital",
+   10.11,
+   10.82
+  ],
+  [
+   "le",
+   10.82,
+   10.91
+  ],
+  [
+   "docteur",
+   10.91,
+   11.29
+  ],
+  [
+   "demande",
+   11.29,
+   12.13
+  ],
+  [
+   "Alors",
+   12.13,
+   12.75
+  ],
+  [
+   "on",
+   12.75,
+   12.8
+  ],
+  [
+   "le",
+   12.8,
+   12.91
+  ],
+  [
+   "soigne",
+   12.91,
+   13.66
+  ],
+  [
+   "ou",
+   13.66,
+   13.8
+  ],
+  [
+   "pas?",
+   13.8,
+   14.26
+  ],
+  [
+   "Mais",
+   14.26,
+   14.36
+  ],
+  [
+   "pourquoi?",
+   14.36,
+   15.33
+  ],
+  [
+   "Un",
+   15.33,
+   15.4
+  ],
+  [
+   "soir",
+   15.4,
+   16.03
+  ],
+  [
+   "le",
+   16.03,
+   16.13
+  ],
+  [
+   "maire",
+   16.13,
+   16.42
+  ],
+  [
+   "n'arrivait",
+   16.42,
+   16.8
+  ],
+  [
+   "pas",
+   16.8,
+   16.88
+  ],
+  [
+   "à",
+   16.88,
+   16.93
+  ],
+  [
+   "choisir",
+   16.93,
+   17.3
+  ],
+  [
+   "sa",
+   17.3,
+   17.33
+  ],
+  [
+   "pizza",
+   17.33,
+   18.18
+  ],
+  [
+   "Il",
+   18.18,
+   18.26
+  ],
+  [
+   "a",
+   18.26,
+   18.34
+  ],
+  [
+   "demandé",
+   18.34,
+   18.56
+  ],
+  [
+   "l'avis",
+   18.56,
+   18.84
+  ],
+  [
+   "de",
+   18.84,
+   18.93
+  ],
+  [
+   "toute",
+   18.93,
+   19.14
+  ],
+  [
+   "la",
+   19.14,
+   19.22
+  ],
+  [
+   "ville",
+   19.22,
+   19.57
+  ],
+  [
+   "Elle",
+   19.57,
+   19.69
+  ],
+  [
+   "est",
+   19.69,
+   19.76
+  ],
+  [
+   "arrivée",
+   19.76,
+   20.15
+  ],
+  [
+   "quatre",
+   20.15,
+   20.3
+  ],
+  [
+   "mois",
+   20.3,
+   20.46
+  ],
+  [
+   "plus",
+   20.46,
+   20.59
+  ],
+  [
+   "tard",
+   20.59,
+   21.4
+  ],
+  [
+   "Froide",
+   21.4,
+   22.17
+  ],
+  [
+   "Lina",
+   22.17,
+   22.48
+  ],
+  [
+   "a",
+   22.48,
+   22.65
+  ],
+  [
+   "demandé",
+   22.65,
+   22.94
+  ],
+  [
+   "son",
+   22.94,
+   23.12
+  ],
+  [
+   "copain",
+   23.12,
+   23.39
+  ],
+  [
+   "en",
+   23.39,
+   23.46
+  ],
+  [
+   "mariage",
+   23.46,
+   23.95
+  ],
+  [
+   "Il",
+   23.95,
+   24.07
+  ],
+  [
+   "a",
+   24.07,
+   24.16
+  ],
+  [
+   "dit",
+   24.16,
+   24.28
+  ],
+  [
+   "oui",
+   24.28,
+   25.06
+  ],
+  [
+   "La",
+   25.06,
+   25.18
+  ],
+  [
+   "ville",
+   25.18,
+   25.32
+  ],
+  [
+   "a",
+   25.32,
+   25.46
+  ],
+  [
+   "dit",
+   25.46,
+   25.55
+  ],
+  [
+   "non",
+   25.55,
+   26.23
+  ],
+  [
+   "Puis",
+   26.23,
+   26.3
+  ],
+  [
+   "il",
+   26.3,
+   26.53
+  ],
+  [
+   "y",
+   26.53,
+   26.62
+  ],
+  [
+   "a",
+   26.62,
+   26.66
+  ],
+  [
+   "eu",
+   26.66,
+   26.75
+  ],
+  [
+   "un",
+   26.75,
+   26.84
+  ],
+  [
+   "incendie",
+   26.84,
+   27.46
+  ],
+  [
+   "On",
+   27.46,
+   27.56
+  ],
+  [
+   "a",
+   27.56,
+   27.66
+  ],
+  [
+   "voté",
+   27.66,
+   28.46
+  ],
+  [
+   "Le",
+   28.46,
+   28.56
+  ],
+  [
+   "feu",
+   28.56,
+   28.81
+  ],
+  [
+   "a",
+   28.81,
+   28.93
+  ],
+  [
+   "gagné",
+   28.93,
+   29.81
+  ],
+  [
+   "Moi",
+   29.81,
+   30.02
+  ],
+  [
+   "j'ai",
+   30.02,
+   30.09
+  ],
+  [
+   "demandé",
+   30.09,
+   30.34
+  ],
+  [
+   "le",
+   30.34,
+   30.5
+  ],
+  [
+   "droit",
+   30.5,
+   30.68
+  ],
+  [
+   "de",
+   30.68,
+   30.81
+  ],
+  [
+   "sortir",
+   30.81,
+   31.09
+  ],
+  [
+   "de",
+   31.09,
+   31.25
+  ],
+  [
+   "chez",
+   31.25,
+   31.39
+  ],
+  [
+   "moi",
+   31.39,
+   31.8
+  ],
+  [
+   "Refusé",
+   31.8,
+   32.58
+  ],
+  [
+   "Alors",
+   32.58,
+   33.25
+  ],
+  [
+   "les",
+   33.25,
+   33.36
+  ],
+  [
+   "gens",
+   33.36,
+   33.56
+  ],
+  [
+   "en",
+   33.56,
+   33.68
+  ],
+  [
+   "ont",
+   33.68,
+   33.75
+  ],
+  [
+   "eu",
+   33.75,
+   33.86
+  ],
+  [
+   "marre",
+   33.86,
+   34.61
+  ],
+  [
+   "On",
+   34.61,
+   34.68
+  ],
+  [
+   "a",
+   34.68,
+   34.86
+  ],
+  [
+   "fait",
+   34.86,
+   34.92
+  ],
+  [
+   "un",
+   34.92,
+   34.99
+  ],
+  [
+   "dernier",
+   34.99,
+   35.15
+  ],
+  [
+   "vote",
+   35.15,
+   35.58
+  ],
+  [
+   "pour",
+   35.58,
+   35.67
+  ],
+  [
+   "arrêter",
+   35.67,
+   35.9
+  ],
+  [
+   "de",
+   35.9,
+   36.0
+  ],
+  [
+   "voter",
+   36.0,
+   36.43
+  ],
+  [
+   "Deux",
+   36.43,
+   36.58
+  ],
+  [
+   "mille",
+   36.58,
+   36.81
+  ],
+  [
+   "pour",
+   36.81,
+   37.37
+  ],
+  [
+   "Deux",
+   37.37,
+   37.58
+  ],
+  [
+   "mille",
+   37.58,
+   37.77
+  ],
+  [
+   "contre",
+   37.77,
+   38.53
+  ],
+  [
+   "Il",
+   38.53,
+   38.61
+  ],
+  [
+   "manquait",
+   38.61,
+   39.02
+  ],
+  [
+   "une",
+   39.02,
+   39.13
+  ],
+  [
+   "seule",
+   39.13,
+   39.36
+  ],
+  [
+   "voix",
+   39.36,
+   40.01
+  ],
+  [
+   "La",
+   40.01,
+   40.1
+  ],
+  [
+   "mienne",
+   40.1,
+   40.88
+  ],
+  [
+   "Toute",
+   40.88,
+   41.01
+  ],
+  [
+   "la",
+   41.01,
+   41.13
+  ],
+  [
+   "ville",
+   41.13,
+   41.33
+  ],
+  [
+   "est",
+   41.33,
+   41.51
+  ],
+  [
+   "venue",
+   41.51,
+   41.7
+  ],
+  [
+   "sous",
+   41.7,
+   41.88
+  ],
+  [
+   "ma",
+   41.88,
+   41.99
+  ],
+  [
+   "fenêtre",
+   41.99,
+   42.6
+  ],
+  [
+   "Sors!",
+   42.6,
+   43.33
+  ],
+  [
+   "Viens",
+   43.33,
+   43.47
+  ],
+  [
+   "voter!",
+   43.47,
+   44.18
+  ],
+  [
+   "J'ai",
+   44.18,
+   44.27
+  ],
+  [
+   "répondu",
+   44.27,
+   45.02
+  ],
+  [
+   "Je",
+   45.02,
+   45.04
+  ],
+  [
+   "n'ai",
+   45.04,
+   45.23
+  ],
+  [
+   "pas",
+   45.23,
+   45.29
+  ],
+  [
+   "le",
+   45.29,
+   45.36
+  ],
+  [
+   "droit",
+   45.36,
+   45.74
+  ],
+  [
+   "Le",
+   45.74,
+   45.88
+  ],
+  [
+   "maire",
+   45.88,
+   46.25
+  ],
+  [
+   "a",
+   46.25,
+   46.34
+  ],
+  [
+   "réfléchi",
+   46.34,
+   47.44
+  ],
+  [
+   "Et",
+   47.57,
+   47.65
+  ],
+  [
+   "il",
+   47.65,
+   47.74
+  ],
+  [
+   "a",
+   47.74,
+   47.86
+  ],
+  [
+   "dit",
+   47.86,
+   48.45
+  ],
+  [
+   "Bon",
+   48.45,
+   49.27
+  ],
+  [
+   "On",
+   49.27,
+   49.35
+  ],
+  [
+   "vote?",
+   49.35,
+   50.02
+  ]
+ ]
+}

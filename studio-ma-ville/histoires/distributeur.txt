@@ -1,0 +1,28 @@
+# Le distributeur qui demande si ça va
+% rue=0.1
+!monsieur {"nom":"Le monsieur","peau":"#8d5a3c","haut":"#4b7f5a","bas":"#33415e","cheveux":"#1d1512","coiffure":"courte","tenue":"simple"}
+!petite {"nom":"La petite dame","peau":"#f0c8a8","haut":"#8a6fc0","bas":"#4a4a5a","cheveux":"#e6e2da","coiffure":"chignon","tenue":"robe"}
+Dans ma ville, il y a un distributeur de billets qui te demande si ça va. | rue, avance | | p=ÇA VA ? o=distributeur s=suspense
+Moi, je voulais juste vingt euros. | rue, large | moi:attend:blasé@-1 | p=BONJOUR o=distributeur
+J'ai mis ma carte. L'écran a écrit : « Bonjour. Ça va ? » | rue, moyen | | p=ÇA VA ? o=distributeur s=pop
+J'ai tapé : « Oui. » | rue, moyen | moi:attend:blasé@-1 | p=ÇA VA ? o=distributeur
+Il a réfléchi. Puis il a écrit : « Menteur. » | rue, moyen | | p=MENTEUR o=distributeur s=raté
+Et il a gardé ma carte. | rue, serré | moi:attend:choqué | s=boum
+Un monsieur m'a dit : « Il veut la vérité. Sinon, il ne donne rien. » | rue, moyen | monsieur:parle:inquiet |
+Alors, j'ai dit, tout bas : | rue, moyen | moi:parle:inquiet@-1 | o=distributeur
+« Je suis fatigué. Et ma mère me manque. » | rue, serré | moi:parle:inquiet | s=suspense
+Vingt euros sont sortis. Avec un mouchoir. | rue, moyen | | p=COURAGE o=distributeur s=pop
+Le lendemain, je suis revenu. Sans avoir besoin d'argent. | rue, large | moi:marche:content |
+Il y avait la queue jusqu'à la mairie. | rue, large | foule:attend:inquiet |
+Le policier lui a parlé de son chien. Le docteur, de ses cauchemars. | rue, moyen | policier:parle:inquiet@-2 ; docteur:attend:inquiet@2 |
+Le maire est resté deux heures. | rue, moyen, couchant | maire:tremble:inquiet@-1 | o=distributeur
+Et puis, une nuit, la machine était ouverte. | rue, large, nuit | | o=ouvert s=suspense
+Dedans, il y avait une chaise, une lampe, et une petite dame. | rue, large, nuit | petite:assis:content@0,-2.6 | o=ouvert+chaise s=boum
+Elle m'a dit : « La vraie machine est en panne depuis neuf ans. » | rue, serré, nuit | petite:parle:content |
+« Et vous êtes là depuis neuf ans ? » | rue, serré, nuit | moi:parle:choqué |
+« Ben oui. Les gens avaient l'air tristes. » | rue, serré, nuit | petite:parle:inquiet |
+Alors, je lui ai demandé : | rue, moyen, nuit | moi:attend:inquiet | s=suspense
+« Et vous, ça va ? » | rue, serré, nuit | moi:parle:content |
+En neuf ans, personne ne lui avait demandé. | rue, large, nuit | petite:assis:choqué@0,-2.6 | o=ouvert+chaise s=suspense
+Elle a parlé jusqu'au matin. | rue, moyen, couchant | moi:attend:content@-2 ; petite:parle:content@2 |
+Et à la fin, c'est moi qui lui ai donné vingt euros. Avec un mouchoir. | rue, serré, couchant | petite:attend:rire | s=boum

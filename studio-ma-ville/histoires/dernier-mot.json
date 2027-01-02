@@ -1,0 +1,1572 @@
+{
+ "titre": "Celui qui parle en dernier a raison",
+ "troupe": {
+  "petite": {
+   "nom": "La petite fille",
+   "peau": "#f2c5a5",
+   "haut": "#ff7fb0",
+   "bas": "#5a55b8",
+   "cheveux": "#c9782e",
+   "coiffure": "longue",
+   "chapeau": "aucun",
+   "tenue": "robe",
+   "chaussures": "#fff"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, celui qui parle en dernier",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "gros": "LE DERNIER",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "a toujours raison.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "C'est la loi.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "gros": "LA LOI",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Du coup, plus personne ne se tait.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "parle",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mes voisins se disputent depuis douze ans.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "crie",
+     "air": "fâché",
+     "x": -1.9
+    },
+    {
+     "qui": "docteur",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 1.9
+    }
+   ],
+   "gros": "12 ANS",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Ils ont oublié pourquoi.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Au restaurant, le client dit :",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "content"
+    }
+   ]
+  },
+  {
+   "texte": "« C'est gratuit ! »",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "crie",
+     "air": "rire"
+    }
+   ],
+   "gros": "GRATUIT",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et il part en courant.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "court",
+     "air": "rire",
+     "vers": "droite"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Parce qu'un jour, le maire a perdu une dispute",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "x": -1.8
+    },
+    {
+     "qui": "petite",
+     "fait": "attend",
+     "air": "content",
+     "x": 1.8,
+     "taille": 0.7
+    }
+   ],
+   "temps": "souvenir"
+  },
+  {
+   "texte": "contre une petite fille de six ans.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "petite",
+     "fait": "attend",
+     "air": "clin",
+     "taille": 0.8
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "6 ANS",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Elle avait dit : « C'est celui qui dit qui est. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "petite",
+     "fait": "pointe",
+     "air": "rire",
+     "taille": 0.8
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Moi, ce matin, j'ai eu une amende.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "pointe",
+     "air": "fâché",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "J'ai dit non.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "gros": "NON",
+   "couleur": "rouge",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il a dit si.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "gros": "SI",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On a continué pendant trois jours.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "crie",
+     "air": "fâché",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "temps": "nuit",
+   "gros": "3 JOURS",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "On a mangé ensemble.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "parle",
+     "air": "blasé",
+     "x": -1.9
+    },
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On a dormi ensemble.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "couché",
+     "air": "dort",
+     "x": -1.1,
+     "z": -1.7
+    },
+    {
+     "qui": "policier",
+     "fait": "couché",
+     "air": "fâché",
+     "x": 1.1,
+     "z": -1.7
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "« Non. » « Si. »",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "couché",
+     "air": "dort",
+     "x": 0.0,
+     "z": -1.7
+    }
+   ],
+   "temps": "nuit",
+   "gros": "SI !",
+   "couleur": "jaune"
+  },
+  {
+   "texte": "Alors le maire en a eu marre.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il est monté sur la plus haute colline,",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "marche",
+     "air": "content"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "tout seul,",
+   "lieu": "horizon",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "et il a crié :",
+   "lieu": "horizon",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "« C'est moi le chef ! »",
+   "lieu": "horizon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "LE CHEF !",
+   "couleur": "jaune",
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Silence.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content",
+     "vers": "dos",
+     "x": 0.0,
+     "z": 2.0
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et là, la montagne a répondu :",
+   "lieu": "horizon",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "« Moi le chef… »",
+   "lieu": "horizon",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "MOI LE CHEF…",
+   "couleur": "blanc",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il a recommencé.",
+   "lieu": "horizon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "Pendant deux semaines.",
+   "lieu": "horizon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "pluie",
+   "gros": "2 SEMAINES",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "L'écho a toujours parlé en dernier.",
+   "lieu": "horizon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tombe",
+     "air": "choqué"
+    }
+   ],
+   "temps": "jour",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Donc, c'est la loi.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Maintenant, notre maire, c'est l'écho.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "sons": [
+    "applaudissements"
+   ],
+   "panneau": "M. L'ÉCHO"
+  },
+  {
+   "texte": "Et franchement,",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "c'est le meilleur qu'on ait eu.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "C'est le premier qui répète",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ]
+  },
+  {
+   "texte": "exactement ce que les gens demandent.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  }
+ ],
+ "voix": "voix/dernier-mot.mp3",
+ "duree": 46.42,
+ "debuts": [
+  0,
+  1.51,
+  2.57,
+  3.25,
+  4.97,
+  6.71,
+  7.91,
+  9.31,
+  9.97,
+  11.03,
+  11.89,
+  13.61,
+  15.15,
+  17.43,
+  19.09,
+  19.85,
+  20.65,
+  22.23,
+  23.29,
+  24.57,
+  25.51,
+  26.71,
+  28.29,
+  28.67,
+  29.79,
+  31.05,
+  32.07,
+  33.75,
+  34.93,
+  35.57,
+  37.03,
+  38.71,
+  39.89,
+  41.45,
+  42.11,
+  43.23,
+  44.29
+ ],
+ "mots": [
+  [
+   "Dans",
+   0,
+   0.12
+  ],
+  [
+   "ma",
+   0.12,
+   0.24
+  ],
+  [
+   "ville",
+   0.24,
+   0.7
+  ],
+  [
+   "celui",
+   0.7,
+   0.84
+  ],
+  [
+   "qui",
+   0.84,
+   1.0
+  ],
+  [
+   "parle",
+   1.0,
+   1.16
+  ],
+  [
+   "en",
+   1.16,
+   1.26
+  ],
+  [
+   "dernier",
+   1.26,
+   1.56
+  ],
+  [
+   "a",
+   1.56,
+   1.74
+  ],
+  [
+   "toujours",
+   1.74,
+   2.04
+  ],
+  [
+   "raison",
+   2.04,
+   2.62
+  ],
+  [
+   "C'est",
+   2.62,
+   2.74
+  ],
+  [
+   "la",
+   2.74,
+   2.86
+  ],
+  [
+   "loi",
+   2.86,
+   3.3
+  ],
+  [
+   "Du",
+   3.3,
+   3.46
+  ],
+  [
+   "coup",
+   3.46,
+   3.82
+  ],
+  [
+   "plus",
+   3.82,
+   3.92
+  ],
+  [
+   "personne",
+   3.92,
+   4.26
+  ],
+  [
+   "ne",
+   4.26,
+   4.42
+  ],
+  [
+   "se",
+   4.42,
+   4.54
+  ],
+  [
+   "tait",
+   4.54,
+   5.02
+  ],
+  [
+   "Mes",
+   5.02,
+   5.1
+  ],
+  [
+   "voisins",
+   5.1,
+   5.36
+  ],
+  [
+   "se",
+   5.36,
+   5.48
+  ],
+  [
+   "disputent",
+   5.48,
+   5.82
+  ],
+  [
+   "depuis",
+   5.82,
+   6.02
+  ],
+  [
+   "douze",
+   6.02,
+   6.38
+  ],
+  [
+   "ans",
+   6.38,
+   6.76
+  ],
+  [
+   "Ils",
+   6.76,
+   6.9
+  ],
+  [
+   "ont",
+   6.9,
+   7.02
+  ],
+  [
+   "oublié",
+   7.02,
+   7.26
+  ],
+  [
+   "pourquoi",
+   7.26,
+   7.96
+  ],
+  [
+   "Au",
+   7.96,
+   8.1
+  ],
+  [
+   "restaurant",
+   8.1,
+   8.64
+  ],
+  [
+   "le",
+   8.64,
+   8.68
+  ],
+  [
+   "client",
+   8.68,
+   8.86
+  ],
+  [
+   "dit",
+   8.86,
+   9.36
+  ],
+  [
+   "C'est",
+   9.36,
+   9.44
+  ],
+  [
+   "gratuit!",
+   9.44,
+   10.02
+  ],
+  [
+   "Et",
+   10.02,
+   10.16
+  ],
+  [
+   "il",
+   10.16,
+   10.26
+  ],
+  [
+   "part",
+   10.26,
+   10.42
+  ],
+  [
+   "en",
+   10.42,
+   10.56
+  ],
+  [
+   "courant",
+   10.56,
+   11.08
+  ],
+  [
+   "Mais",
+   11.08,
+   11.18
+  ],
+  [
+   "pourquoi?",
+   11.18,
+   11.94
+  ],
+  [
+   "Parce",
+   11.94,
+   12.08
+  ],
+  [
+   "qu'un",
+   12.08,
+   12.26
+  ],
+  [
+   "jour",
+   12.26,
+   12.66
+  ],
+  [
+   "le",
+   12.66,
+   12.76
+  ],
+  [
+   "maire",
+   12.76,
+   12.92
+  ],
+  [
+   "a",
+   12.92,
+   13.0
+  ],
+  [
+   "perdu",
+   13.0,
+   13.2
+  ],
+  [
+   "une",
+   13.2,
+   13.34
+  ],
+  [
+   "dispute",
+   13.34,
+   13.66
+  ],
+  [
+   "contre",
+   13.66,
+   13.88
+  ],
+  [
+   "une",
+   13.88,
+   14.04
+  ],
+  [
+   "petite",
+   14.04,
+   14.22
+  ],
+  [
+   "fille",
+   14.22,
+   14.42
+  ],
+  [
+   "de",
+   14.42,
+   14.56
+  ],
+  [
+   "six",
+   14.56,
+   14.78
+  ],
+  [
+   "ans",
+   14.78,
+   15.2
+  ],
+  [
+   "Elle",
+   15.2,
+   15.32
+  ],
+  [
+   "avait",
+   15.32,
+   15.48
+  ],
+  [
+   "dit",
+   15.48,
+   15.98
+  ],
+  [
+   "C'est",
+   15.98,
+   16.08
+  ],
+  [
+   "celui",
+   16.08,
+   16.32
+  ],
+  [
+   "qui",
+   16.32,
+   16.52
+  ],
+  [
+   "dit",
+   16.52,
+   16.72
+  ],
+  [
+   "qui",
+   16.72,
+   17.0
+  ],
+  [
+   "est",
+   17.0,
+   17.48
+  ],
+  [
+   "Moi",
+   17.48,
+   17.82
+  ],
+  [
+   "ce",
+   17.82,
+   17.92
+  ],
+  [
+   "matin",
+   17.92,
+   18.3
+  ],
+  [
+   "j'ai",
+   18.3,
+   18.38
+  ],
+  [
+   "eu",
+   18.38,
+   18.5
+  ],
+  [
+   "une",
+   18.5,
+   18.64
+  ],
+  [
+   "amende",
+   18.64,
+   19.14
+  ],
+  [
+   "J'ai",
+   19.14,
+   19.32
+  ],
+  [
+   "dit",
+   19.32,
+   19.42
+  ],
+  [
+   "non",
+   19.42,
+   19.9
+  ],
+  [
+   "Il",
+   19.9,
+   19.98
+  ],
+  [
+   "a",
+   19.98,
+   20.08
+  ],
+  [
+   "dit",
+   20.08,
+   20.18
+  ],
+  [
+   "si",
+   20.18,
+   20.7
+  ],
+  [
+   "On",
+   20.7,
+   20.8
+  ],
+  [
+   "a",
+   20.8,
+   20.88
+  ],
+  [
+   "continué",
+   20.88,
+   21.24
+  ],
+  [
+   "pendant",
+   21.24,
+   21.42
+  ],
+  [
+   "trois",
+   21.42,
+   21.74
+  ],
+  [
+   "jours",
+   21.74,
+   22.28
+  ],
+  [
+   "On",
+   22.28,
+   22.38
+  ],
+  [
+   "a",
+   22.38,
+   22.46
+  ],
+  [
+   "mangé",
+   22.46,
+   22.72
+  ],
+  [
+   "ensemble",
+   22.72,
+   23.34
+  ],
+  [
+   "On",
+   23.34,
+   23.4
+  ],
+  [
+   "a",
+   23.4,
+   23.52
+  ],
+  [
+   "dormi",
+   23.52,
+   23.86
+  ],
+  [
+   "ensemble",
+   23.86,
+   24.62
+  ],
+  [
+   "Non",
+   24.62,
+   25.08
+  ],
+  [
+   "Si",
+   25.08,
+   25.56
+  ],
+  [
+   "Alors",
+   25.56,
+   25.7
+  ],
+  [
+   "le",
+   25.7,
+   25.9
+  ],
+  [
+   "maire",
+   25.9,
+   26.02
+  ],
+  [
+   "en",
+   26.02,
+   26.14
+  ],
+  [
+   "a",
+   26.14,
+   26.2
+  ],
+  [
+   "eu",
+   26.2,
+   26.28
+  ],
+  [
+   "marre",
+   26.28,
+   26.76
+  ],
+  [
+   "Il",
+   26.76,
+   26.86
+  ],
+  [
+   "est",
+   26.86,
+   26.94
+  ],
+  [
+   "monté",
+   26.94,
+   27.18
+  ],
+  [
+   "sur",
+   27.18,
+   27.32
+  ],
+  [
+   "la",
+   27.32,
+   27.42
+  ],
+  [
+   "plus",
+   27.42,
+   27.56
+  ],
+  [
+   "haute",
+   27.56,
+   27.82
+  ],
+  [
+   "colline",
+   27.82,
+   28.34
+  ],
+  [
+   "tout",
+   28.34,
+   28.46
+  ],
+  [
+   "seul",
+   28.46,
+   28.72
+  ],
+  [
+   "et",
+   28.72,
+   29.04
+  ],
+  [
+   "il",
+   29.04,
+   29.12
+  ],
+  [
+   "a",
+   29.12,
+   29.2
+  ],
+  [
+   "crié",
+   29.2,
+   29.84
+  ],
+  [
+   "C'est",
+   29.84,
+   30.0
+  ],
+  [
+   "moi",
+   30.0,
+   30.16
+  ],
+  [
+   "le",
+   30.16,
+   30.38
+  ],
+  [
+   "chef!",
+   30.38,
+   31.1
+  ],
+  [
+   "Silence",
+   31.1,
+   32.12
+  ],
+  [
+   "Et",
+   32.12,
+   32.2
+  ],
+  [
+   "là",
+   32.2,
+   32.56
+  ],
+  [
+   "la",
+   32.56,
+   32.68
+  ],
+  [
+   "montagne",
+   32.68,
+   33.0
+  ],
+  [
+   "a",
+   33.0,
+   33.06
+  ],
+  [
+   "répondu",
+   33.06,
+   33.8
+  ],
+  [
+   "Moi",
+   33.8,
+   34.08
+  ],
+  [
+   "le",
+   34.08,
+   34.32
+  ],
+  [
+   "chef",
+   34.32,
+   34.98
+  ],
+  [
+   "Il",
+   34.98,
+   35.1
+  ],
+  [
+   "a",
+   35.1,
+   35.18
+  ],
+  [
+   "recommencé",
+   35.18,
+   35.62
+  ],
+  [
+   "Pendant",
+   35.62,
+   36.06
+  ],
+  [
+   "deux",
+   36.06,
+   36.38
+  ],
+  [
+   "semaines",
+   36.38,
+   37.08
+  ],
+  [
+   "L'écho",
+   37.08,
+   37.34
+  ],
+  [
+   "a",
+   37.34,
+   37.52
+  ],
+  [
+   "toujours",
+   37.52,
+   37.84
+  ],
+  [
+   "parlé",
+   37.84,
+   38.16
+  ],
+  [
+   "en",
+   38.16,
+   38.26
+  ],
+  [
+   "dernier",
+   38.26,
+   38.76
+  ],
+  [
+   "Donc",
+   38.76,
+   38.98
+  ],
+  [
+   "c'est",
+   38.98,
+   39.36
+  ],
+  [
+   "la",
+   39.36,
+   39.48
+  ],
+  [
+   "loi",
+   39.48,
+   39.94
+  ],
+  [
+   "Maintenant",
+   39.94,
+   40.34
+  ],
+  [
+   "notre",
+   40.34,
+   40.46
+  ],
+  [
+   "maire",
+   40.46,
+   40.72
+  ],
+  [
+   "c'est",
+   40.72,
+   40.96
+  ],
+  [
+   "l'écho",
+   40.96,
+   41.5
+  ],
+  [
+   "Et",
+   41.5,
+   41.58
+  ],
+  [
+   "franchement",
+   41.58,
+   42.16
+  ],
+  [
+   "c'est",
+   42.16,
+   42.24
+  ],
+  [
+   "le",
+   42.24,
+   42.32
+  ],
+  [
+   "meilleur",
+   42.32,
+   42.62
+  ],
+  [
+   "qu'on",
+   42.62,
+   42.86
+  ],
+  [
+   "ait",
+   42.86,
+   42.98
+  ],
+  [
+   "eu",
+   42.98,
+   43.28
+  ],
+  [
+   "C'est",
+   43.28,
+   43.4
+  ],
+  [
+   "le",
+   43.4,
+   43.48
+  ],
+  [
+   "premier",
+   43.48,
+   43.82
+  ],
+  [
+   "qui",
+   43.82,
+   44.0
+  ],
+  [
+   "répète",
+   44.0,
+   44.34
+  ],
+  [
+   "exactement",
+   44.34,
+   44.78
+  ],
+  [
+   "ce",
+   44.78,
+   45.16
+  ],
+  [
+   "que",
+   45.16,
+   45.24
+  ],
+  [
+   "les",
+   45.24,
+   45.32
+  ],
+  [
+   "gens",
+   45.32,
+   45.44
+  ],
+  [
+   "demandent",
+   45.44,
+   46.12
+  ]
+ ]
+}

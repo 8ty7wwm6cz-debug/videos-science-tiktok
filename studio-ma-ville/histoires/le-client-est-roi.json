@@ -1,0 +1,1513 @@
+{
+ "titre": "Le client est roi",
+ "troupe": {
+  "roi": {
+   "nom": "Moi, roi",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "couronne",
+   "tenue": "livreur",
+   "chaussures": "#e8402a"
+  },
+  "reine": {
+   "nom": "Mme Biscotte, reine",
+   "peau": "#f2c5a5",
+   "haut": "#b48be8",
+   "bas": "#f2c5a5",
+   "cheveux": "#e6e0f0",
+   "coiffure": "chauve",
+   "chapeau": "couronne",
+   "tenue": "robe",
+   "lunettes": true,
+   "chaussures": "#ff7fb0"
+  },
+  "roib": {
+   "nom": "Le plombier, roi",
+   "peau": "#e8b48c",
+   "haut": "#f4e6c8",
+   "bas": "#e0702a",
+   "cheveux": "#26201d",
+   "coiffure": "chauve",
+   "chapeau": "couronne",
+   "tenue": "salopette",
+   "moustache": true,
+   "chaussures": "#5b3a22"
+  },
+  "caissiere": {
+   "nom": "Brigitte, la caissière",
+   "peau": "#8a5637",
+   "haut": "#ffffff",
+   "bas": "#33507d",
+   "cheveux": "#1c1410",
+   "coiffure": "longue",
+   "chapeau": "caisse",
+   "tenue": "simple",
+   "chaussures": "#fff"
+  },
+  "mairenu": {
+   "nom": "Le maire, sans chapeau",
+   "peau": "#f6cfae",
+   "haut": "#2f7a63",
+   "bas": "#1d4d3c",
+   "cheveux": "#e9e4da",
+   "coiffure": "courte",
+   "chapeau": "aucun",
+   "tenue": "maire",
+   "moustache": true,
+   "chaussures": "#2a1b14"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, le client est roi.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "reine",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "ROI",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Pour de vrai.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "reine",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Tu achètes un yaourt,",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "tu reçois une couronne.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "roi",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf",
+    "ding"
+   ]
+  },
+  {
+   "texte": "Et un petit bout du pays.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "roi",
+     "fait": "pointe",
+     "air": "rire",
+     "x": -1.4
+    }
+   ],
+   "panneau": "À MOI",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai le rond-point.",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "roi",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "gros": "LE ROND-POINT",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un jour, le maire a voulu se faire rembourser un yaourt déjà mangé.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "pointe",
+     "air": "fâché",
+     "x": -1.9
+    },
+    {
+     "qui": "caissiere",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 1.9
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il a crié : « Le client est roi ! »",
+   "lieu": "magasin",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Et il l'a écrit dans la loi.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "lit",
+     "air": "clin",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "LA LOI",
+   "couleur": "rouge",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Résultat, on est quatre mille rois.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "roi",
+     "fait": "attend",
+     "air": "content",
+     "x": -2.6
+    },
+    {
+     "qui": "reine",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0
+    },
+    {
+     "qui": "roib",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 2.6
+    }
+   ],
+   "gros": "4 000 ROIS",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Et zéro peuple.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [],
+   "gros": "ZÉRO PEUPLE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le samedi, au supermarché, c'est la guerre.",
+   "lieu": "magasin",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "reine",
+     "fait": "crie",
+     "air": "fâché",
+     "x": -1.8
+    },
+    {
+     "qui": "roib",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 1.8
+    }
+   ],
+   "effets": [
+    "secousse"
+   ],
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Mme Biscotte a conquis le rayon fromage.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "reine",
+     "fait": "crie",
+     "air": "rire"
+    }
+   ],
+   "gros": "VICTOIRE",
+   "couleur": "vert",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le plombier a perdu les surgelés.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "roib",
+     "fait": "tombe",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il a eu froid.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "roib",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et personne ne veut plus travailler.",
+   "lieu": "restaurant",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "roib",
+     "fait": "attend",
+     "air": "blasé",
+     "x": -1.8
+    },
+    {
+     "qui": "reine",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 1.8
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Un roi, ça ne débouche pas un évier.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "roib",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "objets": [
+    "toilettes"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un roi, ça ne livre pas de colis.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "roi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On allait tous mourir de faim,",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "reine",
+     "fait": "tremble",
+     "air": "inquiet",
+     "x": -1.8
+    },
+    {
+     "qui": "roi",
+     "fait": "tremble",
+     "air": "inquiet",
+     "x": 1.8
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "très bien habillés.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "roi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Une seule personne n'avait jamais rien acheté.",
+   "lieu": "magasin",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "caissiere",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Brigitte.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "caissiere",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "gros": "BRIGITTE",
+   "couleur": "blanc",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "La caissière.",
+   "lieu": "magasin",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "caissiere",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Elle nous a regardés.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "caissiere",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle a pris son micro.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "caissiere",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Tous les articles sont repris,",
+   "lieu": "magasin",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "caissiere",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "couronnes comprises. »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "effets": [
+    "pouf"
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Le maire a hurlé : « Mais je suis le roi ! »",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Elle a répondu :",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "caissiere",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Vous avez le ticket ? »",
+   "lieu": "magasin",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "caissiere",
+     "fait": "parle",
+     "air": "clin"
+    }
+   ],
+   "gros": "LE TICKET ?",
+   "couleur": "jaune",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il n'avait pas le ticket.",
+   "lieu": "magasin",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "mairenu",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "NON",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  }
+ ],
+ "voix": "voix/le-client-est-roi.mp3",
+ "duree": 48.08,
+ "debuts": [
+  0,
+  1.85,
+  2.68,
+  3.81,
+  4.83,
+  6.43,
+  7.73,
+  8.7,
+  11.54,
+  14.05,
+  15.13,
+  16.88,
+  18.02,
+  19.9,
+  22.52,
+  24.52,
+  25.2,
+  27.11,
+  29.08,
+  31.47,
+  33.03,
+  33.84,
+  36.03,
+  36.92,
+  37.84,
+  38.67,
+  40.0,
+  41.45,
+  42.31,
+  44.67,
+  45.58,
+  46.43
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.1,
+   0.19
+  ],
+  [
+   "ma",
+   0.19,
+   0.33
+  ],
+  [
+   "ville",
+   0.33,
+   0.81
+  ],
+  [
+   "le",
+   0.81,
+   0.9
+  ],
+  [
+   "client",
+   0.9,
+   1.13
+  ],
+  [
+   "est",
+   1.13,
+   1.3
+  ],
+  [
+   "roi",
+   1.3,
+   1.9
+  ],
+  [
+   "Pour",
+   1.9,
+   1.98
+  ],
+  [
+   "de",
+   1.98,
+   2.1
+  ],
+  [
+   "vrai",
+   2.1,
+   2.73
+  ],
+  [
+   "Tu",
+   2.73,
+   2.78
+  ],
+  [
+   "achètes",
+   2.78,
+   3.12
+  ],
+  [
+   "un",
+   3.12,
+   3.21
+  ],
+  [
+   "yaourt",
+   3.21,
+   3.86
+  ],
+  [
+   "tu",
+   3.86,
+   3.92
+  ],
+  [
+   "reçois",
+   3.92,
+   4.23
+  ],
+  [
+   "une",
+   4.23,
+   4.31
+  ],
+  [
+   "couronne",
+   4.31,
+   4.88
+  ],
+  [
+   "Et",
+   4.88,
+   4.96
+  ],
+  [
+   "un",
+   4.96,
+   5.13
+  ],
+  [
+   "petit",
+   5.13,
+   5.25
+  ],
+  [
+   "bout",
+   5.25,
+   5.41
+  ],
+  [
+   "du",
+   5.41,
+   5.53
+  ],
+  [
+   "pays",
+   5.53,
+   6.48
+  ],
+  [
+   "Moi",
+   6.48,
+   6.67
+  ],
+  [
+   "j'ai",
+   6.67,
+   6.76
+  ],
+  [
+   "le",
+   6.76,
+   6.8
+  ],
+  [
+   "rond-point",
+   6.8,
+   7.78
+  ],
+  [
+   "Mais",
+   7.78,
+   7.87
+  ],
+  [
+   "pourquoi?",
+   7.87,
+   8.75
+  ],
+  [
+   "Un",
+   8.75,
+   8.85
+  ],
+  [
+   "jour",
+   8.85,
+   9.33
+  ],
+  [
+   "le",
+   9.33,
+   9.42
+  ],
+  [
+   "maire",
+   9.42,
+   9.62
+  ],
+  [
+   "a",
+   9.62,
+   9.69
+  ],
+  [
+   "voulu",
+   9.69,
+   9.89
+  ],
+  [
+   "se",
+   9.89,
+   10.0
+  ],
+  [
+   "faire",
+   10.0,
+   10.16
+  ],
+  [
+   "rembourser",
+   10.16,
+   10.57
+  ],
+  [
+   "un",
+   10.57,
+   10.64
+  ],
+  [
+   "yaourt",
+   10.64,
+   10.94
+  ],
+  [
+   "déjà",
+   10.94,
+   11.1
+  ],
+  [
+   "mangé",
+   11.1,
+   11.59
+  ],
+  [
+   "Il",
+   11.59,
+   11.69
+  ],
+  [
+   "a",
+   11.69,
+   11.84
+  ],
+  [
+   "crié",
+   11.84,
+   12.6
+  ],
+  [
+   "Le",
+   12.6,
+   12.69
+  ],
+  [
+   "client",
+   12.69,
+   12.95
+  ],
+  [
+   "est",
+   12.95,
+   13.15
+  ],
+  [
+   "roi!",
+   13.15,
+   14.1
+  ],
+  [
+   "Et",
+   14.1,
+   14.19
+  ],
+  [
+   "il",
+   14.19,
+   14.27
+  ],
+  [
+   "l'a",
+   14.27,
+   14.42
+  ],
+  [
+   "écrit",
+   14.42,
+   14.6
+  ],
+  [
+   "dans",
+   14.6,
+   14.72
+  ],
+  [
+   "la",
+   14.72,
+   14.81
+  ],
+  [
+   "loi",
+   14.81,
+   15.18
+  ],
+  [
+   "Résultat",
+   15.18,
+   15.83
+  ],
+  [
+   "on",
+   15.83,
+   15.93
+  ],
+  [
+   "est",
+   15.93,
+   16.08
+  ],
+  [
+   "quatre",
+   16.08,
+   16.22
+  ],
+  [
+   "mille",
+   16.22,
+   16.48
+  ],
+  [
+   "rois",
+   16.48,
+   16.93
+  ],
+  [
+   "Et",
+   16.93,
+   17.0
+  ],
+  [
+   "zéro",
+   17.0,
+   17.27
+  ],
+  [
+   "peuple",
+   17.27,
+   18.07
+  ],
+  [
+   "Le",
+   18.07,
+   18.14
+  ],
+  [
+   "samedi",
+   18.14,
+   18.54
+  ],
+  [
+   "au",
+   18.54,
+   18.59
+  ],
+  [
+   "supermarché",
+   18.59,
+   19.42
+  ],
+  [
+   "c'est",
+   19.42,
+   19.5
+  ],
+  [
+   "la",
+   19.5,
+   19.59
+  ],
+  [
+   "guerre",
+   19.59,
+   19.95
+  ],
+  [
+   "Mme",
+   19.95,
+   20.14
+  ],
+  [
+   "Biscotte",
+   20.14,
+   20.77
+  ],
+  [
+   "a",
+   20.77,
+   20.83
+  ],
+  [
+   "conquis",
+   20.83,
+   21.15
+  ],
+  [
+   "le",
+   21.15,
+   21.28
+  ],
+  [
+   "rayon",
+   21.28,
+   21.55
+  ],
+  [
+   "fromage",
+   21.55,
+   22.57
+  ],
+  [
+   "Le",
+   22.57,
+   22.65
+  ],
+  [
+   "plombier",
+   22.65,
+   23.07
+  ],
+  [
+   "a",
+   23.07,
+   23.32
+  ],
+  [
+   "perdu",
+   23.32,
+   23.46
+  ],
+  [
+   "les",
+   23.46,
+   23.63
+  ],
+  [
+   "surgelés",
+   23.63,
+   24.57
+  ],
+  [
+   "Il",
+   24.57,
+   24.64
+  ],
+  [
+   "a",
+   24.64,
+   24.74
+  ],
+  [
+   "eu",
+   24.74,
+   24.82
+  ],
+  [
+   "froid",
+   24.82,
+   25.25
+  ],
+  [
+   "Et",
+   25.25,
+   25.43
+  ],
+  [
+   "personne",
+   25.43,
+   25.69
+  ],
+  [
+   "ne",
+   25.69,
+   25.94
+  ],
+  [
+   "veut",
+   25.94,
+   26.03
+  ],
+  [
+   "plus",
+   26.03,
+   26.16
+  ],
+  [
+   "travailler",
+   26.16,
+   27.16
+  ],
+  [
+   "Un",
+   27.16,
+   27.27
+  ],
+  [
+   "roi",
+   27.27,
+   27.98
+  ],
+  [
+   "ça",
+   27.98,
+   28.03
+  ],
+  [
+   "ne",
+   28.03,
+   28.16
+  ],
+  [
+   "débouche",
+   28.16,
+   28.49
+  ],
+  [
+   "pas",
+   28.49,
+   28.55
+  ],
+  [
+   "un",
+   28.55,
+   28.67
+  ],
+  [
+   "évier",
+   28.67,
+   29.13
+  ],
+  [
+   "Un",
+   29.13,
+   29.22
+  ],
+  [
+   "roi",
+   29.22,
+   29.93
+  ],
+  [
+   "ça",
+   29.93,
+   29.97
+  ],
+  [
+   "ne",
+   29.97,
+   30.1
+  ],
+  [
+   "livre",
+   30.1,
+   30.26
+  ],
+  [
+   "pas",
+   30.26,
+   30.47
+  ],
+  [
+   "de",
+   30.47,
+   30.64
+  ],
+  [
+   "colis",
+   30.64,
+   31.52
+  ],
+  [
+   "On",
+   31.52,
+   31.58
+  ],
+  [
+   "allait",
+   31.58,
+   31.88
+  ],
+  [
+   "tous",
+   31.88,
+   32.03
+  ],
+  [
+   "mourir",
+   32.03,
+   32.33
+  ],
+  [
+   "de",
+   32.33,
+   32.44
+  ],
+  [
+   "faim",
+   32.44,
+   33.08
+  ],
+  [
+   "très",
+   33.08,
+   33.21
+  ],
+  [
+   "bien",
+   33.21,
+   33.37
+  ],
+  [
+   "habillés",
+   33.37,
+   33.89
+  ],
+  [
+   "Une",
+   33.89,
+   34.0
+  ],
+  [
+   "seule",
+   34.0,
+   34.18
+  ],
+  [
+   "personne",
+   34.18,
+   34.59
+  ],
+  [
+   "n'avait",
+   34.59,
+   34.86
+  ],
+  [
+   "jamais",
+   34.86,
+   35.09
+  ],
+  [
+   "rien",
+   35.09,
+   35.36
+  ],
+  [
+   "acheté",
+   35.36,
+   36.08
+  ],
+  [
+   "Brigitte",
+   36.08,
+   36.97
+  ],
+  [
+   "La",
+   36.97,
+   37.13
+  ],
+  [
+   "caissière",
+   37.13,
+   37.89
+  ],
+  [
+   "Elle",
+   37.89,
+   37.94
+  ],
+  [
+   "nous",
+   37.94,
+   38.07
+  ],
+  [
+   "a",
+   38.07,
+   38.2
+  ],
+  [
+   "regardés",
+   38.2,
+   38.72
+  ],
+  [
+   "Elle",
+   38.72,
+   38.82
+  ],
+  [
+   "a",
+   38.82,
+   38.93
+  ],
+  [
+   "pris",
+   38.93,
+   39.03
+  ],
+  [
+   "son",
+   39.03,
+   39.17
+  ],
+  [
+   "micro",
+   39.17,
+   40.05
+  ],
+  [
+   "Tous",
+   40.05,
+   40.1
+  ],
+  [
+   "les",
+   40.1,
+   40.23
+  ],
+  [
+   "articles",
+   40.23,
+   40.57
+  ],
+  [
+   "sont",
+   40.57,
+   40.74
+  ],
+  [
+   "repris",
+   40.74,
+   41.5
+  ],
+  [
+   "couronnes",
+   41.5,
+   41.81
+  ],
+  [
+   "comprises",
+   41.81,
+   42.36
+  ],
+  [
+   "Le",
+   42.36,
+   42.46
+  ],
+  [
+   "maire",
+   42.46,
+   42.74
+  ],
+  [
+   "a",
+   42.74,
+   42.83
+  ],
+  [
+   "hurlé",
+   42.83,
+   43.57
+  ],
+  [
+   "Mais",
+   43.57,
+   43.65
+  ],
+  [
+   "je",
+   43.65,
+   43.76
+  ],
+  [
+   "suis",
+   43.76,
+   43.92
+  ],
+  [
+   "le",
+   43.92,
+   44.03
+  ],
+  [
+   "roi!",
+   44.03,
+   44.72
+  ],
+  [
+   "Elle",
+   44.72,
+   44.8
+  ],
+  [
+   "a",
+   44.8,
+   44.9
+  ],
+  [
+   "répondu",
+   44.9,
+   45.63
+  ],
+  [
+   "Vous",
+   45.63,
+   45.71
+  ],
+  [
+   "avez",
+   45.71,
+   45.89
+  ],
+  [
+   "le",
+   45.89,
+   45.99
+  ],
+  [
+   "ticket?",
+   45.99,
+   46.48
+  ],
+  [
+   "Il",
+   46.48,
+   46.56
+  ],
+  [
+   "n'avait",
+   46.56,
+   46.78
+  ],
+  [
+   "pas",
+   46.78,
+   46.97
+  ],
+  [
+   "le",
+   46.97,
+   47.06
+  ],
+  [
+   "ticket",
+   47.06,
+   47.78
+  ]
+ ]
+}

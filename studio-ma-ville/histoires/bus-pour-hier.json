@@ -1,0 +1,1386 @@
+{
+ "titre": "Le bus pour hier",
+ "troupe": {
+  "moi2": {
+   "nom": "Moi",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "chaussures": "#e8402a"
+  },
+  "moi3": {
+   "nom": "Moi",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "chaussures": "#e8402a"
+  },
+  "moi4": {
+   "nom": "Moi",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "chaussures": "#e8402a"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, le bus numéro douze t'emmène à hier.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "bus-arrive"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Pas loin. Juste hier. Deux euros le ticket.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "content"
+    }
+   ],
+   "panneau": "HIER 2 €",
+   "objets": [
+    "papier",
+    "abribus"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Les gens le prennent pour des petites choses.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "abribus"
+   ]
+  },
+  {
+   "texte": "Un parapluie oublié. Un four allumé. Un œuf trop cuit.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "plombier",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 2.0
+    }
+   ],
+   "objets": [
+    "abribus"
+   ]
+  },
+  {
+   "texte": "Moi, je ne l'avais jamais pris. Jusqu'à mardi.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": -1.0
+    }
+   ],
+   "objets": [
+    "abribus"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Lundi, mon amie Lina m'avait dit : « Je déménage demain. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Et moi, j'avais répondu : « Ah. D'accord. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "C'est tout. « D'accord. »",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Alors, mardi, j'ai couru jusqu'à l'arrêt.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "J'ai dit au chauffeur : « Un hier, s'il vous plaît. »",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "bus"
+   ]
+  },
+  {
+   "texte": "Le bus a tourné au coin de la rue.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "bus-part"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Et on était lundi.",
+   "lieu": "place",
+   "plan": "avance",
+   "acteurs": [],
+   "temps": "couchant",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Elle était là, sur la place. Avec sa valise.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "valise"
+   ]
+  },
+  {
+   "texte": "J'ai couru. J'ai crié : « Lina ! Reste ! »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Elle m'a regardé bizarrement.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Encore ? »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "« Comment ça, encore ? »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "« C'est la neuvième fois que tu viens me le dire. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "9 FOIS",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Derrière elle, il y avait moi. Huit fois.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content",
+     "x": -3.3
+    },
+    {
+     "qui": "moi2",
+     "fait": "salue",
+     "air": "rire",
+     "x": -1.1
+    },
+    {
+     "qui": "moi3",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 1.1
+    },
+    {
+     "qui": "moi4",
+     "fait": "salue",
+     "air": "content",
+     "x": 3.3
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "On s'est dit bonjour. C'était un peu gênant.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "moi2",
+     "fait": "salue",
+     "air": "inquiet",
+     "x": 2.0
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "J'ai demandé à Lina : « Et à chaque fois, tu réponds quoi ? »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle a souri : « Que je déménage dans la rue d'à côté. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Mais j'aime bien quand tu viens. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content",
+     "x": 2.0
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content",
+     "x": -2.0
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Alors, je suis rentré à mardi. Tout content.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "rire"
+    }
+   ]
+  },
+  {
+   "texte": "Et mercredi, j'ai repris le bus.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "bus-arrive"
+   ],
+   "sons": [
+    "boum"
+   ]
+  }
+ ],
+ "coins": {
+  "rue": 0.1,
+  "place": 0.0
+ },
+ "voix": "voix/bus-pour-hier.mp3",
+ "duree": 59.0,
+ "debuts": [
+  0.0,
+  3.03,
+  5.88,
+  8.11,
+  11.93,
+  15.07,
+  18.5,
+  21.39,
+  22.58,
+  25.48,
+  27.72,
+  29.36,
+  30.46,
+  32.89,
+  36.43,
+  37.44,
+  38.38,
+  39.94,
+  41.4,
+  44.35,
+  46.53,
+  49.72,
+  52.47,
+  53.92,
+  56.46
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.1,
+   0.18
+  ],
+  [
+   "ma",
+   0.18,
+   0.31
+  ],
+  [
+   "ville",
+   0.31,
+   0.96
+  ],
+  [
+   "le",
+   0.96,
+   1.06
+  ],
+  [
+   "bus",
+   1.06,
+   1.28
+  ],
+  [
+   "numéro",
+   1.28,
+   1.48
+  ],
+  [
+   "douze",
+   1.48,
+   2.03
+  ],
+  [
+   "t'emmène",
+   2.03,
+   2.27
+  ],
+  [
+   "à",
+   2.27,
+   2.36
+  ],
+  [
+   "hier",
+   2.36,
+   3.07
+  ],
+  [
+   "Pas",
+   3.07,
+   3.14
+  ],
+  [
+   "loin",
+   3.14,
+   3.86
+  ],
+  [
+   "Juste",
+   3.86,
+   4.18
+  ],
+  [
+   "hier",
+   4.18,
+   4.91
+  ],
+  [
+   "Deux",
+   4.91,
+   5.18
+  ],
+  [
+   "euros",
+   5.18,
+   5.31
+  ],
+  [
+   "le",
+   5.31,
+   5.52
+  ],
+  [
+   "ticket",
+   5.52,
+   5.93
+  ],
+  [
+   "Les",
+   5.93,
+   6.02
+  ],
+  [
+   "gens",
+   6.02,
+   6.15
+  ],
+  [
+   "le",
+   6.15,
+   6.25
+  ],
+  [
+   "prennent",
+   6.25,
+   6.6
+  ],
+  [
+   "pour",
+   6.6,
+   6.66
+  ],
+  [
+   "des",
+   6.66,
+   6.85
+  ],
+  [
+   "petites",
+   6.85,
+   6.99
+  ],
+  [
+   "choses",
+   6.99,
+   8.04
+  ],
+  [
+   "Un",
+   8.16,
+   8.24
+  ],
+  [
+   "parapluie",
+   8.24,
+   8.81
+  ],
+  [
+   "oublié",
+   8.81,
+   9.86
+  ],
+  [
+   "Un",
+   9.9,
+   9.97
+  ],
+  [
+   "four",
+   9.97,
+   10.16
+  ],
+  [
+   "allumé",
+   10.16,
+   11.1
+  ],
+  [
+   "Un",
+   11.1,
+   11.19
+  ],
+  [
+   "œuf",
+   11.19,
+   11.43
+  ],
+  [
+   "trop",
+   11.43,
+   11.55
+  ],
+  [
+   "cuit",
+   11.55,
+   11.98
+  ],
+  [
+   "Moi",
+   11.98,
+   12.69
+  ],
+  [
+   "je",
+   12.69,
+   12.78
+  ],
+  [
+   "ne",
+   12.78,
+   12.86
+  ],
+  [
+   "l'avais",
+   12.86,
+   13.05
+  ],
+  [
+   "jamais",
+   13.05,
+   13.19
+  ],
+  [
+   "pris",
+   13.19,
+   14.04
+  ],
+  [
+   "Jusqu'à",
+   14.04,
+   14.33
+  ],
+  [
+   "mardi",
+   14.33,
+   15.12
+  ],
+  [
+   "Lundi",
+   15.12,
+   16.01
+  ],
+  [
+   "mon",
+   16.01,
+   16.11
+  ],
+  [
+   "amie",
+   16.11,
+   16.36
+  ],
+  [
+   "Lina",
+   16.36,
+   16.6
+  ],
+  [
+   "m'avait",
+   16.6,
+   16.82
+  ],
+  [
+   "dit",
+   16.82,
+   17.62
+  ],
+  [
+   "Je",
+   17.62,
+   17.68
+  ],
+  [
+   "déménage",
+   17.68,
+   18.08
+  ],
+  [
+   "demain",
+   18.08,
+   18.55
+  ],
+  [
+   "Et",
+   18.55,
+   18.64
+  ],
+  [
+   "moi",
+   18.64,
+   19.29
+  ],
+  [
+   "j'avais",
+   19.29,
+   19.44
+  ],
+  [
+   "répondu",
+   19.44,
+   20.22
+  ],
+  [
+   "Ah",
+   20.22,
+   20.7
+  ],
+  [
+   "D'accord",
+   20.7,
+   21.44
+  ],
+  [
+   "C'est",
+   21.44,
+   21.56
+  ],
+  [
+   "tout",
+   21.56,
+   22.15
+  ],
+  [
+   "D'accord",
+   22.15,
+   22.63
+  ],
+  [
+   "Alors",
+   22.63,
+   23.38
+  ],
+  [
+   "mardi",
+   23.38,
+   24.13
+  ],
+  [
+   "j'ai",
+   24.13,
+   24.29
+  ],
+  [
+   "couru",
+   24.29,
+   24.5
+  ],
+  [
+   "jusqu'à",
+   24.5,
+   24.78
+  ],
+  [
+   "l'arrêt",
+   24.78,
+   25.52
+  ],
+  [
+   "J'ai",
+   25.52,
+   25.64
+  ],
+  [
+   "dit",
+   25.64,
+   25.73
+  ],
+  [
+   "au",
+   25.73,
+   25.84
+  ],
+  [
+   "chauffeur",
+   25.84,
+   26.79
+  ],
+  [
+   "Un",
+   26.79,
+   26.88
+  ],
+  [
+   "hier",
+   26.88,
+   27.24
+  ],
+  [
+   "s'il",
+   27.24,
+   27.31
+  ],
+  [
+   "vous",
+   27.31,
+   27.42
+  ],
+  [
+   "plaît",
+   27.42,
+   27.77
+  ],
+  [
+   "Le",
+   27.77,
+   27.86
+  ],
+  [
+   "bus",
+   27.86,
+   28.03
+  ],
+  [
+   "a",
+   28.03,
+   28.21
+  ],
+  [
+   "tourné",
+   28.21,
+   28.42
+  ],
+  [
+   "au",
+   28.42,
+   28.57
+  ],
+  [
+   "coin",
+   28.57,
+   28.65
+  ],
+  [
+   "de",
+   28.65,
+   28.74
+  ],
+  [
+   "la",
+   28.74,
+   28.84
+  ],
+  [
+   "rue",
+   28.84,
+   29.4
+  ],
+  [
+   "Et",
+   29.4,
+   29.47
+  ],
+  [
+   "on",
+   29.47,
+   29.58
+  ],
+  [
+   "était",
+   29.58,
+   29.7
+  ],
+  [
+   "lundi",
+   29.7,
+   30.51
+  ],
+  [
+   "Elle",
+   30.51,
+   30.59
+  ],
+  [
+   "était",
+   30.59,
+   30.73
+  ],
+  [
+   "là",
+   30.73,
+   31.27
+  ],
+  [
+   "sur",
+   31.27,
+   31.37
+  ],
+  [
+   "la",
+   31.37,
+   31.53
+  ],
+  [
+   "place",
+   31.53,
+   32.24
+  ],
+  [
+   "Avec",
+   32.24,
+   32.34
+  ],
+  [
+   "sa",
+   32.34,
+   32.5
+  ],
+  [
+   "valise",
+   32.5,
+   32.93
+  ],
+  [
+   "J'ai",
+   32.93,
+   33.14
+  ],
+  [
+   "couru",
+   33.14,
+   33.74
+  ],
+  [
+   "J'ai",
+   33.74,
+   33.95
+  ],
+  [
+   "crié",
+   33.95,
+   34.64
+  ],
+  [
+   "Lina!",
+   34.64,
+   35.58
+  ],
+  [
+   "Reste!",
+   35.58,
+   36.47
+  ],
+  [
+   "Elle",
+   36.47,
+   36.54
+  ],
+  [
+   "m'a",
+   36.54,
+   36.66
+  ],
+  [
+   "regardé",
+   36.66,
+   36.97
+  ],
+  [
+   "bizarrement",
+   36.97,
+   37.49
+  ],
+  [
+   "Encore?",
+   37.49,
+   38.42
+  ],
+  [
+   "Comment",
+   38.42,
+   38.55
+  ],
+  [
+   "ça",
+   38.55,
+   39.05
+  ],
+  [
+   "encore?",
+   39.05,
+   39.98
+  ],
+  [
+   "C'est",
+   39.98,
+   40.06
+  ],
+  [
+   "la",
+   40.06,
+   40.13
+  ],
+  [
+   "neuvième",
+   40.13,
+   40.43
+  ],
+  [
+   "fois",
+   40.43,
+   40.56
+  ],
+  [
+   "que",
+   40.56,
+   40.69
+  ],
+  [
+   "tu",
+   40.69,
+   40.79
+  ],
+  [
+   "viens",
+   40.79,
+   40.88
+  ],
+  [
+   "me",
+   40.88,
+   40.98
+  ],
+  [
+   "le",
+   40.98,
+   41.06
+  ],
+  [
+   "dire",
+   41.06,
+   41.45
+  ],
+  [
+   "Derrière",
+   41.45,
+   41.76
+  ],
+  [
+   "elle",
+   41.76,
+   42.4
+  ],
+  [
+   "il",
+   42.4,
+   42.49
+  ],
+  [
+   "y",
+   42.49,
+   42.56
+  ],
+  [
+   "avait",
+   42.56,
+   42.67
+  ],
+  [
+   "moi",
+   42.67,
+   43.47
+  ],
+  [
+   "Huit",
+   43.47,
+   43.58
+  ],
+  [
+   "fois",
+   43.58,
+   44.4
+  ],
+  [
+   "On",
+   44.4,
+   44.46
+  ],
+  [
+   "s'est",
+   44.46,
+   44.6
+  ],
+  [
+   "dit",
+   44.6,
+   44.68
+  ],
+  [
+   "bonjour",
+   44.68,
+   45.73
+  ],
+  [
+   "C'était",
+   45.73,
+   45.95
+  ],
+  [
+   "un",
+   45.95,
+   46.02
+  ],
+  [
+   "peu",
+   46.02,
+   46.15
+  ],
+  [
+   "gênant",
+   46.15,
+   46.58
+  ],
+  [
+   "J'ai",
+   46.58,
+   46.7
+  ],
+  [
+   "demandé",
+   46.7,
+   46.96
+  ],
+  [
+   "à",
+   46.96,
+   47.11
+  ],
+  [
+   "Lina",
+   47.11,
+   48.13
+  ],
+  [
+   "Et",
+   48.13,
+   48.17
+  ],
+  [
+   "à",
+   48.17,
+   48.26
+  ],
+  [
+   "chaque",
+   48.26,
+   48.42
+  ],
+  [
+   "fois",
+   48.42,
+   49.16
+  ],
+  [
+   "tu",
+   49.16,
+   49.23
+  ],
+  [
+   "réponds",
+   49.23,
+   49.45
+  ],
+  [
+   "quoi?",
+   49.45,
+   49.77
+  ],
+  [
+   "Elle",
+   49.77,
+   49.87
+  ],
+  [
+   "a",
+   49.87,
+   49.97
+  ],
+  [
+   "souri",
+   49.97,
+   50.92
+  ],
+  [
+   "Que",
+   50.92,
+   50.97
+  ],
+  [
+   "je",
+   50.97,
+   51.08
+  ],
+  [
+   "déménage",
+   51.08,
+   51.57
+  ],
+  [
+   "dans",
+   51.57,
+   51.67
+  ],
+  [
+   "la",
+   51.67,
+   51.79
+  ],
+  [
+   "rue",
+   51.79,
+   51.92
+  ],
+  [
+   "d'à",
+   51.92,
+   52.08
+  ],
+  [
+   "côté",
+   52.08,
+   52.52
+  ],
+  [
+   "Mais",
+   52.52,
+   52.63
+  ],
+  [
+   "j'aime",
+   52.63,
+   52.77
+  ],
+  [
+   "bien",
+   52.77,
+   52.93
+  ],
+  [
+   "quand",
+   52.93,
+   53.1
+  ],
+  [
+   "tu",
+   53.1,
+   53.25
+  ],
+  [
+   "viens",
+   53.25,
+   53.97
+  ],
+  [
+   "Alors",
+   53.97,
+   54.63
+  ],
+  [
+   "je",
+   54.63,
+   54.68
+  ],
+  [
+   "suis",
+   54.68,
+   54.82
+  ],
+  [
+   "rentré",
+   54.82,
+   55.09
+  ],
+  [
+   "à",
+   55.09,
+   55.16
+  ],
+  [
+   "mardi",
+   55.16,
+   56.01
+  ],
+  [
+   "Tout",
+   56.01,
+   56.06
+  ],
+  [
+   "content",
+   56.06,
+   56.51
+  ],
+  [
+   "Et",
+   56.51,
+   56.58
+  ],
+  [
+   "mercredi",
+   56.58,
+   57.47
+  ],
+  [
+   "j'ai",
+   57.47,
+   57.64
+  ],
+  [
+   "repris",
+   57.64,
+   57.94
+  ],
+  [
+   "le",
+   57.94,
+   58.03
+  ],
+  [
+   "bus",
+   58.03,
+   58.71
+  ]
+ ]
+}

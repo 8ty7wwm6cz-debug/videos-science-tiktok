@@ -1,0 +1,31 @@
+# C'est ton anniversaire tous les jours
+!bebe {"nom":"Le petit Léo","peau":"#f0c29b","haut":"#f2c230","bas":"#3a66b0","cheveux":"#8a5a2b","coiffure":"courte","tenue":"salopette"}
+Dans ma ville, c'est ton anniversaire tous les jours. | place, large | foule:saute:rire | g=JOYEUX ANNIVERSAIRE/jaune s=applaudissements
+Sauf que tu prends un an à chaque fois. | rue, moyen | moi:attend:choqué | g=+ 1 AN/rouge s=raté
+Lundi, j'avais vingt-cinq ans. | rue, moyen | moi:danse:content | s=pop
+Dimanche, j'en avais trente et un. | rue, serré | moi:attend:fâché | g=31 ANS/rouge s=boum
+À la fin du mois, j'avais mal au dos. | parc, moyen | moi:tremble:fâché | s=raté
+Le petit Léo est entré à l'école mardi. | ecole, moyen | bebe:saute:content*0.6 | s=pop
+Vendredi, il passait le permis. | rue, large | bebe:salue:clin | o=voiture s=whoosh
+En mars, il était à la retraite. | parc, serré | bebe:attend:blasé | g=RETRAITÉ/jaune s=raté
+Mais pourquoi ? | place, contre-plongée | moi:attend:blasé | s=pop
+Le maire adore le gâteau. | restaurant, moyen, souvenir | maire:attend:content | s=suspense
+Mais il n'y avait droit qu'une fois par an. | restaurant, serré, souvenir | maire:attend:fâché | g=1 FOIS/rouge s=raté
+Alors, il a changé la loi. | bureau, contre-plongée, souvenir | maire:parle:clin@0,3.4 | s=boum
+Depuis, il mange un gâteau par jour. | bureau, moyen | maire:danse:rire@0,3.4 | s=applaudissements
+Ma voisine a trois cent douze ans. | rue, moyen | voisine:salue:content | g=312 ANS/jaune s=suspense
+Il faut les pompiers pour éteindre ses bougies. | rue, large | pompier:court:choqué@2.2,1 ; voisine:attend:content@-1.8,1 | o=camion s=whoosh
+Mais un truc m'a paru bizarre. | place, serré | moi:attend:inquiet | s=suspense
+Le maire, lui, ne vieillit pas. | place, contre-plongée | maire:salue:content | g=BIZARRE/rouge s=suspense
+J'ai fouillé son bureau. | bureau, moyen, nuit | moi:marche:inquiet@0,3.4 | s=suspense
+J'ai trouvé sa carte d'identité. | bureau, serré, nuit | moi:lit:choqué@0,3.4 | p=NÉ IL Y A 4 ANS o=papier s=boum
+Il n'a jamais soufflé une seule bougie. | bureau, contre-plongée, nuit | moi:parle:choqué@0,3.4 | g=JAMAIS/rouge s=boum
+Officiellement, le maire a quatre ans. | estrade, moyen | maire:tremble:choqué | g=4 ANS/rouge s=raté
+Le policier l'a ramené à l'école. | ecole, moyen | maire:attend:inquiet@1 ; policier:pointe:fâché@-1.6 | s=pop
+À midi, il a fait la sieste. | ecole, plongée | maire:couché:dort | s=pouf
+Alors, on a inversé la loi. | estrade, contre-plongée | moi:parle:content | g=– 1 AN/vert s=applaudissements
+Maintenant, on perd un an par jour. | place, large | foule:danse:rire | s=applaudissements
+Ma voisine refait du skate. | parc, moyen | voisine:saute:rire | s=whoosh
+Moi, j'ai de nouveau vingt-cinq ans. | rue, serré | moi:salue:content | s=pop
+Le petit Léo avait un an hier. | parc, moyen | bebe:salue:content*0.45 | g=1 AN/jaune s=suspense
+On le cherche. | parc, large, couchant | | g=LÉO ?/rouge s=boum

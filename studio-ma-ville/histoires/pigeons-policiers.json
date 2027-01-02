@@ -1,0 +1,1565 @@
+{
+ "titre": "Les pigeons policiers",
+ "troupe": {
+  "chef": {
+   "nom": "Moi, pigeon",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "police",
+   "tenue": "livreur",
+   "chaussures": "#e8402a"
+  },
+  "banquier": {
+   "nom": "Le boulanger",
+   "peau": "#e8b48c",
+   "haut": "#ffffff",
+   "bas": "#2b2b33",
+   "cheveux": "#c9782e",
+   "coiffure": "courte",
+   "chapeau": "couronne",
+   "tenue": "simple",
+   "moustache": true
+  },
+  "dodo": {
+   "nom": "Mme Biscotte, en sieste",
+   "peau": "#f2c5a5",
+   "haut": "#b48be8",
+   "bas": "#b48be8",
+   "cheveux": "#e6e0f0",
+   "coiffure": "bigoudis",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, si un pigeon te regarde",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [],
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "pendant trois secondes,",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "3… 2… 1…",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "tu as une amende.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "gros": "AMENDE",
+   "couleur": "rouge",
+   "sons": [
+    "sirène"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Oui. Ils sont dans la police.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "pigeons"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Lui, c'est le commissaire.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "objets": [
+    "pigeon-tete"
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Parce que les caméras coûtaient trop cher.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "lit",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "TROP CHER",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le maire a dit :",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "regarde en haut",
+     "air": "content"
+    }
+   ],
+   "temps": "souvenir"
+  },
+  {
+   "texte": "« Les pigeons voient tout,",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [],
+   "temps": "souvenir",
+   "objets": [
+    "pigeons"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "et ils travaillent pour du pain. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "temps": "souvenir",
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Depuis, les amendes se paient en baguettes.",
+   "lieu": "magasin",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "porte",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "baguette"
+   ],
+   "gros": "EN BAGUETTES",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Marcher trop vite : une baguette.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "court",
+     "air": "choqué",
+     "vers": "droite"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "1 BAGUETTE",
+   "couleur": "jaune",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Chanter faux : deux baguettes.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "2 BAGUETTES",
+   "couleur": "jaune",
+   "sons": [
+    "sirène"
+   ]
+  },
+  {
+   "texte": "Dire « sale bête » : prison.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "PRISON",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Le boulanger est devenu banquier.",
+   "lieu": "restaurant",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "banquier",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "gros": "LA BANQUE",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Moi, un matin, je mange un sandwich.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "baguette"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un pigeon me regarde.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [],
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Une seconde.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "1",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Deux secondes.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "2",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Alors moi, je l'ai regardé aussi.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Trois secondes.",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "gros": "3",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Le règlement ne dit pas qui regarde qui.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin",
+     "x": 0.0,
+     "z": 2.0
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "Il m'a donné sa casquette.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "chef",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Je suis pigeon, maintenant.",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "chef",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "pigeon-tete"
+   ],
+   "gros": "PIGEON",
+   "couleur": "vert",
+   "sons": [
+    "ding"
+   ]
+  },
+  {
+   "texte": "J'ai un bureau sur un toit.",
+   "lieu": "horizon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "chef",
+     "fait": "attend",
+     "air": "content",
+     "vers": "dos"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "pigeon"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mais le maire a reçu quatre mille amendes.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "4 000",
+   "couleur": "rouge",
+   "sons": [
+    "téléphone"
+   ]
+  },
+  {
+   "texte": "Il a mal garé la mairie.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "panneau": "MAL GARÉ",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors, pour surveiller les pigeons,",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "il a embauché des chats.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Le premier jour, plus un pigeon.",
+   "lieu": "place",
+   "plan": "très large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le deuxième jour,",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [],
+   "temps": "couchant",
+   "objets": [
+    "chat"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "les chats ont lu leur contrat.",
+   "lieu": "ecole",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "chat"
+   ],
+   "gros": "LE CONTRAT",
+   "couleur": "blanc",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Dix-huit heures de sieste par jour.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "dodo",
+     "fait": "couché",
+     "air": "dort",
+     "x": 0.0,
+     "z": -1.7
+    }
+   ],
+   "objets": [
+    "chat"
+   ],
+   "gros": "18 H",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Obligatoire.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "OBLIGATOIRE",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Pour tout le monde.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "dort"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et là, personne n'a protesté.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "dodo",
+     "fait": "attend",
+     "air": "clin",
+     "x": 0.0,
+     "z": 3.0
+    }
+   ],
+   "sons": [
+    "ding"
+   ]
+  }
+ ],
+ "voix": "voix/pigeons-policiers.mp3",
+ "duree": 60.11,
+ "debuts": [
+  0,
+  1.98,
+  3.32,
+  4.18,
+  6.35,
+  7.96,
+  9.04,
+  10.73,
+  11.92,
+  13.4,
+  14.59,
+  17.58,
+  20.0,
+  22.52,
+  24.59,
+  26.18,
+  28.4,
+  29.75,
+  30.63,
+  31.67,
+  33.37,
+  34.37,
+  36.83,
+  38.5,
+  40.39,
+  42.33,
+  44.17,
+  46.05,
+  48.3,
+  49.35,
+  51.78,
+  52.89,
+  54.17,
+  55.79,
+  56.69,
+  57.89
+ ],
+ "mots": [
+  [
+   "Dans",
+   0.11,
+   0.27
+  ],
+  [
+   "ma",
+   0.27,
+   0.43
+  ],
+  [
+   "ville",
+   0.43,
+   1.04
+  ],
+  [
+   "si",
+   1.04,
+   1.23
+  ],
+  [
+   "un",
+   1.23,
+   1.3
+  ],
+  [
+   "pigeon",
+   1.3,
+   1.54
+  ],
+  [
+   "te",
+   1.54,
+   1.77
+  ],
+  [
+   "regarde",
+   1.77,
+   2.03
+  ],
+  [
+   "pendant",
+   2.03,
+   2.27
+  ],
+  [
+   "trois",
+   2.27,
+   2.71
+  ],
+  [
+   "secondes",
+   2.71,
+   3.37
+  ],
+  [
+   "tu",
+   3.37,
+   3.49
+  ],
+  [
+   "as",
+   3.49,
+   3.6
+  ],
+  [
+   "une",
+   3.6,
+   3.71
+  ],
+  [
+   "amende",
+   3.71,
+   4.23
+  ],
+  [
+   "Oui",
+   4.23,
+   5.04
+  ],
+  [
+   "Ils",
+   5.04,
+   5.12
+  ],
+  [
+   "sont",
+   5.12,
+   5.31
+  ],
+  [
+   "dans",
+   5.31,
+   5.42
+  ],
+  [
+   "la",
+   5.42,
+   5.58
+  ],
+  [
+   "police",
+   5.58,
+   6.4
+  ],
+  [
+   "Lui",
+   6.4,
+   6.74
+  ],
+  [
+   "c'est",
+   6.74,
+   6.85
+  ],
+  [
+   "le",
+   6.85,
+   6.95
+  ],
+  [
+   "commissaire",
+   6.95,
+   8.01
+  ],
+  [
+   "Mais",
+   8.01,
+   8.09
+  ],
+  [
+   "pourquoi?",
+   8.09,
+   9.09
+  ],
+  [
+   "Parce",
+   9.09,
+   9.2
+  ],
+  [
+   "que",
+   9.2,
+   9.33
+  ],
+  [
+   "les",
+   9.33,
+   9.42
+  ],
+  [
+   "caméras",
+   9.42,
+   9.79
+  ],
+  [
+   "coûtaient",
+   9.79,
+   10.13
+  ],
+  [
+   "trop",
+   10.13,
+   10.29
+  ],
+  [
+   "cher",
+   10.29,
+   10.78
+  ],
+  [
+   "Le",
+   10.78,
+   10.88
+  ],
+  [
+   "maire",
+   10.88,
+   11.09
+  ],
+  [
+   "a",
+   11.09,
+   11.18
+  ],
+  [
+   "dit",
+   11.18,
+   11.97
+  ],
+  [
+   "Les",
+   11.97,
+   12.1
+  ],
+  [
+   "pigeons",
+   12.1,
+   12.42
+  ],
+  [
+   "voient",
+   12.42,
+   12.84
+  ],
+  [
+   "tout",
+   12.84,
+   13.45
+  ],
+  [
+   "et",
+   13.45,
+   13.51
+  ],
+  [
+   "ils",
+   13.51,
+   13.6
+  ],
+  [
+   "travaillent",
+   13.6,
+   14.08
+  ],
+  [
+   "pour",
+   14.08,
+   14.14
+  ],
+  [
+   "du",
+   14.14,
+   14.27
+  ],
+  [
+   "pain",
+   14.27,
+   14.64
+  ],
+  [
+   "Depuis",
+   14.64,
+   15.53
+  ],
+  [
+   "les",
+   15.53,
+   15.65
+  ],
+  [
+   "amendes",
+   15.65,
+   16.08
+  ],
+  [
+   "se",
+   16.08,
+   16.29
+  ],
+  [
+   "paient",
+   16.29,
+   16.42
+  ],
+  [
+   "en",
+   16.42,
+   16.51
+  ],
+  [
+   "baguettes",
+   16.51,
+   17.61
+  ],
+  [
+   "Marcher",
+   17.63,
+   18.0
+  ],
+  [
+   "trop",
+   18.0,
+   18.14
+  ],
+  [
+   "vite",
+   18.14,
+   18.76
+  ],
+  [
+   "une",
+   18.76,
+   18.86
+  ],
+  [
+   "baguette",
+   18.86,
+   19.96
+  ],
+  [
+   "Chanter",
+   20.05,
+   20.43
+  ],
+  [
+   "faux",
+   20.43,
+   21.12
+  ],
+  [
+   "deux",
+   21.12,
+   21.3
+  ],
+  [
+   "baguettes",
+   21.3,
+   22.4
+  ],
+  [
+   "Dire",
+   22.57,
+   22.9
+  ],
+  [
+   "sale",
+   22.9,
+   23.16
+  ],
+  [
+   "bête",
+   23.16,
+   23.79
+  ],
+  [
+   "prison",
+   23.79,
+   24.64
+  ],
+  [
+   "Le",
+   24.64,
+   24.71
+  ],
+  [
+   "boulanger",
+   24.71,
+   25.05
+  ],
+  [
+   "est",
+   25.05,
+   25.19
+  ],
+  [
+   "devenu",
+   25.19,
+   25.45
+  ],
+  [
+   "banquier",
+   25.45,
+   26.23
+  ],
+  [
+   "Moi",
+   26.23,
+   26.76
+  ],
+  [
+   "un",
+   26.76,
+   26.84
+  ],
+  [
+   "matin",
+   26.84,
+   27.49
+  ],
+  [
+   "je",
+   27.49,
+   27.56
+  ],
+  [
+   "mange",
+   27.56,
+   27.71
+  ],
+  [
+   "un",
+   27.71,
+   27.86
+  ],
+  [
+   "sandwich",
+   27.86,
+   28.45
+  ],
+  [
+   "Un",
+   28.45,
+   28.65
+  ],
+  [
+   "pigeon",
+   28.65,
+   28.81
+  ],
+  [
+   "me",
+   28.81,
+   29.0
+  ],
+  [
+   "regarde",
+   29.0,
+   29.8
+  ],
+  [
+   "Une",
+   29.8,
+   29.89
+  ],
+  [
+   "seconde",
+   29.89,
+   30.68
+  ],
+  [
+   "Deux",
+   30.68,
+   30.89
+  ],
+  [
+   "secondes",
+   30.89,
+   31.72
+  ],
+  [
+   "Alors",
+   31.72,
+   31.85
+  ],
+  [
+   "moi",
+   31.85,
+   32.42
+  ],
+  [
+   "je",
+   32.42,
+   32.52
+  ],
+  [
+   "l'ai",
+   32.52,
+   32.65
+  ],
+  [
+   "regardé",
+   32.65,
+   33.02
+  ],
+  [
+   "aussi",
+   33.02,
+   33.42
+  ],
+  [
+   "Trois",
+   33.42,
+   33.7
+  ],
+  [
+   "secondes",
+   33.7,
+   34.42
+  ],
+  [
+   "Le",
+   34.42,
+   34.64
+  ],
+  [
+   "règlement",
+   34.64,
+   35.03
+  ],
+  [
+   "ne",
+   35.03,
+   35.18
+  ],
+  [
+   "dit",
+   35.18,
+   35.33
+  ],
+  [
+   "pas",
+   35.33,
+   35.5
+  ],
+  [
+   "qui",
+   35.5,
+   35.7
+  ],
+  [
+   "regarde",
+   35.7,
+   36.03
+  ],
+  [
+   "qui",
+   36.03,
+   36.88
+  ],
+  [
+   "Il",
+   36.88,
+   36.98
+  ],
+  [
+   "m'a",
+   36.98,
+   37.13
+  ],
+  [
+   "donné",
+   37.13,
+   37.33
+  ],
+  [
+   "sa",
+   37.33,
+   37.51
+  ],
+  [
+   "casquette",
+   37.51,
+   38.55
+  ],
+  [
+   "Je",
+   38.55,
+   38.64
+  ],
+  [
+   "suis",
+   38.64,
+   38.81
+  ],
+  [
+   "pigeon",
+   38.81,
+   39.33
+  ],
+  [
+   "maintenant",
+   39.33,
+   40.43
+  ],
+  [
+   "J'ai",
+   40.44,
+   40.62
+  ],
+  [
+   "un",
+   40.62,
+   40.71
+  ],
+  [
+   "bureau",
+   40.71,
+   40.97
+  ],
+  [
+   "sur",
+   40.97,
+   41.2
+  ],
+  [
+   "un",
+   41.2,
+   41.34
+  ],
+  [
+   "toit",
+   41.34,
+   42.38
+  ],
+  [
+   "Mais",
+   42.38,
+   42.47
+  ],
+  [
+   "le",
+   42.47,
+   42.58
+  ],
+  [
+   "maire",
+   42.58,
+   42.83
+  ],
+  [
+   "a",
+   42.83,
+   42.92
+  ],
+  [
+   "reçu",
+   42.92,
+   43.21
+  ],
+  [
+   "quatre",
+   43.21,
+   43.44
+  ],
+  [
+   "mille",
+   43.44,
+   43.79
+  ],
+  [
+   "amendes",
+   43.79,
+   44.22
+  ],
+  [
+   "Il",
+   44.22,
+   44.35
+  ],
+  [
+   "a",
+   44.35,
+   44.43
+  ],
+  [
+   "mal",
+   44.43,
+   44.63
+  ],
+  [
+   "garé",
+   44.63,
+   44.95
+  ],
+  [
+   "la",
+   44.95,
+   45.06
+  ],
+  [
+   "mairie",
+   45.06,
+   46.1
+  ],
+  [
+   "Alors",
+   46.1,
+   46.94
+  ],
+  [
+   "pour",
+   46.94,
+   47.04
+  ],
+  [
+   "surveiller",
+   47.04,
+   47.43
+  ],
+  [
+   "les",
+   47.43,
+   47.59
+  ],
+  [
+   "pigeons",
+   47.59,
+   48.35
+  ],
+  [
+   "il",
+   48.35,
+   48.41
+  ],
+  [
+   "a",
+   48.41,
+   48.52
+  ],
+  [
+   "embauché",
+   48.52,
+   48.91
+  ],
+  [
+   "des",
+   48.91,
+   49.02
+  ],
+  [
+   "chats",
+   49.02,
+   49.4
+  ],
+  [
+   "Le",
+   49.4,
+   49.56
+  ],
+  [
+   "premier",
+   49.56,
+   49.74
+  ],
+  [
+   "jour",
+   49.74,
+   50.47
+  ],
+  [
+   "plus",
+   50.47,
+   50.61
+  ],
+  [
+   "un",
+   50.61,
+   50.86
+  ],
+  [
+   "pigeon",
+   50.86,
+   51.83
+  ],
+  [
+   "Le",
+   51.83,
+   51.93
+  ],
+  [
+   "deuxième",
+   51.93,
+   52.17
+  ],
+  [
+   "jour",
+   52.17,
+   52.94
+  ],
+  [
+   "les",
+   52.94,
+   53.02
+  ],
+  [
+   "chats",
+   53.02,
+   53.2
+  ],
+  [
+   "ont",
+   53.2,
+   53.37
+  ],
+  [
+   "lu",
+   53.37,
+   53.48
+  ],
+  [
+   "leur",
+   53.48,
+   53.63
+  ],
+  [
+   "contrat",
+   53.63,
+   54.22
+  ],
+  [
+   "Dix-huit",
+   54.22,
+   54.48
+  ],
+  [
+   "heures",
+   54.48,
+   54.6
+  ],
+  [
+   "de",
+   54.6,
+   54.72
+  ],
+  [
+   "sieste",
+   54.72,
+   55.01
+  ],
+  [
+   "par",
+   55.01,
+   55.16
+  ],
+  [
+   "jour",
+   55.16,
+   55.84
+  ],
+  [
+   "Obligatoire",
+   55.84,
+   56.74
+  ],
+  [
+   "Pour",
+   56.74,
+   56.81
+  ],
+  [
+   "tout",
+   56.81,
+   57.03
+  ],
+  [
+   "le",
+   57.03,
+   57.09
+  ],
+  [
+   "monde",
+   57.09,
+   57.94
+  ],
+  [
+   "Et",
+   57.94,
+   58.02
+  ],
+  [
+   "là",
+   58.02,
+   58.58
+  ],
+  [
+   "personne",
+   58.58,
+   58.79
+  ],
+  [
+   "n'a",
+   58.79,
+   59.01
+  ],
+  [
+   "protesté",
+   59.01,
+   59.81
+  ]
+ ]
+}
