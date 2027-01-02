@@ -1,0 +1,28 @@
+# Le maire est un chat
+% place=0 parc=0.1
+!ancien {"nom":"L'ancien maire","peau":"#f6d2b3","haut":"#5a4a7a","bas":"#3a3540","cheveux":"#5a3a22","coiffure":"courte","tenue":"simple"}
+Dans ma ville, le maire est un chat. Et c'est le meilleur qu'on ait eu. | bureau, avance | | o=chatmaire-bureau s=suspense
+Au début, c'était une erreur. | place, large | foule:attend:inquiet | s=raté
+Le jour du vote, il s'est endormi sur les bulletins. | bureau, moyen | | o=chatmaire-dort
+Personne n'a osé le réveiller. Alors, il a gagné. | bureau, moyen | moi:attend:inquiet | s=pop
+Le premier jour, on lui a demandé : « On augmente les impôts ? » | bureau, moyen | policier:parle:inquiet |
+Il a fermé les yeux. | bureau, avance | | o=chatmaire-dort s=suspense
+On a dit : c'est non. | place, moyen | foule:applaudit:content | s=applaudissements
+« On construit une autoroute dans le parc ? » | parc, avance | |
+Il a poussé le dossier de la table. Par terre. | bureau, moyen | | o=chatmaire-bureau s=boum
+Refusé. | bureau, serré | policier:attend:choqué | g=REFUSÉ/rouge
+En un an, la ville n'avait jamais été aussi calme. | parc, survol, couchant | |
+Mais l'ancien maire était furieux. Il a exigé un débat. | place, moyen | ancien:crie:fâché | s=boum
+Toute la ville est venue. | estrade, large | | o=chatmaire-chaise+micro
+L'ancien maire a parlé deux heures. Des chiffres. Des promesses. | estrade, moyen | ancien:parle:fâché | o=micro
+Et puis, ce fut au tour du chat. | estrade, moyen | | o=chatmaire-chaise s=suspense
+Il a regardé la foule. Longtemps. Il n'a rien dit. | estrade, avance | | o=chatmaire-chaise
+Une dame s'est mise à pleurer : « Enfin quelqu'un qui nous écoute ! » | place, serré | voisine:parle:rire |
+Il a été réélu. | place, large | foule:applaudit:rire | s=applaudissements
+Le soir, j'ai vu l'ancien maire, tout seul, sur un banc. | parc, large, couchant | ancien:assis:inquiet@-1.3 | o=banc s=suspense
+Le chat est venu s'installer à côté de lui. | parc, moyen, couchant | ancien:assis:choqué@-1.3 | o=banc+chatmaire-banc
+Il lui a dit : « Tu sais, c'est dur, comme travail. » | parc, serré, couchant | ancien:parle:inquiet |
+Et le chat a posé sa patte sur sa main. | parc, moyen, couchant | ancien:assis:content@-1.3 | o=banc+chatmaire-banc
+Le lendemain, l'ancien maire avait retrouvé un poste à la mairie. | place, moyen | ancien:salue:rire | s=pop
+Un poste très important. | place, serré | ancien:attend:clin | s=suspense
+C'est lui qui ouvre les boîtes. | bureau, large | ancien:attend:content@-2.5 | o=chatmaire-bureau s=boum

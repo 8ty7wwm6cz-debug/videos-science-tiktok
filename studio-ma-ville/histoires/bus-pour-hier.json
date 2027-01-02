@@ -1,0 +1,450 @@
+{
+ "titre": "Le bus pour hier",
+ "troupe": {
+  "moi2": {
+   "nom": "Moi",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "chaussures": "#e8402a"
+  },
+  "moi3": {
+   "nom": "Moi",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "chaussures": "#e8402a"
+  },
+  "moi4": {
+   "nom": "Moi",
+   "peau": "#f0b98d",
+   "haut": "#ffb51f",
+   "bas": "#2f5d9b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "livreur",
+   "chaussures": "#e8402a"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, le bus numéro douze t'emmène à hier.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "bus-arrive"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Pas loin. Juste hier. Deux euros le ticket.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "content"
+    }
+   ],
+   "panneau": "HIER 2 €",
+   "objets": [
+    "papier",
+    "abribus"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Les gens le prennent pour des petites choses.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "abribus"
+   ]
+  },
+  {
+   "texte": "Un parapluie oublié. Un four allumé. Un œuf trop cuit.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "plombier",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 2.0
+    }
+   ],
+   "objets": [
+    "abribus"
+   ]
+  },
+  {
+   "texte": "Moi, je ne l'avais jamais pris. Jusqu'à mardi.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": -1.0
+    }
+   ],
+   "objets": [
+    "abribus"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Lundi, mon amie Lina m'avait dit : « Je déménage demain. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Et moi, j'avais répondu : « Ah. D'accord. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "C'est tout. « D'accord. »",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Alors, mardi, j'ai couru jusqu'à l'arrêt.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "court",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "J'ai dit au chauffeur : « Un hier, s'il vous plaît. »",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "bus"
+   ]
+  },
+  {
+   "texte": "Le bus a tourné au coin de la rue.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "bus-part"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Et on était lundi.",
+   "lieu": "place",
+   "plan": "avance",
+   "acteurs": [],
+   "temps": "couchant",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Elle était là, sur la place. Avec sa valise.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "valise"
+   ]
+  },
+  {
+   "texte": "J'ai couru. J'ai crié : « Lina ! Reste ! »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Elle m'a regardé bizarrement.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Encore ? »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "« Comment ça, encore ? »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "« C'est la neuvième fois que tu viens me le dire. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "9 FOIS",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "Derrière elle, il y avait moi. Huit fois.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content",
+     "x": -3.3
+    },
+    {
+     "qui": "moi2",
+     "fait": "salue",
+     "air": "rire",
+     "x": -1.1
+    },
+    {
+     "qui": "moi3",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 1.1
+    },
+    {
+     "qui": "moi4",
+     "fait": "salue",
+     "air": "content",
+     "x": 3.3
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "On s'est dit bonjour. C'était un peu gênant.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "moi2",
+     "fait": "salue",
+     "air": "inquiet",
+     "x": 2.0
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "J'ai demandé à Lina : « Et à chaque fois, tu réponds quoi ? »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle a souri : « Que je déménage dans la rue d'à côté. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Mais j'aime bien quand tu viens. »",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content",
+     "x": 2.0
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content",
+     "x": -2.0
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Alors, je suis rentré à mardi. Tout content.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "rire"
+    }
+   ]
+  },
+  {
+   "texte": "Et mercredi, j'ai repris le bus.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "bus-arrive"
+   ],
+   "sons": [
+    "boum"
+   ]
+  }
+ ],
+ "coins": {
+  "rue": 0.1,
+  "place": 0.0
+ }
+}

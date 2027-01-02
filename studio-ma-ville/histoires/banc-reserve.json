@@ -1,0 +1,419 @@
+{
+ "titre": "Le banc réservé",
+ "troupe": {
+  "dame": {
+   "nom": "La dame",
+   "peau": "#d9a273",
+   "haut": "#c9502f",
+   "bas": "#33415e",
+   "cheveux": "#d8d4cc",
+   "coiffure": "chignon",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, il y a un banc où personne n'a le droit de s'asseoir.",
+   "lieu": "parc",
+   "plan": "avance",
+   "acteurs": [],
+   "objets": [
+    "banc"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il est dans le parc. En plein soleil. Toujours vide.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "banc"
+   ]
+  },
+  {
+   "texte": "Dessus, il y a un petit mot : « Réservé. »",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [],
+   "panneau": "RÉSERVÉ",
+   "objets": [
+    "banc",
+    "papier-banc"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Réservé à qui ? Personne ne sait.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "banc"
+   ]
+  },
+  {
+   "texte": "Pourtant, tous les matins, une dame vient le nettoyer.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "dame",
+     "fait": "salue",
+     "air": "content",
+     "x": -2.4
+    }
+   ],
+   "objets": [
+    "banc"
+   ]
+  },
+  {
+   "texte": "Et tous les soirs, un policier vient le surveiller.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "blasé",
+     "x": -3.2
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "banc"
+   ]
+  },
+  {
+   "texte": "À Noël, le maire lui souhaite même de bonnes fêtes.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content",
+     "x": -2.2
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "banc"
+   ]
+  },
+  {
+   "texte": "Ça dure depuis quarante ans.",
+   "lieu": "parc",
+   "plan": "avance",
+   "acteurs": [],
+   "temps": "couchant",
+   "objets": [
+    "banc"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et puis, un soir, je rentrais du travail. J'avais mal aux pieds.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "blasé"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "J'ai regardé à gauche. J'ai regardé à droite.",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc"
+   ]
+  },
+  {
+   "texte": "Et je me suis assis.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "assis",
+     "air": "content"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Toute la ville s'est arrêtée.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "La dame s'est mise à pleurer.",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "dame",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Le policier a couru vers moi.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "court",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "J'ai dit : « Pardon ! Je me lève ! »",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "assis",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc"
+   ]
+  },
+  {
+   "texte": "Il a crié : « Surtout pas ! »",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "crie",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Le maire est arrivé, tout tremblant, avec une vieille lettre.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "porte",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "panneau": "40 ANS",
+   "objets": [
+    "papier"
+   ]
+  },
+  {
+   "texte": "Il a lu : « Ce banc est réservé…",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "à la première personne qui osera s'asseoir. »",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "assis",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Quarante ans qu'ils m'attendaient.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le maire m'a serré dans ses bras. La dame m'a embrassé.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "rire",
+     "x": -2.0
+    },
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content",
+     "x": 2.0
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Et puis, elle m'a demandé : « Et maintenant, on fait quoi, nous ? »",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "dame",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Je n'ai pas su répondre.",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Alors, le lendemain matin, je suis revenu très tôt.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "clin"
+    }
+   ]
+  },
+  {
+   "texte": "Et j'ai posé un petit mot sur le banc d'à côté.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "clin"
+    }
+   ],
+   "panneau": "RÉSERVÉ",
+   "objets": [
+    "papier"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "« Réservé. »",
+   "lieu": "parc",
+   "plan": "avance",
+   "acteurs": [],
+   "panneau": "RÉSERVÉ",
+   "objets": [
+    "banc",
+    "papier-banc"
+   ],
+   "sons": [
+    "boum"
+   ]
+  }
+ ],
+ "coins": {
+  "parc": 0.1
+ }
+}

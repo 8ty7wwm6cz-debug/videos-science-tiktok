@@ -11,6 +11,10 @@ REF = {'malice': "Bon, écoute bien, parce que c'est complètement idiot. Chez m
        'pote': "Tu savais que ton cerveau ne s'arrête jamais ? Même quand tu dors, il bosse ! Il trie tes souvenirs, il range ta journée... et parfois, il invente des histoires complètement folles. Alors, comment il fait ? Attends, tu vas voir, c'est vraiment dingue.",
        'narrateur': "Au centre de notre galaxie, il existe un endroit où le temps lui-même ralentit. Et pourtant... personne n'en est jamais revenu."}
 dire = lambda *a: print(f'{time.time() - T0:.0f} s', *a, flush=True)
+def lettres(t):  # « 8000 » entendu = « huit mille » écrit
+    try: from num2words import num2words
+    except ImportError: return t
+    return re.sub(r'\d+', lambda m: nu(num2words(int(m[0]), lang='fr')), t)
 def nu(m): return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', m.lower().replace('œ', 'oe').replace('æ', 'ae')).encode('ascii', 'ignore').decode())
 lettre = lambda s: re.search(r'[^\W_]', s)
 def couper(t): return [x.strip() for x in re.findall(r'[^.!?…]+[.!?…]*[\s"»)]*', t) if lettre(x)] or [t]
@@ -68,7 +72,7 @@ for n, s in enumerate(A):
         if essai == 2 and not PSUR: PSUR = M.create_voice_clone_prompt(ref_audio=REFSON, x_vector_only_mode=True)  # secours : timbre seul
         tg = time.time(); torch.manual_seed(7 + 101 * essai); w, r = M.generate_voice_clone(text=s['texte'], language='French', voice_clone_prompt=PSUR if essai > 1 else P, non_streaming_mode=False, max_new_tokens=int(12.5 * (3 + len(s['texte']) / 9)))
         y = np.asarray(w[0], 'float32'); y, _ = librosa.effects.trim(y, top_db=38, frame_length=1024, hop_length=256); tv = time.time(); entendu, m = ecouter(y, r, s['texte'])
-        note = difflib.SequenceMatcher(None, ''.join(nu(x) for x in s['texte'].split()), ''.join(entendu), autojunk=False).ratio(); chiffres = any(c.isdigit() for c in ''.join(entendu)); debit = len(s['texte'].split()) / (len(y) / r)
+        note = difflib.SequenceMatcher(None, ''.join(nu(x) for x in s['texte'].split()), lettres(''.join(entendu)), autojunk=False).ratio(); chiffres = any(c.isdigit() for c in ''.join(entendu)); debit = len(s['texte'].split()) / (len(y) / r)
         if not 1.3 < debit < 4.6: note -= .2
         dire(f"  {s['id']} essai {essai + 1} : {len(y) / r:.1f} s de voix, calcul {tv - tg:.0f} s, écoute {time.time() - tv:.0f} s, fidélité {note:.2f}")
         if not mieux or note > mieux[0]: mieux = (note, y, r, m, entendu)

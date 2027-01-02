@@ -1,0 +1,393 @@
+{
+ "titre": "Le distributeur qui demande si ça va",
+ "troupe": {
+  "monsieur": {
+   "nom": "Le monsieur",
+   "peau": "#8d5a3c",
+   "haut": "#4b7f5a",
+   "bas": "#33415e",
+   "cheveux": "#1d1512",
+   "coiffure": "courte",
+   "tenue": "simple"
+  },
+  "petite": {
+   "nom": "La petite dame",
+   "peau": "#f0c8a8",
+   "haut": "#8a6fc0",
+   "bas": "#4a4a5a",
+   "cheveux": "#e6e2da",
+   "coiffure": "chignon",
+   "tenue": "robe"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, il y a un distributeur de billets qui te demande si ça va.",
+   "lieu": "rue",
+   "plan": "avance",
+   "acteurs": [],
+   "panneau": "ÇA VA ?",
+   "objets": [
+    "distributeur"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Moi, je voulais juste vingt euros.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé",
+     "x": -1.0
+    }
+   ],
+   "panneau": "BONJOUR",
+   "objets": [
+    "distributeur"
+   ]
+  },
+  {
+   "texte": "J'ai mis ma carte. L'écran a écrit : « Bonjour. Ça va ? »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [],
+   "panneau": "ÇA VA ?",
+   "objets": [
+    "distributeur"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "J'ai tapé : « Oui. »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé",
+     "x": -1.0
+    }
+   ],
+   "panneau": "ÇA VA ?",
+   "objets": [
+    "distributeur"
+   ]
+  },
+  {
+   "texte": "Il a réfléchi. Puis il a écrit : « Menteur. »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [],
+   "panneau": "MENTEUR",
+   "objets": [
+    "distributeur"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Et il a gardé ma carte.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Un monsieur m'a dit : « Il veut la vérité. Sinon, il ne donne rien. »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "monsieur",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ]
+  },
+  {
+   "texte": "Alors, j'ai dit, tout bas :",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": -1.0
+    }
+   ],
+   "objets": [
+    "distributeur"
+   ]
+  },
+  {
+   "texte": "« Je suis fatigué. Et ma mère me manque. »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Vingt euros sont sortis. Avec un mouchoir.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [],
+   "panneau": "COURAGE",
+   "objets": [
+    "distributeur"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le lendemain, je suis revenu. Sans avoir besoin d'argent.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "content"
+    }
+   ]
+  },
+  {
+   "texte": "Il y avait la queue jusqu'à la mairie.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ]
+  },
+  {
+   "texte": "Le policier lui a parlé de son chien. Le docteur, de ses cauchemars.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 2.0
+    }
+   ]
+  },
+  {
+   "texte": "Le maire est resté deux heures.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "inquiet",
+     "x": -1.0
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "distributeur"
+   ]
+  },
+  {
+   "texte": "Et puis, une nuit, la machine était ouverte.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [],
+   "temps": "nuit",
+   "objets": [
+    "ouvert"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Dedans, il y avait une chaise, une lampe, et une petite dame.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "petite",
+     "fait": "assis",
+     "air": "content",
+     "x": 0.0,
+     "z": -2.6
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "ouvert",
+    "chaise"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Elle m'a dit : « La vraie machine est en panne depuis neuf ans. »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "petite",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "« Et vous êtes là depuis neuf ans ? »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "« Ben oui. Les gens avaient l'air tristes. »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "petite",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "Alors, je lui ai demandé :",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Et vous, ça va ? »",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "En neuf ans, personne ne lui avait demandé.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "petite",
+     "fait": "assis",
+     "air": "choqué",
+     "x": 0.0,
+     "z": -2.6
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "ouvert",
+    "chaise"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle a parlé jusqu'au matin.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content",
+     "x": -2.0
+    },
+    {
+     "qui": "petite",
+     "fait": "parle",
+     "air": "content",
+     "x": 2.0
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Et à la fin, c'est moi qui lui ai donné vingt euros. Avec un mouchoir.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "petite",
+     "fait": "attend",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "boum"
+   ]
+  }
+ ],
+ "coins": {
+  "rue": 0.1
+ }
+}

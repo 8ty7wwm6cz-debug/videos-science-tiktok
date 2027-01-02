@@ -43,7 +43,15 @@
   "vie",
   "arche",
   "feu",
-  "camionnette"
+  "camionnette",
+  "banc",
+  "maison",
+  "trou",
+  "distributeur",
+  "ouvert",
+  "abribus",
+  "bus",
+  "chatmaire"
  ],
  "gestes": [
   "attend",

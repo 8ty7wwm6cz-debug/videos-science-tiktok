@@ -1,0 +1,388 @@
+{
+ "titre": "La maison à un euro",
+ "troupe": {
+  "vendeur": {
+   "nom": "Le vendeur",
+   "peau": "#e8b48c",
+   "haut": "#2c3e66",
+   "bas": "#23252b",
+   "cheveux": "#3a2418",
+   "coiffure": "courte",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, il y a une maison à vendre un euro. Et personne n'en veut.",
+   "lieu": "parc",
+   "plan": "survol",
+   "acteurs": [],
+   "panneau": "À VENDRE 1 €",
+   "objets": [
+    "maison"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Deux étages. Un jardin. Des fleurs aux fenêtres. Un euro.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "maison"
+   ]
+  },
+  {
+   "texte": "J'ai demandé au vendeur : « Elle est hantée ? »",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "vendeur",
+     "fait": "attend",
+     "air": "content",
+     "x": 2.0
+    }
+   ],
+   "objets": [
+    "maison"
+   ]
+  },
+  {
+   "texte": "« Non. » « Elle s'écroule ? » « Non plus. »",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "vendeur",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "maison"
+   ]
+  },
+  {
+   "texte": "« Alors, c'est quoi, le problème ? »",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "maison"
+   ]
+  },
+  {
+   "texte": "Il a regardé ses chaussures.",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "vendeur",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "maison"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Il y a un trou dans le salon. »",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "trou"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Un trou. Pour un euro. J'ai signé tout de suite.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "rire"
+    }
+   ],
+   "panneau": "ACHETÉ",
+   "objets": [
+    "papier",
+    "maison"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "La première nuit, j'ai entendu une voix.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": -2.6
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "trou"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle venait du trou.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [],
+   "temps": "nuit",
+   "objets": [
+    "trou"
+   ]
+  },
+  {
+   "texte": "Elle a dit : « Vous pouvez baisser la télé ? »",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "J'ai baissé la télé. Le trou a dit : « Merci. »",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": -2.6
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "trou"
+   ]
+  },
+  {
+   "texte": "Il était poli. Alors, le matin, j'ai jeté un croissant.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content",
+     "x": -2.6
+    }
+   ],
+   "objets": [
+    "trou"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Une minute plus tard, un café est remonté. Encore chaud.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué",
+     "x": -2.6
+    }
+   ],
+   "objets": [
+    "trou"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et on est devenus amis. Il me racontait ses journées.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "assis",
+     "air": "rire",
+     "x": -2.6
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "trou",
+    "chaise"
+   ]
+  },
+  {
+   "texte": "Moi, je lui lisais le journal.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "content",
+     "x": -2.6
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "trou"
+   ]
+  },
+  {
+   "texte": "Un soir, j'ai osé lui demander :",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "« Ça ne vous dérange pas, de vivre au fond d'un trou ? »",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": -2.6
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "trou"
+   ]
+  },
+  {
+   "texte": "Il y a eu un long silence.",
+   "lieu": "salon",
+   "plan": "large",
+   "acteurs": [],
+   "temps": "nuit",
+   "objets": [
+    "trou"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Puis il m'a répondu : « Au fond ? Mais… c'est vous, qui êtes au fond. »",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "J'ai levé la tête.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit"
+  },
+  {
+   "texte": "Au plafond, il y avait un trou.",
+   "lieu": "salon",
+   "plan": "ciel",
+   "acteurs": [],
+   "temps": "nuit",
+   "objets": [
+    "trou-plafond"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Et quelqu'un venait de me jeter un croissant.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "croissant"
+   ],
+   "sons": [
+    "pop"
+   ]
+  }
+ ],
+ "coins": {
+  "parc": 0.1
+ }
+}

@@ -1,0 +1,29 @@
+# Le banc réservé
+% parc=0.1
+!dame {"nom":"La dame","peau":"#d9a273","haut":"#c9502f","bas":"#33415e","cheveux":"#d8d4cc","coiffure":"chignon","tenue":"simple"}
+Dans ma ville, il y a un banc où personne n'a le droit de s'asseoir. | parc, avance | | o=banc s=suspense
+Il est dans le parc. En plein soleil. Toujours vide. | parc, large | | o=banc
+Dessus, il y a un petit mot : « Réservé. » | parc, moyen | | p=RÉSERVÉ o=banc+papier-banc s=pop
+Réservé à qui ? Personne ne sait. | parc, moyen | moi:attend:inquiet | o=banc
+Pourtant, tous les matins, une dame vient le nettoyer. | parc, moyen | dame:salue:content@-2.4 | o=banc
+Et tous les soirs, un policier vient le surveiller. | parc, large, nuit | policier:attend:blasé@-3.2 | o=banc
+À Noël, le maire lui souhaite même de bonnes fêtes. | parc, moyen, nuit | maire:salue:content@-2.2 | o=banc
+Ça dure depuis quarante ans. | parc, avance, couchant | | o=banc s=suspense
+Et puis, un soir, je rentrais du travail. J'avais mal aux pieds. | parc, large, couchant | moi:marche:blasé |
+J'ai regardé à gauche. J'ai regardé à droite. | parc, serré, couchant | moi:attend:inquiet | o=banc
+Et je me suis assis. | parc, large, couchant | moi:assis:content | o=banc s=boum
+Toute la ville s'est arrêtée. | parc, large, couchant | foule:attend:choqué | s=suspense
+La dame s'est mise à pleurer. | parc, serré, couchant | dame:tremble:choqué |
+Le policier a couru vers moi. | parc, moyen, couchant | policier:court:choqué | s=whoosh
+J'ai dit : « Pardon ! Je me lève ! » | parc, moyen, couchant | moi:assis:choqué | o=banc
+Il a crié : « Surtout pas ! » | parc, serré, couchant | policier:crie:choqué | s=boum
+Le maire est arrivé, tout tremblant, avec une vieille lettre. | parc, moyen, couchant | maire:porte:inquiet | p=40 ANS o=papier
+Il a lu : « Ce banc est réservé… | parc, serré, couchant | maire:parle:inquiet | s=suspense
+à la première personne qui osera s'asseoir. » | parc, moyen, couchant | moi:assis:choqué | o=banc s=boum
+Quarante ans qu'ils m'attendaient. | parc, large, couchant | foule:applaudit:rire | s=applaudissements
+Le maire m'a serré dans ses bras. La dame m'a embrassé. | parc, moyen, couchant | maire:salue:rire@-2 ; moi:attend:content@2 |
+Et puis, elle m'a demandé : « Et maintenant, on fait quoi, nous ? » | parc, serré, couchant | dame:parle:inquiet | s=suspense
+Je n'ai pas su répondre. | parc, serré, couchant | moi:attend:inquiet |
+Alors, le lendemain matin, je suis revenu très tôt. | parc, large | moi:marche:clin |
+Et j'ai posé un petit mot sur le banc d'à côté. | parc, moyen | moi:porte:clin | p=RÉSERVÉ o=papier s=pop
+« Réservé. » | parc, avance | | p=RÉSERVÉ o=banc+papier-banc s=boum

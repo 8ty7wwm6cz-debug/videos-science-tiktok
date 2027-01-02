@@ -3,13 +3,14 @@ Une ligne par plan : texte | lieu, plan, temps | qui:geste:air@x,z*taille^hauteu
 Première ligne : # Titre. Habitants en plus : !cle {"nom": ...}."""
 import sys, json, re, os
 V = json.load(open(os.path.join(os.path.dirname(__file__), 'valeurs.json')))
-troupe, scenes, titre, err = {}, [], '', []
+troupe, scenes, titre, err, coins = {}, [], '', [], {}
 def ok(v, k, n):
     if v not in V[k]: err.append(f'ligne {n} : « {v} » inconnu dans {k}')
     return v
 for n, l in enumerate(open(sys.argv[1], encoding='utf8'), 1):
     l = l.strip()
     if not l: continue
+    if l[0] == '%': coins.update((a.rsplit('=', 1)[0].replace('_', ' '), float(a.rsplit('=', 1)[1])) for a in l[1:].split()); continue  # % rue=0.2 : toujours le même coin
     if l[0] == '#': titre = l[1:].strip(); continue
     if l[0] == '!': k, j = l[1:].split(' ', 1); troupe[k] = json.loads(j); continue
     c = [x.strip() for x in l.split('|')] + ['', '', '']
@@ -34,6 +35,7 @@ for n, l in enumerate(open(sys.argv[1], encoding='utf8'), 1):
 if err: sys.exit('\n'.join(err))
 nb = sum(len(re.findall(r"[\w’']+", s['texte'])) for s in scenes)
 out = sys.argv[1].replace('.txt', '.json'); h = dict(titre=titre, troupe=troupe, scenes=scenes)
+if coins: h['coins'] = coins
 if os.path.exists(out):  # mêmes phrases : la voix déjà calée est gardée, seule l'image change
     v = json.load(open(out))
     if [x['texte'] for x in v['scenes']] == [x['texte'] for x in scenes]: h.update({k: v[k] for k in ('voix', 'duree', 'debuts', 'mots') if k in v})

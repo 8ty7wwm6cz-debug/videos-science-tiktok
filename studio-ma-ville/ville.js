@@ -292,5 +292,5 @@ function eclaire(g, nom) {
   if (!donnees || g.userData.eclaire) return; g.userData.eclaire = true; const e = donnees.j[nom]; if (!e) return; let o = e.debut, k = 0;
   for (const m of g.children) { if (!m.isMesh) continue; const n = e.n[k++]; if (n === undefined) return; if (m.geometry.attributes.position.count === n) { m.geometry.setAttribute('cuit', new THREE.BufferAttribute(new Uint8Array(donnees.b, o, n * 4), 4, true)); m.geometry.setAttribute('cuitL', new THREE.BufferAttribute(new Uint8Array(donnees.b, o + n * 4, n), 1, true)); } else console.warn('lumière ignorée', nom, k); o += n * 5; }
 }
-return { LUM, pret, eclaire, fusionne, ville, cadre, LIEUX, DEHORS, REPERES, ciel, dome, nuit: { vitre, lampe, interne }, voiture: (c) => fusionne(voiture(c), 1e6), lit, chaise, arbre };
+return { LUM, pret, eclaire, fusionne, ville, cadre, LIEUX, DEHORS, REPERES, ciel, dome, nuit: { vitre, lampe, interne }, voiture: (c) => fusionne(voiture(c), 1e6), lit, chaise, arbre, banc, T };
 };

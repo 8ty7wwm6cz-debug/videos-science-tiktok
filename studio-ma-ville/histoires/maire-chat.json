@@ -1,0 +1,355 @@
+{
+ "titre": "Le maire est un chat",
+ "troupe": {
+  "ancien": {
+   "nom": "L'ancien maire",
+   "peau": "#f6d2b3",
+   "haut": "#5a4a7a",
+   "bas": "#3a3540",
+   "cheveux": "#5a3a22",
+   "coiffure": "courte",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, le maire est un chat. Et c'est le meilleur qu'on ait eu.",
+   "lieu": "bureau",
+   "plan": "avance",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-bureau"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Au début, c'était une erreur.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le jour du vote, il s'est endormi sur les bulletins.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-dort"
+   ]
+  },
+  {
+   "texte": "Personne n'a osé le réveiller. Alors, il a gagné.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le premier jour, on lui a demandé : « On augmente les impôts ? »",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ]
+  },
+  {
+   "texte": "Il a fermé les yeux.",
+   "lieu": "bureau",
+   "plan": "avance",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-dort"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "On a dit : c'est non.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "« On construit une autoroute dans le parc ? »",
+   "lieu": "parc",
+   "plan": "avance",
+   "acteurs": []
+  },
+  {
+   "texte": "Il a poussé le dossier de la table. Par terre.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-bureau"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Refusé.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "REFUSÉ",
+   "couleur": "rouge"
+  },
+  {
+   "texte": "En un an, la ville n'avait jamais été aussi calme.",
+   "lieu": "parc",
+   "plan": "survol",
+   "acteurs": [],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Mais l'ancien maire était furieux. Il a exigé un débat.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Toute la ville est venue.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-chaise",
+    "micro"
+   ]
+  },
+  {
+   "texte": "L'ancien maire a parlé deux heures. Des chiffres. Des promesses.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "parle",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "micro"
+   ]
+  },
+  {
+   "texte": "Et puis, ce fut au tour du chat.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-chaise"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a regardé la foule. Longtemps. Il n'a rien dit.",
+   "lieu": "estrade",
+   "plan": "avance",
+   "acteurs": [],
+   "objets": [
+    "chatmaire-chaise"
+   ]
+  },
+  {
+   "texte": "Une dame s'est mise à pleurer : « Enfin quelqu'un qui nous écoute ! »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "rire"
+    }
+   ]
+  },
+  {
+   "texte": "Il a été réélu.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le soir, j'ai vu l'ancien maire, tout seul, sur un banc.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "assis",
+     "air": "inquiet",
+     "x": -1.3
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le chat est venu s'installer à côté de lui.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "assis",
+     "air": "choqué",
+     "x": -1.3
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc",
+    "chatmaire-banc"
+   ]
+  },
+  {
+   "texte": "Il lui a dit : « Tu sais, c'est dur, comme travail. »",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant"
+  },
+  {
+   "texte": "Et le chat a posé sa patte sur sa main.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "assis",
+     "air": "content",
+     "x": -1.3
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "banc",
+    "chatmaire-banc"
+   ]
+  },
+  {
+   "texte": "Le lendemain, l'ancien maire avait retrouvé un poste à la mairie.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un poste très important.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "C'est lui qui ouvre les boîtes.",
+   "lieu": "bureau",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "ancien",
+     "fait": "attend",
+     "air": "content",
+     "x": -2.5
+    }
+   ],
+   "objets": [
+    "chatmaire-bureau"
+   ],
+   "sons": [
+    "boum"
+   ]
+  }
+ ],
+ "coins": {
+  "place": 0.0,
+  "parc": 0.1
+ }
+}

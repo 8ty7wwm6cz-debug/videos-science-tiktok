@@ -1,7 +1,7 @@
 # Cinq vidéos « Dans ma ville » par jour, jusqu'au 30 janvier 2027
 
 Demandes du propriétaire (30 décembre 2026) : 5 nouvelles vidéos par jour, bien espacées, du 1er janvier au 30 janvier 2027 (date de fin décidée le 31 décembre, elle remplace « toute l'année »), préparées à l'avance, sur le TikTok relié à Zernio (nael.setiey, compte 6b341ce215cb529162dd3805), environ 1 minute et jamais plus, 60 images par seconde.
-Règles déjà données pour ses vidéos : voix 1 « Malice » (gratuite), **pas de bruit « ding-dong »** (retiré du moteur le 2 janvier à sa demande : « le petit bruit comme dans un ascenseur » ; éviter aussi `téléphone` et `sirène`, qui font « tut tut »), **aucune musique** (décision du propriétaire, 30 décembre au soir : ne plus en proposer, sauf s'il le demande), « Contenu généré par IA. » avant les hashtags, ne rien acheter, ne rien supprimer sans son accord.
+**Voix : le 2 janvier, le propriétaire a dit qu'il ne trouve plus la voix « Malice » top. De nouvelles voix gratuites lui sont proposées ; utiliser celle qu'il choisit (voir `outils/voix.py`).** Règles déjà données pour ses vidéos : voix 1 « Malice » (gratuite), **pas de bruit « ding-dong »** (retiré du moteur le 2 janvier à sa demande : « le petit bruit comme dans un ascenseur » ; éviter aussi `téléphone` et `sirène`, qui font « tut tut »), **aucune musique** (décision du propriétaire, 30 décembre au soir : ne plus en proposer, sauf s'il le demande), « Contenu généré par IA. » avant les hashtags, ne rien acheter, ne rien supprimer sans son accord.
 
 Style demandé le 30 décembre (exemple : la ville où le plus grand front est le plus riche) : une règle très visible à l'image et poussée trop loin, le maire est la vedette (il a toujours le plus gros, le plus haut, le pire), il se vexe, son secret ridicule est découvert, retournement, puis une nouvelle règle encore plus bête et une question au spectateur. S'en inspirer sans recopier l'histoire ni les phrases, et sans reprendre la musique d'un autre créateur.
 
@@ -56,6 +56,11 @@ Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seu
 - ne-regarde-pas-en-haut : interdit de lever la tête ; le slip à pois du maire, puis le pantalon
 - seul-inconnu : tout le monde est célèbre sauf moi ; il n'y a plus de public
 - le-feu-rouge : un feu rouge jamais passé au vert ; on y vit, personne n'ose partir ; le colis était pour la voiture de devant
+- banc-reserve : un banc « réservé » vide depuis 40 ans ; il l'était au premier qui oserait s'asseoir
+- maison-un-euro : un trou dans le salon avec un voisin poli au fond ; c'est moi qui suis au fond
+- distributeur : il demande si ça va et veut la vérité ; une petite dame vit dedans
+- bus-pour-hier : un bus ramène à hier ; neuvième fois que je demande à Lina de rester
+- maire-chat : le maire est un chat ; l'ancien maire ouvre les boîtes
 - à éviter aussi : une limite de taille (sujet de la vidéo donnée en exemple)
 
 Contrôle d'une vidéo finie : `bash outils/controle.sh videos/<nom>.mp4 planche.jpg`. Temps à prévoir : environ 25 minutes par vidéo.

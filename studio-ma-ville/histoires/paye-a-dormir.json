@@ -132,6 +132,7 @@
      "air": "inquiet"
     }
    ],
+   "panneau": "PUNIE",
    "objets": [
     "papier"
    ],
@@ -339,6 +340,7 @@
     }
    ],
    "temps": "nuit",
+   "panneau": "FACTURE",
    "objets": [
     "papier"
    ],
@@ -552,6 +554,7 @@
      "air": "choqué"
     }
    ],
+   "panneau": "FACTURE",
    "objets": [
     "papier"
    ],
