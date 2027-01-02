@@ -1,0 +1,1701 @@
+{
+ "accroche": "",
+ "bruitages": true,
+ "categorie": "Mystères scientifiques",
+ "cloud": {
+  "ancien": "d80287f890b78b3412eed538a47fc496",
+  "demandeLe": 1798534342965,
+  "etape": "export",
+  "etat": "termine",
+  "majLe": 1798585120126,
+  "mode": "creer",
+  "note": ""
+ },
+ "codec": "avc",
+ "creeLe": 1798534342965,
+ "duree": 60,
+ "dureeReelle": 60.91410430839002,
+ "faits": [
+  {
+   "note": "Accord parfait dans le cas idéal, avec des filtres orientés de la même façon.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Prix Nobel",
+     "titre": "Press release: The Nobel Prize in Physics 2022",
+     "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/"
+    },
+    {
+     "confirme": true,
+     "organisme": "CNRS Le journal",
+     "titre": "« Ces expériences ont validé l’étrange description du monde donnée par la mécanique quantique »",
+     "url": "https://lejournal.cnrs.fr/print/3250"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Deux particules intriquées partagent un même état quantique : ce qui est mesuré sur l'une détermine ce que l'on trouvera sur l'autre, même à grande distance."
+  },
+  {
+   "note": "L'image des gants est une comparaison pédagogique, pas une citation.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "CNRS Le journal",
+     "titre": "« Ces expériences ont validé l’étrange description du monde donnée par la mécanique quantique »",
+     "url": "https://lejournal.cnrs.fr/print/3250"
+    },
+    {
+     "confirme": true,
+     "organisme": "Prix Nobel",
+     "titre": "Press release: The Nobel Prize in Physics 2022",
+     "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Einstein pensait que les particules emportaient dès le départ des propriétés supplémentaires, qui fixeraient le résultat des mesures."
+  },
+  {
+   "note": "L'inégalité vise les variables cachées locales.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Prix Nobel",
+     "titre": "Press release: The Nobel Prize in Physics 2022",
+     "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Dans les années 1960, John Bell montre que si de telles instructions cachées (locales) existent, l'accord entre un grand nombre de mesures ne peut pas dépasser une certaine valeur."
+  },
+  {
+   "note": "Le changement était périodique et non aléatoire ; des expériences de 2015 ont fermé les principales échappatoires restantes.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Physical Review Letters",
+     "titre": "Experimental Test of Bell's Inequalities Using Time-Varying Analyzers (1982)",
+     "url": "https://www.doi.org/10.1103/PHYSREVLETT.49.1804"
+    },
+    {
+     "confirme": true,
+     "organisme": "Prix Nobel",
+     "titre": "Press release: The Nobel Prize in Physics 2022",
+     "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/"
+    },
+    {
+     "confirme": true,
+     "organisme": "Physical Review Letters",
+     "titre": "Strong Loophole-Free Test of Local Realism",
+     "url": "https://ui.adsabs.harvard.edu/abs/2015PhRvL.115y0402S"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "En 1982, à Orsay, Aspect, Dalibard et Roger font changer l'orientation des analyseurs pendant le vol de photons émis par paires par des atomes de calcium : l'inégalité de Bell est violée, de 5 écarts-types."
+  },
+  {
+   "note": "",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Science, prépublication arXiv",
+     "titre": "Satellite-Based Entanglement Distribution Over 1200 kilometers",
+     "url": "https://arxiv.org/abs/1707.01339"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "En 2017, le satellite Micius a distribué des photons intriqués entre deux stations distantes de 1 203 km, avec violation de l'inégalité de Bell."
+  },
+  {
+   "note": "",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Wikipédia (en)",
+     "titre": "No-communication theorem",
+     "url": "https://en.wikipedia.org/wiki/No-communication_theorem"
+    },
+    {
+     "confirme": true,
+     "organisme": "Big Think",
+     "titre": "Quantum entanglement and faster-than-light communication",
+     "url": "https://bigthink.com/starts-with-a-bang/quantum-entanglement-faster-than-light/"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "L'intrication ne permet pas d'envoyer un message plus vite que la lumière : chaque côté n'obtient que des résultats au hasard, et l'accord n'apparaît qu'en comparant les deux séries par un moyen ordinaire."
+  },
+  {
+   "note": "D'autres lectures existent encore, par exemple les mondes multiples.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Scientific American",
+     "titre": "Physicists Can’t Agree on What Quantum Mechanics Says about Reality",
+     "url": "https://scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality"
+    },
+    {
+     "confirme": true,
+     "organisme": "Physical Review Letters",
+     "titre": "Strong Loophole-Free Test of Local Realism",
+     "url": "https://ui.adsabs.harvard.edu/abs/2015PhRvL.115y0402S"
+    }
+   ],
+   "statut": "debattu",
+   "texte": "Ces expériences excluent l'idée d'un monde à la fois local et fixé d'avance ; ce qu'il faut abandonner reste discuté, et les physiciens sont divisés sur ce que la théorie dit de la réalité."
+  }
+ ],
+ "fichiers": {
+  "tiktok": {
+   "id": "ad304f9e3b920f6f19c93702f347ba81",
+   "ips": 60,
+   "le": 1798585120126,
+   "taille": 14332325
+  }
+ },
+ "garde": "L'intrication ne transmet aucun message : elle relie des résultats qui, vus d'un seul côté, restent dus au hasard.",
+ "id": "complexe1",
+ "majLe": 1798585120126,
+ "modifLe": 0,
+ "momentCle": true,
+ "momentLe": 46.7,
+ "musique": true,
+ "niveau": "complexe",
+ "piste": "emotion",
+ "plateforme": "tiktok",
+ "plateformes": {
+  "tiktok": {
+   "commentaire": "La Lune existe-t-elle quand personne ne la regarde ? Dis-moi oui ou non, et pourquoi.",
+   "description": "Deux photons nés ensemble donnent des réponses accordées, même à plus de mille kilomètres. Alain Aspect a montré à Orsay qu'aucun plan secret emporté au départ ne suffit à l'expliquer. Et non, cela ne permet pas d'envoyer un message plus vite que la lumière. Ce que cela dit de la réalité reste débattu. Sources : Prix Nobel 2022, Physical Review Letters, CNRS Le journal, Scientific American.",
+   "hashtags": [
+    "#physique",
+    "#quantique",
+    "#science",
+    "#intrication",
+    "#apprendresurtiktok"
+   ],
+   "titre": "Deux particules, mille kilomètres, un seul objet ?"
+  }
+ },
+ "rythme": 100,
+ "scenes": [
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "Liées à mille kilomètres ?",
+   "faits": [
+    0,
+    4
+   ],
+   "id": "s0c",
+   "note": "Distance atteinte avec le satellite Micius : environ 1 200 km.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "atome",
+     "v": "bleu"
+    },
+    {
+     "c": "approche",
+     "m": "atome",
+     "v": "bleu"
+    },
+    {
+     "c": "profil",
+     "m": "atome",
+     "v": "bleu"
+    },
+    {
+     "c": "plongee",
+     "m": "atome",
+     "v": "bleu"
+    },
+    {
+     "c": "large",
+     "m": "terre",
+     "v": "jour"
+    },
+    {
+     "c": "approche",
+     "m": "terre",
+     "v": "jour"
+    },
+    {
+     "c": "survol",
+     "m": "terre",
+     "v": "jour"
+    },
+    {
+     "c": "recul",
+     "m": "terre",
+     "v": "jour"
+    },
+    {
+     "c": "profil",
+     "m": "terre",
+     "v": "jour"
+    }
+   ],
+   "role": "accroche",
+   "source": "Prix Nobel",
+   "svg": true,
+   "texte": "Comment deux particules peuvent-elles s'accorder à mille kilomètres, sans aucun signal ?",
+   "verdict": "confirme",
+   "visuel": "Deux particules, puis la Terre vue de l'espace"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "Deux photons jumeaux",
+   "faits": [
+    3
+   ],
+   "id": "s1c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "lumiere",
+     "v": "blanche"
+    },
+    {
+     "c": "approche",
+     "m": "lumiere",
+     "v": "blanche"
+    },
+    {
+     "c": "macro",
+     "m": "lumiere",
+     "v": "blanche"
+    },
+    {
+     "c": "contre",
+     "m": "lumiere",
+     "v": "blanche"
+    },
+    {
+     "c": "survol",
+     "m": "lumiere",
+     "v": "blanche"
+    },
+    {
+     "c": "large",
+     "m": "atome",
+     "v": "or"
+    },
+    {
+     "c": "approche",
+     "m": "atome",
+     "v": "or"
+    },
+    {
+     "c": "macro",
+     "m": "atome",
+     "v": "or"
+    }
+   ],
+   "role": "contenu",
+   "source": "Physical Review Letters",
+   "svg": true,
+   "texte": "Voici deux photons, deux grains de lumière nés d'un même atome.",
+   "verdict": "confirme",
+   "visuel": "Des grains de lumière, puis un atome"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "Au hasard, mais d'accord",
+   "faits": [
+    0
+   ],
+   "id": "s2c",
+   "note": "Avec deux filtres orientés de la même façon.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "approche",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "profil",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "contre",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "approche",
+     "m": "lumiere",
+     "v": "bleue"
+    },
+    {
+     "c": "contre",
+     "m": "lumiere",
+     "v": "bleue"
+    },
+    {
+     "c": "recul",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "macro",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Prix Nobel",
+   "svg": true,
+   "texte": "Devant un filtre, chacun passe ou s'arrête, au hasard. Pourtant, ils s'accordent.",
+   "verdict": "confirme",
+   "visuel": "Deux photons devant deux filtres"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "Une paire de gants ?",
+   "faits": [
+    1
+   ],
+   "id": "s3c",
+   "note": "Comparaison pédagogique.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "approche",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "profil",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "contre",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "macro",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "recul",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "CNRS Le journal",
+   "svg": true,
+   "texte": "Comme une paire de gants, rangée dans deux boîtes ?",
+   "verdict": "nuance",
+   "visuel": "Deux gants dans deux boîtes"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "L'idée d'Einstein",
+   "faits": [
+    1
+   ],
+   "id": "s4c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "personne",
+     "v": "aube"
+    },
+    {
+     "c": "approche",
+     "m": "personne",
+     "v": "aube"
+    },
+    {
+     "c": "large",
+     "m": "lumiere",
+     "v": "spectre"
+    },
+    {
+     "c": "approche",
+     "m": "lumiere",
+     "v": "spectre"
+    },
+    {
+     "c": "contre",
+     "m": "lumiere",
+     "v": "spectre"
+    },
+    {
+     "c": "macro",
+     "m": "lumiere",
+     "v": "spectre"
+    }
+   ],
+   "role": "contenu",
+   "source": "CNRS Le journal",
+   "svg": true,
+   "texte": "Einstein y croyait : chaque photon emporterait sa réponse.",
+   "verdict": "confirme",
+   "visuel": "Une silhouette, puis un photon"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "La limite de Bell",
+   "faits": [
+    2
+   ],
+   "id": "s5c",
+   "note": "Pour des instructions cachées locales.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "personne",
+     "v": "couchant"
+    },
+    {
+     "c": "approche",
+     "m": "personne",
+     "v": "couchant"
+    },
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "approche",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "recul",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "profil",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "contre",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "macro",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Prix Nobel",
+   "svg": true,
+   "texte": "John Bell trouve le test : une réponse écrite d'avance limiterait leur accord.",
+   "verdict": "confirme",
+   "visuel": "Une jauge avec une limite"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "Orsay, 1982",
+   "faits": [
+    3
+   ],
+   "id": "s6c",
+   "note": "Avec Jean Dalibard et Gérard Roger.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "approche",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "profil",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "contre",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "macro",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "recul",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Physical Review Letters",
+   "svg": true,
+   "texte": "À Orsay, Alain Aspect change les filtres en plein vol : la limite est franchie.",
+   "verdict": "confirme",
+   "visuel": "L'expérience : source, aiguillages, filtres, et la jauge qui dépasse la limite"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "Aucun plan caché ne suffit",
+   "faits": [
+    3
+   ],
+   "id": "s7c",
+   "note": "Aucun plan local ; confirmé en 2015 par des tests plus stricts.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "lumiere",
+     "v": "rouge"
+    },
+    {
+     "c": "approche",
+     "m": "lumiere",
+     "v": "rouge"
+    },
+    {
+     "c": "macro",
+     "m": "lumiere",
+     "v": "rouge"
+    },
+    {
+     "c": "macro",
+     "m": "atome",
+     "v": "bleu"
+    },
+    {
+     "c": "contre",
+     "m": "atome",
+     "v": "bleu"
+    },
+    {
+     "c": "recul",
+     "m": "atome",
+     "v": "bleu"
+    }
+   ],
+   "role": "contenu",
+   "source": "Physical Review Letters",
+   "svg": true,
+   "texte": "Aucun plan emporté depuis l'atome ne suffit.",
+   "verdict": "nuance",
+   "visuel": "Un photon qui quitte un atome"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "Plus vite que la lumière ?",
+   "faits": [
+    5
+   ],
+   "id": "s8c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "puce",
+     "v": "bleu"
+    },
+    {
+     "c": "approche",
+     "m": "puce",
+     "v": "bleu"
+    },
+    {
+     "c": "large",
+     "m": "lumiere",
+     "v": "bleue"
+    },
+    {
+     "c": "survol",
+     "m": "lumiere",
+     "v": "bleue"
+    },
+    {
+     "c": "recul",
+     "m": "lumiere",
+     "v": "bleue"
+    },
+    {
+     "c": "macro",
+     "m": "lumiere",
+     "v": "bleue"
+    }
+   ],
+   "role": "contenu",
+   "source": "Wikipédia (en)",
+   "svg": true,
+   "texte": "De quoi écrire plus vite que la lumière ? Non.",
+   "verdict": "confirme",
+   "visuel": "Un ordinateur, puis des rayons de lumière"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "Il faut comparer les listes",
+   "faits": [
+    5
+   ],
+   "id": "s9c",
+   "note": "La comparaison passe par un moyen ordinaire, jamais plus vite que la lumière.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "oeil",
+     "v": "brun"
+    },
+    {
+     "c": "contre",
+     "m": "oeil",
+     "v": "brun"
+    },
+    {
+     "c": "profil",
+     "m": "oeil",
+     "v": "brun"
+    },
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "approche",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "contre",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "profil",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "macro",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "recul",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Wikipédia (en)",
+   "svg": true,
+   "texte": "Chaque côté ne voit que du hasard. Il faut comparer les deux listes.",
+   "verdict": "confirme",
+   "visuel": "Deux dés et deux listes de résultats"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "UN SEUL OBJET",
+   "faits": [
+    0,
+    6
+   ],
+   "id": "s10c",
+   "note": "Un seul état quantique partagé ; l'interprétation est débattue.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "approche",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "macro",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "profil",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "contre",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "recul",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "macro",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "recul",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    },
+    {
+     "c": "large",
+     "m": "labo",
+     "v": "bleu"
+    },
+    {
+     "c": "approche",
+     "m": "labo",
+     "v": "bleu"
+    },
+    {
+     "c": "profil",
+     "m": "labo",
+     "v": "bleu"
+    },
+    {
+     "c": "large",
+     "m": "terre",
+     "v": "aube"
+    },
+    {
+     "c": "approche",
+     "m": "terre",
+     "v": "aube"
+    },
+    {
+     "c": "recul",
+     "m": "terre",
+     "v": "aube"
+    },
+    {
+     "c": "profil",
+     "m": "terre",
+     "v": "aube"
+    },
+    {
+     "c": "large",
+     "m": "personne",
+     "v": "nuit"
+    },
+    {
+     "c": "approche",
+     "m": "personne",
+     "v": "nuit"
+    },
+    {
+     "c": "contre",
+     "m": "personne",
+     "v": "nuit"
+    }
+   ],
+   "role": "conclusion",
+   "source": "Prix Nobel",
+   "svg": true,
+   "texte": "Ces deux photons ne forment qu'un seul objet. Soit rien n'est fixé avant la mesure, soit la distance ne sépare pas tout : le débat reste ouvert.",
+   "verdict": "nuance",
+   "visuel": "Deux photons dans une seule forme lumineuse"
+  },
+  {
+   "anim": "particules",
+   "dessin": "dessin animé",
+   "ecran": "Et la Lune ?",
+   "faits": [],
+   "id": "s11c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "lune",
+     "v": "pleine"
+    },
+    {
+     "c": "approche",
+     "m": "lune",
+     "v": "pleine"
+    },
+    {
+     "c": "profil",
+     "m": "lune",
+     "v": "pleine"
+    },
+    {
+     "c": "plongee",
+     "m": "lune",
+     "v": "pleine"
+    },
+    {
+     "c": "large",
+     "m": "oeil",
+     "v": "bleu"
+    },
+    {
+     "c": "approche",
+     "m": "oeil",
+     "v": "bleu"
+    },
+    {
+     "c": "contre",
+     "m": "oeil",
+     "v": "bleu"
+    },
+    {
+     "c": "large",
+     "m": "lune",
+     "v": "croissant"
+    },
+    {
+     "c": "approche",
+     "m": "lune",
+     "v": "croissant"
+    }
+   ],
+   "role": "question",
+   "source": "",
+   "svg": true,
+   "texte": "Et toi, la Lune existe-t-elle quand personne ne la regarde ?",
+   "verdict": "confirme",
+   "visuel": "La Lune, puis un œil qui regarde"
+  }
+ ],
+ "score": {
+  "accroche": {
+   "conseil": "La distance intrigue ; montrer les deux photons dès la première image.",
+   "note": 15
+  },
+  "clarte": {
+   "conseil": "Sujet difficile : garder l'image des gants comme repère.",
+   "note": 14
+  },
+  "interet": {
+   "conseil": "L'expérience d'Orsay donne une preuve concrète au paradoxe.",
+   "note": 16
+  },
+  "partage": {
+   "conseil": "Épingler la question de la Lune en commentaire.",
+   "note": 15
+  },
+  "retention": {
+   "conseil": "Le test de Bell est le passage le plus abstrait : la jauge doit rester lisible.",
+   "note": 14
+  }
+ },
+ "statut": "terminee",
+ "style": "cinema",
+ "sujet": "Intrication quantique : comment deux particules peuvent-elles rester liées à n'importe quelle distance, et qu'est-ce que cela dit de la réalité ? (inégalités de Bell, expérience d'Alain Aspect, pourquoi cela ne permet pas d'envoyer un message plus vite que la lumière)",
+ "tailleMax": 20000000,
+ "titre": "Intrication quantique : comment deux particules restent-elles liées à distance ?",
+ "vignette": "data:image/jpeg;base64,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",
+ "vitesse": 1,
+ "voix": "pote",
+ "voixPrete": {
+  "id": "ef1f96b1abad8313d660b26191f0b939",
+  "scenes": {
+   "s0c": {
+    "a": 0.1,
+    "duree": 4.192018140589569,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 3.96,
+      "mots": [
+       [
+        0.02,
+        0.2
+       ],
+       [
+        0.2,
+        0.44
+       ],
+       [
+        0.44,
+        1
+       ],
+       [
+        1.07,
+        1.36
+       ],
+       [
+        1.36,
+        1.84
+       ],
+       [
+        1.84,
+        2.06
+       ],
+       [
+        2.06,
+        2.29
+       ],
+       [
+        2.34,
+        2.74
+       ],
+       [
+        3.17,
+        3.36
+       ],
+       [
+        3.36,
+        3.64
+       ],
+       [
+        3.64,
+        3.96
+       ]
+      ],
+      "texte": "Comment deux particules peuvent-elles s'accorder à mille kilomètres, sans aucun signal ?"
+     }
+    ],
+    "texte": "Comment deux particules peuvent-elles s'accorder à mille kilomètres, sans aucun signal ?"
+   },
+   "s10c": {
+    "a": 40.39607709750567,
+    "duree": 8.51201814058957,
+    "phrases": [
+     {
+      "debut": 0.03,
+      "fin": 1.96,
+      "mots": [
+       [
+        0.03,
+        0.2
+       ],
+       [
+        0.2,
+        0.38
+       ],
+       [
+        0.38,
+        0.68
+       ],
+       [
+        0.68,
+        0.9
+       ],
+       [
+        0.9,
+        1.24
+       ],
+       [
+        1.24,
+        1.5
+       ],
+       [
+        1.5,
+        1.64
+       ],
+       [
+        1.64,
+        1.96
+       ]
+      ],
+      "texte": "Ces deux photons ne forment qu'un seul objet."
+     },
+     {
+      "debut": 2.83,
+      "fin": 8.27,
+      "mots": [
+       [
+        2.83,
+        3.1
+       ],
+       [
+        3.1,
+        3.3
+       ],
+       [
+        3.3,
+        3.44
+       ],
+       [
+        3.44,
+        3.86
+       ],
+       [
+        3.86,
+        4.01
+       ],
+       [
+        4.01,
+        4.18
+       ],
+       [
+        4.18,
+        4.54
+       ],
+       [
+        5.03,
+        5.22
+       ],
+       [
+        5.22,
+        5.34
+       ],
+       [
+        5.34,
+        5.7
+       ],
+       [
+        5.7,
+        5.98
+       ],
+       [
+        5.98,
+        6.3
+       ],
+       [
+        6.37,
+        6.44
+       ],
+       [
+        6.44,
+        6.68
+       ],
+       [
+        7.36,
+        7.46
+       ],
+       [
+        7.46,
+        7.8
+       ],
+       [
+        7.8,
+        8
+       ],
+       [
+        8,
+        8.27
+       ]
+      ],
+      "texte": "Soit rien n'est fixé avant la mesure, soit la distance ne sépare pas tout : le débat reste ouvert."
+     }
+    ],
+    "texte": "Ces deux photons ne forment qu'un seul objet. Soit rien n'est fixé avant la mesure, soit la distance ne sépare pas tout : le débat reste ouvert."
+   },
+   "s11c": {
+    "a": 49.00809523809524,
+    "duree": 3.4560090702947845,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 3.2,
+      "mots": [
+       [
+        0.01,
+        0.09
+       ],
+       [
+        0.14,
+        0.4
+       ],
+       [
+        0.98,
+        1.13
+       ],
+       [
+        1.13,
+        1.36
+       ],
+       [
+        1.36,
+        2.02
+       ],
+       [
+        2.02,
+        2.2
+       ],
+       [
+        2.2,
+        2.6
+       ],
+       [
+        2.6,
+        2.84
+       ],
+       [
+        2.84,
+        2.96
+       ],
+       [
+        2.96,
+        3.2
+       ]
+      ],
+      "texte": "Et toi, la Lune existe-t-elle quand personne ne la regarde ?"
+     }
+    ],
+    "texte": "Et toi, la Lune existe-t-elle quand personne ne la regarde ?"
+   },
+   "s1c": {
+    "a": 4.3920181405895695,
+    "duree": 3.95734693877551,
+    "phrases": [
+     {
+      "debut": 0.37,
+      "fin": 3.86,
+      "mots": [
+       [
+        0.37,
+        0.74
+       ],
+       [
+        0.74,
+        0.94
+       ],
+       [
+        0.94,
+        1.3
+       ],
+       [
+        1.85,
+        2.04
+       ],
+       [
+        2.04,
+        2.29
+       ],
+       [
+        2.29,
+        2.44
+       ],
+       [
+        2.44,
+        2.74
+       ],
+       [
+        2.74,
+        3.1
+       ],
+       [
+        3.1,
+        3.26
+       ],
+       [
+        3.26,
+        3.44
+       ],
+       [
+        3.44,
+        3.86
+       ]
+      ],
+      "texte": "Voici deux photons, deux grains de lumière nés d'un même atome."
+     }
+    ],
+    "texte": "Voici deux photons, deux grains de lumière nés d'un même atome."
+   },
+   "s2c": {
+    "a": 8.44936507936508,
+    "duree": 6.485351473922902,
+    "phrases": [
+     {
+      "debut": 0.33,
+      "fin": 4.21,
+      "mots": [
+       [
+        0.33,
+        0.62
+       ],
+       [
+        0.62,
+        0.78
+       ],
+       [
+        0.78,
+        1.2
+       ],
+       [
+        1.66,
+        1.94
+       ],
+       [
+        1.94,
+        2.46
+       ],
+       [
+        2.46,
+        2.86
+       ],
+       [
+        2.86,
+        3.36
+       ],
+       [
+        3.66,
+        3.76
+       ],
+       [
+        3.76,
+        4.21
+       ]
+      ],
+      "texte": "Devant un filtre, chacun passe ou s'arrête, au hasard."
+     },
+     {
+      "debut": 4.93,
+      "fin": 6.43,
+      "mots": [
+       [
+        4.93,
+        5.28
+       ],
+       [
+        5.71,
+        5.8
+       ],
+       [
+        5.8,
+        6.43
+       ]
+      ],
+      "texte": "Pourtant, ils s'accordent."
+     }
+    ],
+    "texte": "Devant un filtre, chacun passe ou s'arrête, au hasard. Pourtant, ils s'accordent."
+   },
+   "s3c": {
+    "a": 15.034716553287982,
+    "duree": 2.4960090702947846,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.45,
+      "mots": [
+       [
+        0.01,
+        0.16
+       ],
+       [
+        0.16,
+        0.28
+       ],
+       [
+        0.28,
+        0.64
+       ],
+       [
+        0.64,
+        0.76
+       ],
+       [
+        0.76,
+        1.07
+       ],
+       [
+        1.4,
+        1.8
+       ],
+       [
+        1.8,
+        1.92
+       ],
+       [
+        1.92,
+        2.1
+       ],
+       [
+        2.1,
+        2.45
+       ]
+      ],
+      "texte": "Comme une paire de gants, rangée dans deux boîtes ?"
+     }
+    ],
+    "texte": "Comme une paire de gants, rangée dans deux boîtes ?"
+   },
+   "s4c": {
+    "a": 17.630725623582766,
+    "duree": 3.36,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 3.1,
+      "mots": [
+       [
+        0.01,
+        0.36
+       ],
+       [
+        0.36,
+        0.66
+       ],
+       [
+        0.66,
+        0.98
+       ],
+       [
+        1.44,
+        1.65
+       ],
+       [
+        1.7,
+        2.06
+       ],
+       [
+        2.06,
+        2.8
+       ],
+       [
+        2.8,
+        2.86
+       ],
+       [
+        2.86,
+        3.1
+       ]
+      ],
+      "texte": "Einstein y croyait : chaque photon emporterait sa réponse."
+     }
+    ],
+    "texte": "Einstein y croyait : chaque photon emporterait sa réponse."
+   },
+   "s5c": {
+    "a": 21.090725623582767,
+    "duree": 4.672018140589569,
+    "phrases": [
+     {
+      "debut": 0.26,
+      "fin": 4.4,
+      "mots": [
+       [
+        0.26,
+        0.52
+       ],
+       [
+        0.52,
+        0.82
+       ],
+       [
+        0.82,
+        1.22
+       ],
+       [
+        1.22,
+        1.32
+       ],
+       [
+        1.32,
+        1.65
+       ],
+       [
+        2.11,
+        2.2
+       ],
+       [
+        2.2,
+        2.48
+       ],
+       [
+        2.48,
+        2.96
+       ],
+       [
+        2.96,
+        3.44
+       ],
+       [
+        3.44,
+        4.08
+       ],
+       [
+        4.08,
+        4.18
+       ],
+       [
+        4.18,
+        4.4
+       ]
+      ],
+      "texte": "John Bell trouve le test : une réponse écrite d'avance limiterait leur accord."
+     }
+    ],
+    "texte": "John Bell trouve le test : une réponse écrite d'avance limiterait leur accord."
+   },
+   "s6c": {
+    "a": 25.862743764172336,
+    "duree": 5.493333333333333,
+    "phrases": [
+     {
+      "debut": 0.37,
+      "fin": 5.46,
+      "mots": [
+       [
+        0.37,
+        0.48
+       ],
+       [
+        0.48,
+        1
+       ],
+       [
+        1.81,
+        2.1
+       ],
+       [
+        2.15,
+        2.52
+       ],
+       [
+        2.52,
+        2.86
+       ],
+       [
+        2.86,
+        3.1
+       ],
+       [
+        3.1,
+        3.48
+       ],
+       [
+        3.52,
+        3.6
+       ],
+       [
+        3.6,
+        3.8
+       ],
+       [
+        3.8,
+        4.05
+       ],
+       [
+        4.42,
+        4.54
+       ],
+       [
+        4.54,
+        4.8
+       ],
+       [
+        4.8,
+        5
+       ],
+       [
+        5,
+        5.46
+       ]
+      ],
+      "texte": "À Orsay, Alain Aspect change les filtres en plein vol : la limite est franchie."
+     }
+    ],
+    "texte": "À Orsay, Alain Aspect change les filtres en plein vol : la limite est franchie."
+   },
+   "s7c": {
+    "a": 31.45607709750567,
+    "duree": 2.026666666666667,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 1.99,
+      "mots": [
+       [
+        0.02,
+        0.28
+       ],
+       [
+        0.28,
+        0.48
+       ],
+       [
+        0.48,
+        0.96
+       ],
+       [
+        0.96,
+        1.13
+       ],
+       [
+        1.13,
+        1.52
+       ],
+       [
+        1.52,
+        1.62
+       ],
+       [
+        1.62,
+        1.99
+       ]
+      ],
+      "texte": "Aucun plan emporté depuis l'atome ne suffit."
+     }
+    ],
+    "texte": "Aucun plan emporté depuis l'atome ne suffit."
+   },
+   "s8c": {
+    "a": 33.582743764172335,
+    "duree": 3.04,
+    "phrases": [
+     {
+      "debut": 0.43,
+      "fin": 1.94,
+      "mots": [
+       [
+        0.43,
+        0.56
+       ],
+       [
+        0.56,
+        0.76
+       ],
+       [
+        0.76,
+        1.04
+       ],
+       [
+        1.04,
+        1.3
+       ],
+       [
+        1.3,
+        1.44
+       ],
+       [
+        1.48,
+        1.6
+       ],
+       [
+        1.6,
+        1.72
+       ],
+       [
+        1.72,
+        1.94
+       ]
+      ],
+      "texte": "De quoi écrire plus vite que la lumière ?"
+     },
+     {
+      "debut": 2.7,
+      "fin": 2.84,
+      "mots": [
+       [
+        2.7,
+        2.84
+       ]
+      ],
+      "texte": "Non."
+     }
+    ],
+    "texte": "De quoi écrire plus vite que la lumière ? Non."
+   },
+   "s9c": {
+    "a": 36.722743764172336,
+    "duree": 3.5733333333333333,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 1.68,
+      "mots": [
+       [
+        0.02,
+        0.24
+       ],
+       [
+        0.38,
+        0.62
+       ],
+       [
+        0.62,
+        0.78
+       ],
+       [
+        0.78,
+        0.94
+       ],
+       [
+        0.94,
+        1.08
+       ],
+       [
+        1.08,
+        1.22
+       ],
+       [
+        1.22,
+        1.68
+       ]
+      ],
+      "texte": "Chaque côté ne voit que du hasard."
+     },
+     {
+      "debut": 2.23,
+      "fin": 3.53,
+      "mots": [
+       [
+        2.23,
+        2.31
+       ],
+       [
+        2.31,
+        2.48
+       ],
+       [
+        2.48,
+        2.94
+       ],
+       [
+        2.94,
+        3.02
+       ],
+       [
+        3.02,
+        3.2
+       ],
+       [
+        3.2,
+        3.53
+       ]
+      ],
+      "texte": "Il faut comparer les deux listes."
+     }
+    ],
+    "texte": "Chaque côté ne voit que du hasard. Il faut comparer les deux listes."
+   }
+  },
+  "vitesse": 1,
+  "voix": "pote"
+ },
+ "volume": 0.55,
+ "web": true
+}

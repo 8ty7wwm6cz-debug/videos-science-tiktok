@@ -1,0 +1,963 @@
+{
+ "accroche": "",
+ "animeLe": 1798592541894,
+ "bruitages": true,
+ "categorie": "Espace et univers",
+ "cloud": {
+  "ancien": "7defb4ec4ca7b93aa4dfc04aaf683da7",
+  "demandeLe": 1798519482746,
+  "etape": "export",
+  "etat": "termine",
+  "majLe": 1798593000697,
+  "mode": "creer",
+  "note": ""
+ },
+ "codec": "avc",
+ "creeLe": 1798519482746,
+ "duree": 45,
+ "dureeReelle": 44.18074829931974,
+ "faits": [
+  {
+   "note": "« Presque aucune » : une collision d'étoiles reste possible mais très improbable.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "The Antennae Galaxies in Collision (APOD)",
+     "url": "https://science.nasa.gov/image-article/apod-2014-march-16-the-antennae-galaxies-in-collision/"
+    },
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "NASA's Hubble Shows Milky Way is Destined for Head-On Collision",
+     "url": "https://science.nasa.gov/missions/hubble-space-telescope/nasas-hubble-shows-milky-way-is-destined-for-head-on-collision/"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Quand deux galaxies entrent en collision, les étoiles qui les composent ne se percutent généralement pas : les galaxies sont surtout faites de vide."
+  },
+  {
+   "note": "Leur forme dépend de la trajectoire et des masses.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "Hubble Interacting Galaxy ESO 148-2",
+     "url": "https://science.nasa.gov/asset/hubble/hubble-interacting-galaxy-eso-148-2/"
+    },
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "Galactic Details and Mergers",
+     "url": "https://science.nasa.gov/mission/hubble/science/science-highlights/galaxy-details-and-mergers"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "La gravité étire les disques des galaxies en longues traînes d'étoiles et de gaz, dites queues de marée."
+  },
+  {
+   "note": "L'ampleur du sursaut dépend de la quantité de gaz disponible.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "The Antennae Galaxies in Collision (APOD)",
+     "url": "https://science.nasa.gov/image-article/apod-2014-march-16-the-antennae-galaxies-in-collision/"
+    },
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "Hubble Reveals Stellar Fireworks Accompanying Galaxy Collisions",
+     "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-stellar-fireworks-accompanying-galaxy-collisions"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Le gaz et la poussière, eux, se heurtent : les nuages comprimés déclenchent la naissance rapide de millions d'étoiles, comme dans les galaxies des Antennes."
+  },
+  {
+   "note": "Le processus est long ; la fusion finale n'est pas garantie dans chaque cas.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "ESA",
+     "titre": "Gravitational waves eject black hole from galaxy",
+     "url": "https://sci.esa.int/web/hubble/-/58935-gravitational-waves-eject-black-hole-from-galaxy"
+    },
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "NASA's Hubble, Chandra Find Supermassive Black Hole Duo",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-chandra-find-supermassive-black-hole-duo"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Les trous noirs géants des deux galaxies peuvent se rapprocher, tourner l'un autour de l'autre en émettant des ondes gravitationnelles, puis fusionner."
+  },
+  {
+   "note": "Certaines rencontres sont de simples passages, sans fusion.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "ESA/Hubble",
+     "titre": "Hubble Interacting Galaxies (heic0810)",
+     "url": "https://esahubble.org/images/heic0810ac/"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Une fusion de galaxies prend des centaines de millions d'années."
+  },
+  {
+   "note": "En 2012, la collision était annoncée comme inévitable ; les incertitudes sur les masses et les mouvements restent grandes.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "ESA",
+     "titre": "Hubble and Gaia revisit fate of our galaxy",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Hubble_and_Gaia_revisit_fate_of_our_galaxy"
+    },
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "Apocalypse When? Hubble Casts Doubt on Certainty of Galactic Collision",
+     "url": "https://science.nasa.gov/missions/hubble/apocalypse-when-hubble-casts-doubt-on-certainty-of-galactic-collision/"
+    }
+   ],
+   "statut": "debattu",
+   "texte": "La Voie lactée et Andromède n'ont qu'environ une chance sur deux d'entrer en collision au cours des dix prochains milliards d'années, d'après cent mille simulations publiées en 2025."
+  }
+ ],
+ "fichiers": {
+  "tiktok": {
+   "id": "402706565acf07160e048ee5e3b2edda",
+   "ips": 60,
+   "le": 1798593000697,
+   "taille": 11194587
+  }
+ },
+ "garde": "« Collision » est trompeur : les étoiles ne se percutent presque jamais. Et la rencontre entre la Voie lactée et Andromède n'est pas certaine : environ une chance sur deux d'ici dix milliards d'années. Les dessins sont des illustrations, pas des photographies.",
+ "id": "nuit35",
+ "majLe": 1798593000697,
+ "modifLe": 0,
+ "momentCle": true,
+ "momentLe": 33.13,
+ "musique": true,
+ "piste": "emotion",
+ "plateforme": "tiktok",
+ "plateformes": {
+  "tiktok": {
+   "commentaire": "Quel nom donnerais-tu à la galaxie née de la Voie lactée et d'Andromède ?",
+   "description": "Des milliards d'étoiles se croisent… et presque aucune ne se touche. Ce qui se passe vraiment quand deux galaxies se rencontrent, et pourquoi le choc entre la Voie lactée et Andromède n'est plus une certitude. Sources : NASA, ESA. Images : illustrations.",
+   "hashtags": [
+    "#galaxie",
+    "#espace",
+    "#astronomie",
+    "#andromede",
+    "#science",
+    "#apprendresurtiktok"
+   ],
+   "titre": "Quand deux galaxies se rencontrent 🌌"
+  }
+ },
+ "rythme": 100,
+ "scenes": [
+  {
+   "anim": "particules",
+   "dessin": "Deux galaxies spirales qui s'approchent",
+   "ecran": "Deux galaxies face à face",
+   "faits": [],
+   "id": "s0c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "accroche",
+   "source": "",
+   "svg": true,
+   "texte": "Que se passe-t-il quand deux galaxies foncent l'une sur l'autre ?",
+   "verdict": "nuance",
+   "visuel": "Deux galaxies spirales qui s'approchent"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Deux étoiles minuscules, séparées par un immense vide",
+   "ecran": "Les étoiles se ratent",
+   "faits": [
+    0
+   ],
+   "id": "s1c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NASA",
+   "svg": true,
+   "texte": "Des étoiles qui se percutent ? Presque jamais. Entre elles, surtout du vide.",
+   "verdict": "confirme",
+   "visuel": "Deux étoiles minuscules, séparées par un immense vide"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Deux galaxies reliées, avec de longues traînes",
+   "ecran": "La gravité étire tout",
+   "faits": [
+    1
+   ],
+   "id": "s2c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NASA",
+   "svg": true,
+   "texte": "Mais la gravité étire les deux galaxies en longues traînes d'étoiles et de gaz.",
+   "verdict": "confirme",
+   "visuel": "Deux galaxies reliées, avec de longues traînes"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Nuages de gaz puis jeunes étoiles bleues",
+   "ecran": "Des étoiles naissent",
+   "faits": [
+    2
+   ],
+   "id": "s3c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NASA",
+   "svg": true,
+   "texte": "Les nuages de gaz, eux, se heurtent. Alors s'allument des millions d'étoiles nouvelles.",
+   "verdict": "confirme",
+   "visuel": "Nuages de gaz puis jeunes étoiles bleues"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Deux trous noirs en orbite",
+   "ecran": "Deux trous noirs géants",
+   "faits": [
+    3
+   ],
+   "id": "s4c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "ESA",
+   "svg": true,
+   "texte": "Au centre, deux trous noirs géants tournent l'un autour de l'autre, et peuvent finir par fusionner.",
+   "verdict": "confirme",
+   "visuel": "Deux trous noirs en orbite"
+  },
+  {
+   "anim": "particules",
+   "dessin": "La Voie lactée et Andromède",
+   "ecran": "Une chance sur deux",
+   "faits": [
+    5
+   ],
+   "id": "s5c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "ESA",
+   "svg": true,
+   "texte": "Et la nôtre ? La Voie lactée a environ une chance sur deux de percuter Andromède, d'ici dix milliards d'années.",
+   "verdict": "nuance",
+   "visuel": "La Voie lactée et Andromède"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Une grande galaxie ovale née de la fusion",
+   "ecran": "Deux deviennent une",
+   "faits": [
+    4,
+    0
+   ],
+   "id": "s6c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "conclusion",
+   "source": "ESA/Hubble",
+   "svg": true,
+   "texte": "Rien ne vole donc en éclats. En des centaines de millions d'années, elles peuvent n'en former qu'une.",
+   "verdict": "confirme",
+   "visuel": "Une grande galaxie ovale née de la fusion"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Silhouette face au ciel",
+   "ecran": "Quel nom lui donner ?",
+   "faits": [],
+   "id": "s7c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "question",
+   "source": "",
+   "svg": true,
+   "texte": "Et toi, comment nommerais-tu cette nouvelle galaxie ?",
+   "verdict": "nuance",
+   "visuel": "Silhouette face au ciel"
+  }
+ ],
+ "score": {
+  "accroche": {
+   "conseil": "Question directe ; une image de choc dès la première seconde aide.",
+   "note": 16
+  },
+  "clarte": {
+   "conseil": "Une idée par scène ; éviter d'ajouter des termes techniques.",
+   "note": 16
+  },
+  "interet": {
+   "conseil": "Le vide entre les étoiles surprend ; une comparaison d'échelle renforcerait l'effet.",
+   "note": 16
+  },
+  "partage": {
+   "conseil": "La question du nom invite à répondre ; épingler le commentaire.",
+   "note": 14
+  },
+  "retention": {
+   "conseil": "Garder Andromède en fin de vidéo entretient l'attente.",
+   "note": 15
+  }
+ },
+ "statut": "terminee",
+ "style": "cinema",
+ "sujet": "Que se passe-t-il quand deux galaxies se rencontrent ?",
+ "tailleMax": 14500000,
+ "titre": "Que se passe-t-il quand deux galaxies se rencontrent ?",
+ "vignette": "data:image/jpeg;base64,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Fh3Oc58p6Lp4auzbHfqe4PidLHHqa9rfxFpGNs9VikWPCd/1dttq+JLG2yXm3Wyhr4zcHeI10uk+YnJz5th25rnVcXUE3HNtvjaarFNSUxhewsbrJxINhqxjzjr3Wnos/qi+VblbuMKZtLW0NWbjTQzVklRBPRuaJGhzidLgduvrz+a1+/3Nt2urqmIVIhawRxiolMj8DJyT03PJY1FZxyXZctqiiLoyqKIgq5RhrnYe/SME5xnfGw+Z2XBEBFEUFRREFRREFRRUkZ8oIGBzOd0Ea1zs6Wk4GTgdFERRRVREFRREFRRFRUURBUURBUURBUURBURRBUUREcs7YwPiooiKqKIgqIXEnJJPTdRBUURBUGMjUSB1woig5P0h7gwktzsSMEj4LiiICIogowSATgdSocZ25KIoKiiqAiIgIqAXHDQScZ2UQERFRUURBUURBUUyiCooiCooiCooiCoptj1RBVERAREUBERARFEFRREBFEUVUURBUURUVFEQVFFUBFFUBERAREQEREBERAREQFQMkAcyoiAiKIKiiIKiEknckqKCooiCooiCIiKAqoioqKIgqKIgqKIgqKIgqKIgqKIgqKIgqKIgqKIgqKIgqKIgqKIgqKIgIiICIigiIiKIiICIiAiIgIiICIiCooiCooiCooiCooiCooiAiIgIiIKMZGTgdcKIiAiIgIiICIiCIoigqKIgqIiCggZyAcjr0UREBERAREQEREBERAREQEREBERAREQEREBERAXKNmtxGprcNJy44Gwzj4riiAiiIKiiICKIoKiiIKiiIKiiqKIoqiCIiAiIgIiICIiAiIgIiICIiAiiqAiiIOQxg5B9N1FEQVFEQVFEQf/Z",
+ "vitesse": 1,
+ "voix": "pote",
+ "voixPrete": {
+  "id": "a06b722eb3eaae896a4ea7ee07836c60",
+  "scenes": {
+   "s0c": {
+    "a": 0.1,
+    "duree": 2.8373469387755104,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.68,
+      "mots": [
+       [
+        0.01,
+        0.1
+       ],
+       [
+        0.1,
+        0.22
+       ],
+       [
+        0.22,
+        0.66
+       ],
+       [
+        0.75,
+        0.86
+       ],
+       [
+        0.86,
+        1.13
+       ],
+       [
+        1.13,
+        1.58
+       ],
+       [
+        1.58,
+        2.12
+       ],
+       [
+        2.12,
+        2.29
+       ],
+       [
+        2.29,
+        2.46
+       ],
+       [
+        2.46,
+        2.68
+       ]
+      ],
+      "texte": "Que se passe-t-il quand deux galaxies foncent l'une sur l'autre ?"
+     }
+    ],
+    "texte": "Que se passe-t-il quand deux galaxies foncent l'une sur l'autre ?"
+   },
+   "s1c": {
+    "a": 3.03734693877551,
+    "duree": 4.384013605442177,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 1.13,
+      "mots": [
+       [
+        0.01,
+        0.1
+       ],
+       [
+        0.1,
+        0.5
+       ],
+       [
+        0.5,
+        0.62
+       ],
+       [
+        0.62,
+        0.69
+       ],
+       [
+        0.75,
+        1.13
+       ]
+      ],
+      "texte": "Des étoiles qui se percutent ?"
+     },
+     {
+      "debut": 1.9,
+      "fin": 2.38,
+      "mots": [
+       [
+        1.9,
+        2.16
+       ],
+       [
+        2.16,
+        2.38
+       ]
+      ],
+      "texte": "Presque jamais."
+     },
+     {
+      "debut": 3.05,
+      "fin": 4.22,
+      "mots": [
+       [
+        3.05,
+        3.24
+       ],
+       [
+        3.24,
+        3.46
+       ],
+       [
+        3.64,
+        3.76
+       ],
+       [
+        3.8,
+        4.01
+       ],
+       [
+        4.01,
+        4.22
+       ]
+      ],
+      "texte": "Entre elles, surtout du vide."
+     }
+    ],
+    "texte": "Des étoiles qui se percutent ? Presque jamais. Entre elles, surtout du vide."
+   },
+   "s2c": {
+    "a": 7.521360544217687,
+    "duree": 4.608004535147392,
+    "phrases": [
+     {
+      "debut": 0.26,
+      "fin": 4.42,
+      "mots": [
+       [
+        0.26,
+        0.42
+       ],
+       [
+        0.42,
+        0.56
+       ],
+       [
+        0.56,
+        1.13
+       ],
+       [
+        1.13,
+        1.64
+       ],
+       [
+        1.64,
+        1.8
+       ],
+       [
+        1.8,
+        2
+       ],
+       [
+        2,
+        2.46
+       ],
+       [
+        2.46,
+        2.76
+       ],
+       [
+        2.76,
+        3.09
+       ],
+       [
+        3.16,
+        3.46
+       ],
+       [
+        3.46,
+        3.94
+       ],
+       [
+        3.94,
+        4.08
+       ],
+       [
+        4.08,
+        4.18
+       ],
+       [
+        4.18,
+        4.42
+       ]
+      ],
+      "texte": "Mais la gravité étire les deux galaxies en longues traînes d'étoiles et de gaz."
+     }
+    ],
+    "texte": "Mais la gravité étire les deux galaxies en longues traînes d'étoiles et de gaz."
+   },
+   "s3c": {
+    "a": 12.22936507936508,
+    "duree": 4.501337868480726,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 1.99,
+      "mots": [
+       [
+        0.01,
+        0.12
+       ],
+       [
+        0.12,
+        0.48
+       ],
+       [
+        0.48,
+        0.6
+       ],
+       [
+        0.6,
+        0.86
+       ],
+       [
+        0.98,
+        1.3
+       ],
+       [
+        1.5,
+        1.62
+       ],
+       [
+        1.62,
+        1.99
+       ]
+      ],
+      "texte": "Les nuages de gaz, eux, se heurtent."
+     },
+     {
+      "debut": 2.61,
+      "fin": 4.3,
+      "mots": [
+       [
+        2.61,
+        2.76
+       ],
+       [
+        2.76,
+        3.2
+       ],
+       [
+        3.2,
+        3.36
+       ],
+       [
+        3.36,
+        3.66
+       ],
+       [
+        3.66,
+        4.08
+       ],
+       [
+        4.08,
+        4.3
+       ]
+      ],
+      "texte": "Alors s'allument des millions d'étoiles nouvelles."
+     }
+    ],
+    "texte": "Les nuages de gaz, eux, se heurtent. Alors s'allument des millions d'étoiles nouvelles."
+   },
+   "s4c": {
+    "a": 16.830702947845804,
+    "duree": 5.152018140589569,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 5.12,
+      "mots": [
+       [
+        0.01,
+        0.1
+       ],
+       [
+        0.1,
+        0.41
+       ],
+       [
+        0.95,
+        1.15
+       ],
+       [
+        1.15,
+        1.42
+       ],
+       [
+        1.42,
+        1.7
+       ],
+       [
+        1.7,
+        2.12
+       ],
+       [
+        2.23,
+        2.52
+       ],
+       [
+        2.52,
+        2.7
+       ],
+       [
+        2.7,
+        2.92
+       ],
+       [
+        2.92,
+        3.14
+       ],
+       [
+        3.14,
+        3.39
+       ],
+       [
+        3.82,
+        3.88
+       ],
+       [
+        3.95,
+        4.05
+       ],
+       [
+        4.05,
+        4.51
+       ],
+       [
+        4.51,
+        4.63
+       ],
+       [
+        4.63,
+        5.12
+       ]
+      ],
+      "texte": "Au centre, deux trous noirs géants tournent l'un autour de l'autre, et peuvent finir par fusionner."
+     }
+    ],
+    "texte": "Au centre, deux trous noirs géants tournent l'un autour de l'autre, et peuvent finir par fusionner."
+   },
+   "s5c": {
+    "a": 22.082721088435374,
+    "duree": 6.848004535147393,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 0.57,
+      "mots": [
+       [
+        0.01,
+        0.1
+       ],
+       [
+        0.1,
+        0.2
+       ],
+       [
+        0.2,
+        0.57
+       ]
+      ],
+      "texte": "Et la nôtre ?"
+     },
+     {
+      "debut": 1.45,
+      "fin": 6.81,
+      "mots": [
+       [
+        1.45,
+        1.58
+       ],
+       [
+        1.58,
+        1.86
+       ],
+       [
+        1.86,
+        2.25
+       ],
+       [
+        2.25,
+        2.48
+       ],
+       [
+        2.48,
+        2.74
+       ],
+       [
+        2.74,
+        2.98
+       ],
+       [
+        2.98,
+        3.22
+       ],
+       [
+        3.22,
+        3.5
+       ],
+       [
+        3.5,
+        3.72
+       ],
+       [
+        3.72,
+        3.87
+       ],
+       [
+        3.95,
+        4.38
+       ],
+       [
+        4.38,
+        4.94
+       ],
+       [
+        5.35,
+        5.74
+       ],
+       [
+        5.74,
+        6.12
+       ],
+       [
+        6.12,
+        6.36
+       ],
+       [
+        6.36,
+        6.81
+       ]
+      ],
+      "texte": "La Voie lactée a environ une chance sur deux de percuter Andromède, d'ici dix milliards d'années."
+     }
+    ],
+    "texte": "Et la nôtre ? La Voie lactée a environ une chance sur deux de percuter Andromède, d'ici dix milliards d'années."
+   },
+   "s6c": {
+    "a": 29.030725623582768,
+    "duree": 5.909342403628118,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 1.61,
+      "mots": [
+       [
+        0.01,
+        0.3
+       ],
+       [
+        0.3,
+        0.46
+       ],
+       [
+        0.46,
+        0.66
+       ],
+       [
+        0.66,
+        0.94
+       ],
+       [
+        0.94,
+        1.18
+       ],
+       [
+        1.18,
+        1.61
+       ]
+      ],
+      "texte": "Rien ne vole donc en éclats."
+     },
+     {
+      "debut": 2.46,
+      "fin": 5.82,
+      "mots": [
+       [
+        2.46,
+        2.56
+       ],
+       [
+        2.56,
+        2.72
+       ],
+       [
+        2.72,
+        3.22
+       ],
+       [
+        3.22,
+        3.36
+       ],
+       [
+        3.36,
+        3.64
+       ],
+       [
+        3.64,
+        4.12
+       ],
+       [
+        4.6,
+        4.7
+       ],
+       [
+        4.7,
+        4.94
+       ],
+       [
+        4.94,
+        5.16
+       ],
+       [
+        5.16,
+        5.4
+       ],
+       [
+        5.4,
+        5.82
+       ]
+      ],
+      "texte": "En des centaines de millions d'années, elles peuvent n'en former qu'une."
+     }
+    ],
+    "texte": "Rien ne vole donc en éclats. En des centaines de millions d'années, elles peuvent n'en former qu'une."
+   },
+   "s7c": {
+    "a": 35.040068027210886,
+    "duree": 2.8906802721088436,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.84,
+      "mots": [
+       [
+        0.01,
+        0.09
+       ],
+       [
+        0.14,
+        0.38
+       ],
+       [
+        0.9,
+        1.1
+       ],
+       [
+        1.1,
+        1.7
+       ],
+       [
+        1.7,
+        1.89
+       ],
+       [
+        1.98,
+        2.22
+       ],
+       [
+        2.22,
+        2.84
+       ]
+      ],
+      "texte": "Et toi, comment nommerais-tu cette nouvelle galaxie ?"
+     }
+    ],
+    "texte": "Et toi, comment nommerais-tu cette nouvelle galaxie ?"
+   }
+  },
+  "vitesse": 1,
+  "voix": "pote"
+ },
+ "volume": 0.55,
+ "web": true
+}

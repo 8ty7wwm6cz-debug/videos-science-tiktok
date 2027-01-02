@@ -1,0 +1,947 @@
+{
+ "accroche": "",
+ "animeLe": 1798557269675,
+ "bruitages": true,
+ "categorie": "Corps humain",
+ "cloud": {
+  "ancien": "9073281093ddcf183e6bb40f2013b907",
+  "demandeLe": 1798508346530,
+  "etape": "export",
+  "etat": "termine",
+  "majLe": 1798585616527,
+  "mode": "creer",
+  "note": ""
+ },
+ "codec": "avc",
+ "creeLe": 1798508346530,
+ "duree": 45,
+ "dureeReelle": 49.40739229024943,
+ "faits": [
+  {
+   "note": "D'autres zones du cœur peuvent prendre le relais, plus lentement.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "médecine/sciences",
+     "titre": "Article de médecine/sciences sur l'automatisme cardiaque (2026)",
+     "url": "https://www.medecinesciences.org/articles/medsci/pdf/2026/06/medsci20260051.pdf"
+    },
+    {
+     "confirme": true,
+     "organisme": "Cleveland Clinic",
+     "titre": "Heart Conduction System",
+     "url": "https://my.clevelandclinic.org/health/body/21648-heart-conduction-system"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Le nœud sinusal, situé dans l'oreillette droite, est le pacemaker naturel du cœur : ses cellules produisent spontanément des signaux électriques."
+  },
+  {
+   "note": "Moyennes d'une synthèse ; une repousse partielle des nerfs est possible avec le temps.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Springer",
+     "titre": "Chapitre sur la fréquence cardiaque après greffe du cœur",
+     "url": "https://link.springer.com/10.1007/978-3-319-43773-6_8"
+    },
+    {
+     "confirme": true,
+     "organisme": "Frontiers in Physiology",
+     "titre": "Étude de simulation du cœur greffé dénervé (2020)",
+     "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2020.579449/pdf"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Un cœur greffé, privé de ses connexions nerveuses, continue de battre : au repos, environ 95 battements par minute en moyenne, contre environ 66 chez des patients cardiaques non greffés."
+  },
+  {
+   "note": "Le rôle exact des canaux HCN4 dans la régulation de la fréquence est encore révisé.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Circulation Research",
+     "titre": "The role of the funny current in pacemaker activity",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20167941/"
+    },
+    {
+     "confirme": true,
+     "organisme": "Pflügers Archiv",
+     "titre": "Synthèse sur HCN4 et la fréquence cardiaque (2022)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9192375"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Entre deux battements, la tension électrique des cellules du nœud sinusal remonte lentement d'elle-même, notamment grâce au courant « funny » qui passe par des canaux de leur membrane, jusqu'à déclencher un nouveau signal."
+  },
+  {
+   "note": "Le modèle couplé est largement défendu, mais encore mis à l'épreuve.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "PubMed Central",
+     "titre": "Travaux sur l'horloge de membrane et l'horloge du calcium",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2837285"
+    },
+    {
+     "confirme": true,
+     "organisme": "PubMed Central",
+     "titre": "Travaux sur le système d'horloges couplées",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3768086"
+    }
+   ],
+   "statut": "debattu",
+   "texte": "La part respective de l'« horloge de membrane » et de l'« horloge du calcium » dans ce rythme est discutée ; beaucoup de travaux décrivent deux horloges couplées."
+  },
+  {
+   "note": "",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "NHLBI, NIH",
+     "titre": "Your Heart's Electrical System (page archivée)",
+     "url": "https://webarchive.library.unt.edu/eot2008/20090506060629/http:/www.nhlbi.nih.gov/health/dci/Diseases/hhw/hhw_electrical.html"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Le signal traverse les oreillettes, ralentit un instant au nœud auriculo-ventriculaire, puis gagne les ventricules, qui se contractent à leur tour."
+  },
+  {
+   "note": "",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "médecine/sciences",
+     "titre": "Article de médecine/sciences sur l'automatisme cardiaque (2026)",
+     "url": "https://www.medecinesciences.org/articles/medsci/pdf/2026/06/medsci20260051.pdf"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Le système nerveux module la fréquence : le nerf vague (parasympathique) la ralentit, le système sympathique l'accélère."
+  }
+ ],
+ "fichiers": {
+  "tiktok": {
+   "id": "255d66c1b1f566f506a682856383c861",
+   "ips": 60,
+   "le": 1798585616527,
+   "taille": 11972264
+  }
+ },
+ "garde": "« Tout seul » ne veut pas dire sans aucun contrôle : le cœur crée son propre rythme, mais le système nerveux en règle la vitesse.",
+ "id": "nuit01",
+ "majLe": 1798585616527,
+ "modifLe": 0,
+ "momentCle": true,
+ "momentLe": 36.95,
+ "musique": true,
+ "piste": "emotion",
+ "plateforme": "tiktok",
+ "plateformes": {
+  "tiktok": {
+   "commentaire": "Combien de battements as-tu comptés en une minute, au repos ?",
+   "description": "Ton cœur possède son propre générateur de rythme : le nœud sinusal, un petit amas de cellules dans l'oreillette droite. Le cerveau ne fait que régler l'allure. Le détail du mécanisme est encore débattu. Vidéo éducative, pas un avis médical.",
+   "hashtags": [
+    "#coeur",
+    "#science",
+    "#corpshumain",
+    "#biologie",
+    "#apprendresurtiktok"
+   ],
+   "titre": "Pourquoi ton cœur bat-il tout seul ?"
+  }
+ },
+ "rythme": 100,
+ "scenes": [
+  {
+   "anim": "particules",
+   "dessin": "un cœur qui bat, puis une silhouette de nuit et à l'aube",
+   "ecran": "Qui commande ton cœur ?",
+   "faits": [],
+   "id": "s0c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "accroche",
+   "source": "",
+   "svg": true,
+   "texte": "Qui donne à ton cœur l'ordre de battre, nuit et jour ?",
+   "verdict": "confirme",
+   "visuel": "un cœur qui bat, puis une silhouette de nuit et à l'aube"
+  },
+  {
+   "anim": "particules",
+   "dessin": "le cerveau, puis un cœur, des nerfs, un cœur qui bat",
+   "ecran": "Sans nerfs, il bat encore",
+   "faits": [
+    1
+   ],
+   "id": "s1c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Springer",
+   "svg": true,
+   "texte": "Pas ton cerveau : un cœur greffé, privé de ses nerfs, continue de battre.",
+   "verdict": "confirme",
+   "visuel": "le cerveau, puis un cœur, des nerfs, un cœur qui bat"
+  },
+  {
+   "anim": "particules",
+   "dessin": "cœur en coupe, le nœud sinusal brille en haut de l'oreillette droite",
+   "ecran": "Le nœud sinusal",
+   "faits": [
+    0
+   ],
+   "id": "s2c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "médecine/sciences",
+   "svg": true,
+   "texte": "Le secret est dans l'oreillette droite : un petit amas de cellules, le nœud sinusal.",
+   "verdict": "confirme",
+   "visuel": "cœur en coupe, le nœud sinusal brille en haut de l'oreillette droite"
+  },
+  {
+   "anim": "particules",
+   "dessin": "membrane en coupe, canaux ouverts et particules chargées qui entrent",
+   "ecran": "La tension monte, puis décharge",
+   "faits": [
+    2
+   ],
+   "id": "s3c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Circulation Research",
+   "svg": true,
+   "texte": "Dans leur membrane, des canaux s'ouvrent. Des particules chargées entrent, la tension monte, et la cellule se décharge.",
+   "verdict": "confirme",
+   "visuel": "membrane en coupe, canaux ouverts et particules chargées qui entrent"
+  },
+  {
+   "anim": "particules",
+   "dessin": "une horloge et ses rouages, puis un laboratoire",
+   "ecran": "Un mécanisme encore débattu",
+   "faits": [
+    3
+   ],
+   "id": "s4c",
+   "note": "Deux « horloges » de la cellule, membrane et calcium : leur part respective est discutée.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "PubMed Central",
+   "svg": true,
+   "texte": "Puis tout recommence, comme une horloge, au mécanisme encore débattu par les chercheurs.",
+   "verdict": "nuance",
+   "visuel": "une horloge et ses rouages, puis un laboratoire"
+  },
+  {
+   "anim": "particules",
+   "dessin": "cœur en coupe, le signal électrique descend des oreillettes aux ventricules",
+   "ecran": "Une vague dans le muscle",
+   "faits": [
+    4
+   ],
+   "id": "s5c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NHLBI, NIH",
+   "svg": true,
+   "texte": "Chaque décharge parcourt le muscle : les oreillettes se serrent, puis les ventricules, et le sang jaillit.",
+   "verdict": "confirme",
+   "visuel": "cœur en coupe, le signal électrique descend des oreillettes aux ventricules"
+  },
+  {
+   "anim": "particules",
+   "dessin": "un cœur, puis un cerveau et des nerfs",
+   "ecran": "Ton cœur se commande",
+   "faits": [
+    0,
+    5
+   ],
+   "id": "s6c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "conclusion",
+   "source": "médecine/sciences",
+   "svg": true,
+   "texte": "Ton cœur crée donc son rythme. Ton cerveau, par ses nerfs, le freine ou l'accélère.",
+   "verdict": "confirme",
+   "visuel": "un cœur, puis un cerveau et des nerfs"
+  },
+  {
+   "anim": "particules",
+   "dessin": "deux doigts posés sur un poignet, le pouls bat sous la peau",
+   "ecran": "Combien en une minute ?",
+   "faits": [],
+   "id": "s7c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "question",
+   "source": "",
+   "svg": true,
+   "texte": "Deux doigts sur ton poignet : combien de battements en une minute ?",
+   "verdict": "confirme",
+   "visuel": "deux doigts posés sur un poignet, le pouls bat sous la peau"
+  }
+ ],
+ "score": {
+  "accroche": {
+   "conseil": "Question directe ; un chiffre surprenant la renforcerait.",
+   "note": 15
+  },
+  "clarte": {
+   "conseil": "Le nom du nœud sinusal reste affiché à l'écran.",
+   "note": 16
+  },
+  "interet": {
+   "conseil": "L'exemple du cœur greffé surprend : le garder tôt.",
+   "note": 16
+  },
+  "partage": {
+   "conseil": "La question du pouls invite à répondre en commentaire.",
+   "note": 14
+  },
+  "retention": {
+   "conseil": "Le passage sur la membrane est le plus dense.",
+   "note": 14
+  }
+ },
+ "statut": "terminee",
+ "style": "cinema",
+ "sujet": "Pourquoi ton cœur bat-il tout seul, sans que tu y penses ?",
+ "tailleMax": 14500000,
+ "titre": "Pourquoi ton cœur bat-il tout seul, sans que tu y penses ?",
+ "vignette": "data:image/jpeg;base64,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",
+ "vitesse": 1,
+ "voix": "pote",
+ "voixPrete": {
+  "id": "f99092a6c1db8314ac1236c7b17f3473",
+  "scenes": {
+   "s0c": {
+    "a": 0.1,
+    "duree": 2.9226757369614513,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.78,
+      "mots": [
+       [
+        0.01,
+        0.12
+       ],
+       [
+        0.12,
+        0.3
+       ],
+       [
+        0.3,
+        0.43
+       ],
+       [
+        0.48,
+        0.61
+       ],
+       [
+        0.67,
+        0.82
+       ],
+       [
+        0.82,
+        1.26
+       ],
+       [
+        1.26,
+        1.42
+       ],
+       [
+        1.42,
+        1.79
+       ],
+       [
+        2.11,
+        2.29
+       ],
+       [
+        2.29,
+        2.54
+       ],
+       [
+        2.54,
+        2.78
+       ]
+      ],
+      "texte": "Qui donne à ton cœur l'ordre de battre, nuit et jour ?"
+     }
+    ],
+    "texte": "Qui donne à ton cœur l'ordre de battre, nuit et jour ?"
+   },
+   "s1c": {
+    "a": 3.122675736961451,
+    "duree": 4.8,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 4.73,
+      "mots": [
+       [
+        0.01,
+        0.1
+       ],
+       [
+        0.14,
+        0.26
+       ],
+       [
+        0.26,
+        0.64
+       ],
+       [
+        1.4,
+        1.5
+       ],
+       [
+        1.5,
+        1.8
+       ],
+       [
+        1.8,
+        2.31
+       ],
+       [
+        2.75,
+        3.08
+       ],
+       [
+        3.08,
+        3.16
+       ],
+       [
+        3.16,
+        3.36
+       ],
+       [
+        3.36,
+        3.67
+       ],
+       [
+        3.99,
+        4.3
+       ],
+       [
+        4.3,
+        4.46
+       ],
+       [
+        4.46,
+        4.73
+       ]
+      ],
+      "texte": "Pas ton cerveau : un cœur greffé, privé de ses nerfs, continue de battre."
+     }
+    ],
+    "texte": "Pas ton cerveau : un cœur greffé, privé de ses nerfs, continue de battre."
+   },
+   "s2c": {
+    "a": 8.022675736961451,
+    "duree": 5.578684807256236,
+    "phrases": [
+     {
+      "debut": 0.28,
+      "fin": 5.32,
+      "mots": [
+       [
+        0.28,
+        0.38
+       ],
+       [
+        0.38,
+        0.78
+       ],
+       [
+        0.78,
+        1.06
+       ],
+       [
+        1.06,
+        1.2
+       ],
+       [
+        1.2,
+        1.7
+       ],
+       [
+        1.7,
+        1.98
+       ],
+       [
+        2.8,
+        2.9
+       ],
+       [
+        2.9,
+        3.14
+       ],
+       [
+        3.14,
+        3.44
+       ],
+       [
+        3.44,
+        3.52
+       ],
+       [
+        3.52,
+        4.01
+       ],
+       [
+        4.48,
+        4.62
+       ],
+       [
+        4.62,
+        4.94
+       ],
+       [
+        4.94,
+        5.32
+       ]
+      ],
+      "texte": "Le secret est dans l'oreillette droite : un petit amas de cellules, le nœud sinusal."
+     }
+    ],
+    "texte": "Le secret est dans l'oreillette droite : un petit amas de cellules, le nœud sinusal."
+   },
+   "s3c": {
+    "a": 13.701360544217687,
+    "duree": 7.573333333333333,
+    "phrases": [
+     {
+      "debut": 0.28,
+      "fin": 2.63,
+      "mots": [
+       [
+        0.28,
+        0.44
+       ],
+       [
+        0.44,
+        0.62
+       ],
+       [
+        0.62,
+        1.12
+       ],
+       [
+        1.63,
+        1.84
+       ],
+       [
+        1.89,
+        2.16
+       ],
+       [
+        2.16,
+        2.63
+       ]
+      ],
+      "texte": "Dans leur membrane, des canaux s'ouvrent."
+     },
+     {
+      "debut": 3.36,
+      "fin": 7.4,
+      "mots": [
+       [
+        3.36,
+        3.5
+       ],
+       [
+        3.5,
+        4.08
+       ],
+       [
+        4.08,
+        4.5
+       ],
+       [
+        4.5,
+        4.86
+       ],
+       [
+        5.1,
+        5.22
+       ],
+       [
+        5.29,
+        5.58
+       ],
+       [
+        5.58,
+        5.86
+       ],
+       [
+        6.34,
+        6.37
+       ],
+       [
+        6.34,
+        6.48
+       ],
+       [
+        6.48,
+        6.88
+       ],
+       [
+        6.88,
+        7.02
+       ],
+       [
+        7.02,
+        7.4
+       ]
+      ],
+      "texte": "Des particules chargées entrent, la tension monte, et la cellule se décharge."
+     }
+    ],
+    "texte": "Dans leur membrane, des canaux s'ouvrent. Des particules chargées entrent, la tension monte, et la cellule se décharge."
+   },
+   "s4c": {
+    "a": 21.37469387755102,
+    "duree": 5.258684807256236,
+    "phrases": [
+     {
+      "debut": 0.35,
+      "fin": 5.18,
+      "mots": [
+       [
+        0.35,
+        0.46
+       ],
+       [
+        0.46,
+        0.72
+       ],
+       [
+        0.72,
+        1.36
+       ],
+       [
+        1.83,
+        1.94
+       ],
+       [
+        1.94,
+        2.08
+       ],
+       [
+        2.08,
+        2.53
+       ],
+       [
+        2.9,
+        2.98
+       ],
+       [
+        2.98,
+        3.57
+       ],
+       [
+        3.65,
+        3.82
+       ],
+       [
+        3.82,
+        4.44
+       ],
+       [
+        4.5,
+        4.58
+       ],
+       [
+        4.58,
+        4.72
+       ],
+       [
+        4.72,
+        5.18
+       ]
+      ],
+      "texte": "Puis tout recommence, comme une horloge, au mécanisme encore débattu par les chercheurs."
+     }
+    ],
+    "texte": "Puis tout recommence, comme une horloge, au mécanisme encore débattu par les chercheurs."
+   },
+   "s5c": {
+    "a": 26.733378684807256,
+    "duree": 6.016009070294785,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 5.98,
+      "mots": [
+       [
+        0.02,
+        0.38
+       ],
+       [
+        0.38,
+        0.82
+       ],
+       [
+        0.82,
+        1.26
+       ],
+       [
+        1.26,
+        1.4
+       ],
+       [
+        1.4,
+        1.72
+       ],
+       [
+        2.35,
+        2.46
+       ],
+       [
+        2.46,
+        2.89
+       ],
+       [
+        2.94,
+        3.1
+       ],
+       [
+        3.1,
+        3.55
+       ],
+       [
+        3.93,
+        4.04
+       ],
+       [
+        4.04,
+        4.18
+       ],
+       [
+        4.18,
+        4.82
+       ],
+       [
+        5.22,
+        5.3
+       ],
+       [
+        5.3,
+        5.42
+       ],
+       [
+        5.42,
+        5.62
+       ],
+       [
+        5.62,
+        5.98
+       ]
+      ],
+      "texte": "Chaque décharge parcourt le muscle : les oreillettes se serrent, puis les ventricules, et le sang jaillit."
+     }
+    ],
+    "texte": "Chaque décharge parcourt le muscle : les oreillettes se serrent, puis les ventricules, et le sang jaillit."
+   },
+   "s6c": {
+    "a": 32.84938775510204,
+    "duree": 5.76,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 1.74,
+      "mots": [
+       [
+        0.01,
+        0.1
+       ],
+       [
+        0.1,
+        0.44
+       ],
+       [
+        0.44,
+        0.84
+       ],
+       [
+        0.84,
+        0.96
+       ],
+       [
+        0.96,
+        1.24
+       ],
+       [
+        1.24,
+        1.74
+       ]
+      ],
+      "texte": "Ton cœur crée donc son rythme."
+     },
+     {
+      "debut": 2.3,
+      "fin": 5.68,
+      "mots": [
+       [
+        2.3,
+        2.38
+       ],
+       [
+        2.38,
+        2.94
+       ],
+       [
+        3.31,
+        3.42
+       ],
+       [
+        3.42,
+        3.62
+       ],
+       [
+        3.62,
+        3.95
+       ],
+       [
+        4.31,
+        4.42
+       ],
+       [
+        4.42,
+        4.88
+       ],
+       [
+        4.88,
+        5.12
+       ],
+       [
+        5.12,
+        5.68
+       ]
+      ],
+      "texte": "Ton cerveau, par ses nerfs, le freine ou l'accélère."
+     }
+    ],
+    "texte": "Ton cœur crée donc son rythme. Ton cerveau, par ses nerfs, le freine ou l'accélère."
+   },
+   "s7c": {
+    "a": 38.70938775510204,
+    "duree": 4.448004535147392,
+    "phrases": [
+     {
+      "debut": 0.3,
+      "fin": 4.22,
+      "mots": [
+       [
+        0.3,
+        0.6
+       ],
+       [
+        0.6,
+        0.86
+       ],
+       [
+        0.86,
+        1.02
+       ],
+       [
+        1.02,
+        1.2
+       ],
+       [
+        1.2,
+        1.62
+       ],
+       [
+        2.54,
+        2.8
+       ],
+       [
+        2.8,
+        3.06
+       ],
+       [
+        3.06,
+        3.52
+       ],
+       [
+        3.52,
+        3.78
+       ],
+       [
+        3.78,
+        3.92
+       ],
+       [
+        3.92,
+        4.22
+       ]
+      ],
+      "texte": "Deux doigts sur ton poignet : combien de battements en une minute ?"
+     }
+    ],
+    "texte": "Deux doigts sur ton poignet : combien de battements en une minute ?"
+   }
+  },
+  "vitesse": 1,
+  "voix": "pote"
+ },
+ "volume": 0.55,
+ "web": true
+}

@@ -1,0 +1,1007 @@
+{
+ "accroche": "",
+ "animeLe": 1798566052627,
+ "bruitages": true,
+ "categorie": "Phénomènes physiques",
+ "cloud": {
+  "ancien": "c7c9a08cf2fd6e0bb48a18c8165a58f3",
+  "demandeLe": 1798512286102,
+  "etape": "export",
+  "etat": "termine",
+  "majLe": 1798584481029,
+  "mode": "creer",
+  "note": ""
+ },
+ "codec": "avc",
+ "creeLe": 1798512286102,
+ "duree": 45,
+ "dureeReelle": 45.62009070294785,
+ "faits": [
+  {
+   "note": "Le noyau externe, bien plus profond, est liquide, mais il n'alimente pas directement les volcans.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "University of Saskatchewan",
+     "titre": "Magma and How It Forms",
+     "url": "https://openpress.usask.ca/physicalgeology/?p=2057"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Le manteau terrestre est solide, à l'exception de petites quantités de roche fondue dans sa partie supérieure, malgré sa température très élevée : la pression l'empêche de fondre."
+  },
+  {
+   "note": "D'autres mécanismes existent, comme l'apport de chaleur.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "University of Saskatchewan",
+     "titre": "Magma and How It Forms",
+     "url": "https://openpress.usask.ca/physicalgeology/?p=2057"
+    },
+    {
+     "confirme": true,
+     "organisme": "Smith College",
+     "titre": "Evidence for Decompression Melting",
+     "url": "https://www.science.smith.edu/~jbrady/petrology/igrocks-topics/where-why/where-page04.php"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Le magma naît d'une fusion partielle : quand la roche chaude remonte et que la pression baisse, ou quand de l'eau abaisse sa température de fusion."
+  },
+  {
+   "note": "",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "USGS",
+     "titre": "How do volcanoes erupt?",
+     "url": "https://www.usgs.gov/faqs/how-do-volcanoes-erupt?page=1"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Moins dense que la roche solide qui l'entoure, le magma monte et s'accumule dans des réservoirs."
+  },
+  {
+   "note": "Une étude de 2020 défend l'existence de grandes chambres très liquides pour certains magmas basaltiques.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Imperial College London",
+     "titre": "Volcanoes fed by 'mush' reservoirs rather than molten magma chambers",
+     "url": "https://www.imperial.ac.uk/news/189371/volcanoes-mush-reservoirs-rather-than-molten/"
+    },
+    {
+     "confirme": true,
+     "organisme": "Phys.org",
+     "titre": "State of magma in crustal reservoirs",
+     "url": "https://phys.org/news/2020-06-state-magma-crustal-reservoirs.pdf"
+    }
+   ],
+   "statut": "debattu",
+   "texte": "Beaucoup de réservoirs seraient surtout faits de cristaux avec du magma liquide dans les interstices, plutôt que de grandes poches liquides."
+  },
+  {
+   "note": "La bouteille de soda est une analogie utilisée par l'USGS.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "USGS",
+     "titre": "The Nature of Volcanoes",
+     "url": "https://pubs.usgs.gov/gip/volc/nature.html"
+    },
+    {
+     "confirme": true,
+     "organisme": "USGS",
+     "titre": "Soda Bottle Volcano",
+     "url": "https://pubs.usgs.gov/gip/19/downloads/Chapter_1/Activities/SodaBottle_volcano.pdf"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "En profondeur, la pression garde les gaz dissous dans le magma ; près de la surface, elle baisse, des bulles se forment et grossissent fortement."
+  },
+  {
+   "note": "Le style dépend aussi de la quantité de gaz et de la teneur en cristaux.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "USGS",
+     "titre": "How do volcanoes erupt?",
+     "url": "https://www.usgs.gov/faqs/how-do-volcanoes-erupt?page=1"
+    },
+    {
+     "confirme": true,
+     "organisme": "British Geological Survey",
+     "titre": "Eruption styles",
+     "url": "https://www.bgs.ac.uk/discoveringGeology/hazards/volcanoes/eruptions.html"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Dans un magma fluide, les gaz s'échappent facilement et la lave coule ; dans un magma épais, ils restent piégés, la pression monte et l'éruption peut être explosive."
+  },
+  {
+   "note": "Le rôle exact des gaz déjà séparés du magma dans le déclenchement reste étudié.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Nature Reviews",
+     "titre": "Caricchi et al. 2021, Nature Reviews Earth & Environment",
+     "url": "https://www.nature.com/articles/s43017-021-00174-8.pdf"
+    },
+    {
+     "confirme": true,
+     "organisme": "University of Oxford",
+     "titre": "Magmatic volatile content and the overpressure 'sweet spot'",
+     "url": "https://www.earth.ox.ac.uk/node/3737531"
+    }
+   ],
+   "statut": "debattu",
+   "texte": "L'arrivée de nouveau magma est considérée comme le principal moteur de la mise sous pression des réservoirs ; prévoir l'éruption reste un grand défi."
+  }
+ ],
+ "fichiers": {
+  "tiktok": {
+   "id": "ff89eaf2d0bf441d6700b2323c3a76a9",
+   "ips": 60,
+   "le": 1798584481029,
+   "taille": 11194625
+  }
+ },
+ "garde": "On imagine souvent un océan de lave sous nos pieds : en réalité, le manteau est presque entièrement solide.",
+ "id": "nuit13",
+ "majLe": 1798584481029,
+ "modifLe": 0,
+ "momentCle": true,
+ "momentLe": 35.18,
+ "musique": true,
+ "piste": "emotion",
+ "plateforme": "tiktok",
+ "plateformes": {
+  "tiktok": {
+   "commentaire": "Quel volcan rêverais-tu de voir ?",
+   "description": "Non, il n'y a pas d'océan de lave sous tes pieds. Ce qui réveille un volcan, c'est du magma plus léger que la roche, et des gaz qui font comme dans une bouteille de soda. Sources : USGS, British Geological Survey, Nature Reviews.",
+   "hashtags": [
+    "#volcan",
+    "#science",
+    "#geologie",
+    "#apprendresurtiktok",
+    "#terre"
+   ],
+   "titre": "Pourquoi un volcan entre-t-il en éruption ?"
+  }
+ },
+ "rythme": 100,
+ "scenes": [
+  {
+   "anim": "particules",
+   "dessin": "Une montagne calme, puis l'éruption",
+   "ecran": "Pourquoi ça explose ?",
+   "faits": [],
+   "id": "s0c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "accroche",
+   "source": "",
+   "svg": true,
+   "texte": "Pourquoi une montagne tranquille se met-elle à cracher de la lave ?",
+   "verdict": "confirme",
+   "visuel": "Une montagne calme, puis l'éruption"
+  },
+  {
+   "anim": "particules",
+   "dessin": "La Terre en coupe",
+   "ecran": "Le manteau est solide",
+   "faits": [
+    0
+   ],
+   "id": "s1c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Saskatchewan",
+   "svg": true,
+   "texte": "Sous tes pieds, pas d'océan de lave : le manteau est presque entièrement solide.",
+   "verdict": "confirme",
+   "visuel": "La Terre en coupe"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Des grains de roche, du magma entre eux",
+   "ecran": "La roche fond un peu",
+   "faits": [
+    1
+   ],
+   "id": "s2c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Saskatchewan",
+   "svg": true,
+   "texte": "Par endroits, sa roche fond un peu : voilà le magma.",
+   "verdict": "confirme",
+   "visuel": "Des grains de roche, du magma entre eux"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Le volcan en coupe, chambre et cheminée",
+   "ecran": "Il monte",
+   "faits": [
+    2,
+    3
+   ],
+   "id": "s3c",
+   "note": "Beaucoup de réservoirs seraient surtout une bouillie de cristaux.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "USGS",
+   "svg": true,
+   "texte": "Plus léger que la roche, il monte, et s'accumule sous le volcan.",
+   "verdict": "confirme",
+   "visuel": "Le volcan en coupe, chambre et cheminée"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Une bouteille de soda qui mousse",
+   "ecran": "Comme un soda",
+   "faits": [
+    4
+   ],
+   "id": "s4c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "USGS",
+   "svg": true,
+   "texte": "Du gaz y est dissous, comme dans un soda. Ouvre-le : les bulles jaillissent.",
+   "verdict": "confirme",
+   "visuel": "Une bouteille de soda qui mousse"
+  },
+  {
+   "anim": "particules",
+   "dessin": "La cheminée en coupe, des bulles qui grossissent",
+   "ecran": "Les bulles poussent",
+   "faits": [
+    4
+   ],
+   "id": "s5c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "USGS",
+   "svg": true,
+   "texte": "Dans la cheminée aussi, les bulles gonflent et poussent le magma.",
+   "verdict": "confirme",
+   "visuel": "La cheminée en coupe, des bulles qui grossissent"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Coulée de lave, puis dôme où le gaz est piégé",
+   "ecran": "Couler ou exploser",
+   "faits": [
+    5
+   ],
+   "id": "s6c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "USGS",
+   "svg": true,
+   "texte": "Magma fluide : la lave coule. Magma pâteux : le gaz reste piégé, et tout peut exploser.",
+   "verdict": "confirme",
+   "visuel": "Coulée de lave, puis dôme où le gaz est piégé"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Volcan en éruption",
+   "ecran": "La roche cède",
+   "faits": [
+    4,
+    6
+   ],
+   "id": "s7c",
+   "note": "Le déclencheur exact varie et reste étudié.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "conclusion",
+   "source": "USGS",
+   "svg": true,
+   "texte": "Un volcan se réveille donc quand la pression fait céder la roche. Le moment exact reste difficile à prévoir.",
+   "verdict": "nuance",
+   "visuel": "Volcan en éruption"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Quelqu'un face au ciel",
+   "ecran": "Quel volcan veux-tu voir ?",
+   "faits": [],
+   "id": "s8c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "question",
+   "source": "",
+   "svg": true,
+   "texte": "Et toi, quel volcan veux-tu voir ?",
+   "verdict": "confirme",
+   "visuel": "Quelqu'un face au ciel"
+  }
+ ],
+ "score": {
+  "accroche": {
+   "conseil": "Garder l'éruption dès les premières secondes.",
+   "note": 15
+  },
+  "clarte": {
+   "conseil": "Un mécanisme par scène.",
+   "note": 16
+  },
+  "interet": {
+   "conseil": "L'idée fausse de l'océan de lave surprend.",
+   "note": 16
+  },
+  "partage": {
+   "conseil": "Inviter à citer un volcan.",
+   "note": 13
+  },
+  "retention": {
+   "conseil": "La bouteille de soda relance l'attention au milieu.",
+   "note": 14
+  }
+ },
+ "statut": "terminee",
+ "style": "cinema",
+ "sujet": "Pourquoi un volcan entre-t-il en éruption ?",
+ "tailleMax": 14500000,
+ "titre": "Pourquoi un volcan entre-t-il en éruption ?",
+ "vignette": "data:image/jpeg;base64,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l0EapqLI8p8s7omRuzPAjY1pIJDh3PBP3dl8dmzjMzpso48EHiu3eFC2mM4qgPsXR0vqDL03Cdg+z4eZhuf4ggyot7WO9Rzx+vVNTX1ul6fi6bqHUkGBlDIxnabvjcHh+0EP90kd6IP4I7SGa1jdGYc0jmQ+wyPk2mnEBsXAPx4XycfU2qR5WoZNYr36hF4MgMZAY3kDaARXfztQOptWb9FGN8ETtKjMcDmMNvBDQd9kg8N8qTV13Nf0XSoNHlzNP8HFyoJg0Y7M4T+OwkC+TYdzdD0PdeXpnT9wyszK03IldA/w2SDNGNFHYF28EG+fK1ztS6jzNQgEAxcHEiMniyDGg2mR/qSbTB6kzsPBnwjBh5UEsni7cmLdsfxyKIHl5pqdvL29U6E3SNcGJpbHSY8kDZmtdIDssuFAnuOFyfY83/Df9xq9OodS6hqWc3My2YwlbCIR4bHAEAk2bPfkrz/TGT/JF9x/NZmbezM2tvhX2PN/w3/cao9jzv8ADf52q/0xkfyRfcfzT6XyP5IvuP5p2sne6nsWd/h/84/NR7Fnf4f/ADj81p9L5H8kX3H81B1bIP8ADH9x/NO1jtdz1KhFVSiIgIiICIiAiIglFCIJRFCCUREBERAREQERQglEUICIiAiIgIiICIiAoREBERAREQSihEEoiICIiAiIgIiICIiCVCIgIiIJUIiAiIgIiICIiAihEBERARERRFClAREQEREQUqEQSihSgIiICIiAiIgIiICIiAiIgIiICKEQSoREBERARERRERBCIiCUUKUBERAREQEREQREQEREBSoRBKKEQSihEBERAREQEREBERFEREBFCICIiAiIgIiIClQiCUREBERAREQEREBERAREQEREBERAREQEREBFClBClQiAiIgIiIIUqEQSihSgIiICIiCVCIgKVCIJRQiCUUIglERARFCCUUIglFCIJUIiAiIgIiICIoQSoREBERAREQSihEEooRBKIiAiIgIiICIiAiIgIiICIiAiIgIiICKEQSoREBERAREQEREBERAREQEREBERAREQSihEEooRBKKEQSihEEqERAREQEREBERAREQEREBERB//2Q==",
+ "vitesse": 1,
+ "voix": "pote",
+ "voixPrete": {
+  "id": "151e7d224ef386f632eadfebaedfa25f",
+  "scenes": {
+   "s0c": {
+    "a": 0.1,
+    "duree": 2.762675736961451,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.68,
+      "mots": [
+       [
+        0.01,
+        0.22
+       ],
+       [
+        0.22,
+        0.42
+       ],
+       [
+        0.42,
+        0.8
+       ],
+       [
+        0.8,
+        1.28
+       ],
+       [
+        1.28,
+        1.46
+       ],
+       [
+        1.46,
+        1.74
+       ],
+       [
+        1.74,
+        1.84
+       ],
+       [
+        1.84,
+        2.22
+       ],
+       [
+        2.22,
+        2.29
+       ],
+       [
+        2.29,
+        2.42
+       ],
+       [
+        2.42,
+        2.68
+       ]
+      ],
+      "texte": "Pourquoi une montagne tranquille se met-elle à cracher de la lave ?"
+     }
+    ],
+    "texte": "Pourquoi une montagne tranquille se met-elle à cracher de la lave ?"
+   },
+   "s1c": {
+    "a": 2.9626757369614514,
+    "duree": 4.778684807256236,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 4.68,
+      "mots": [
+       [
+        0.02,
+        0.27
+       ],
+       [
+        0.3,
+        0.41
+       ],
+       [
+        0.48,
+        0.74
+       ],
+       [
+        1.16,
+        1.26
+       ],
+       [
+        1.26,
+        1.72
+       ],
+       [
+        1.72,
+        1.8
+       ],
+       [
+        1.8,
+        2.14
+       ],
+       [
+        2.52,
+        2.6
+       ],
+       [
+        2.6,
+        3.1
+       ],
+       [
+        3.12,
+        3.2
+       ],
+       [
+        3.27,
+        3.54
+       ],
+       [
+        3.58,
+        4.16
+       ],
+       [
+        4.16,
+        4.68
+       ]
+      ],
+      "texte": "Sous tes pieds, pas d'océan de lave : le manteau est presque entièrement solide."
+     }
+    ],
+    "texte": "Sous tes pieds, pas d'océan de lave : le manteau est presque entièrement solide."
+   },
+   "s2c": {
+    "a": 7.841360544217687,
+    "duree": 3.082675736961451,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 3.02,
+      "mots": [
+       [
+        0.01,
+        0.16
+       ],
+       [
+        0.16,
+        0.55
+       ],
+       [
+        0.83,
+        1.02
+       ],
+       [
+        1.02,
+        1.32
+       ],
+       [
+        1.32,
+        1.54
+       ],
+       [
+        1.54,
+        1.68
+       ],
+       [
+        1.74,
+        1.86
+       ],
+       [
+        2.25,
+        2.5
+       ],
+       [
+        2.5,
+        2.68
+       ],
+       [
+        2.68,
+        3.02
+       ]
+      ],
+      "texte": "Par endroits, sa roche fond un peu : voilà le magma."
+     }
+    ],
+    "texte": "Par endroits, sa roche fond un peu : voilà le magma."
+   },
+   "s3c": {
+    "a": 11.024036281179137,
+    "duree": 3.7120181405895694,
+    "phrases": [
+     {
+      "debut": 0.06,
+      "fin": 3.47,
+      "mots": [
+       [
+        0.06,
+        0.14
+       ],
+       [
+        0.14,
+        0.46
+       ],
+       [
+        0.46,
+        0.57
+       ],
+       [
+        0.57,
+        0.72
+       ],
+       [
+        0.72,
+        1.1
+       ],
+       [
+        1.43,
+        1.54
+       ],
+       [
+        1.54,
+        1.85
+       ],
+       [
+        2.33,
+        2.4
+       ],
+       [
+        2.4,
+        3
+       ],
+       [
+        3,
+        3.16
+       ],
+       [
+        3.16,
+        3.28
+       ],
+       [
+        3.28,
+        3.47
+       ]
+      ],
+      "texte": "Plus léger que la roche, il monte, et s'accumule sous le volcan."
+     }
+    ],
+    "texte": "Plus léger que la roche, il monte, et s'accumule sous le volcan."
+   },
+   "s4c": {
+    "a": 14.836054421768708,
+    "duree": 5.429342403628118,
+    "phrases": [
+     {
+      "debut": 0.24,
+      "fin": 2.66,
+      "mots": [
+       [
+        0.24,
+        0.4
+       ],
+       [
+        0.4,
+        0.68
+       ],
+       [
+        0.68,
+        0.86
+       ],
+       [
+        0.86,
+        0.98
+       ],
+       [
+        0.98,
+        1.38
+       ],
+       [
+        1.91,
+        2.04
+       ],
+       [
+        2.04,
+        2.22
+       ],
+       [
+        2.22,
+        2.4
+       ],
+       [
+        2.4,
+        2.66
+       ]
+      ],
+      "texte": "Du gaz y est dissous, comme dans un soda."
+     },
+     {
+      "debut": 3.42,
+      "fin": 5.39,
+      "mots": [
+       [
+        3.42,
+        3.84
+       ],
+       [
+        4.48,
+        4.62
+       ],
+       [
+        4.62,
+        4.96
+       ],
+       [
+        4.96,
+        5.39
+       ]
+      ],
+      "texte": "Ouvre-le : les bulles jaillissent."
+     }
+    ],
+    "texte": "Du gaz y est dissous, comme dans un soda. Ouvre-le : les bulles jaillissent."
+   },
+   "s5c": {
+    "a": 20.365396825396825,
+    "duree": 3.1360090702947847,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 3.04,
+      "mots": [
+       [
+        0.01,
+        0.14
+       ],
+       [
+        0.14,
+        0.26
+       ],
+       [
+        0.26,
+        0.68
+       ],
+       [
+        0.68,
+        0.92
+       ],
+       [
+        1.4,
+        1.5
+       ],
+       [
+        1.5,
+        1.82
+       ],
+       [
+        1.82,
+        2.22
+       ],
+       [
+        2.24,
+        2.33
+       ],
+       [
+        2.42,
+        2.64
+       ],
+       [
+        2.65,
+        2.7
+       ],
+       [
+        2.7,
+        3.04
+       ]
+      ],
+      "texte": "Dans la cheminée aussi, les bulles gonflent et poussent le magma."
+     }
+    ],
+    "texte": "Dans la cheminée aussi, les bulles gonflent et poussent le magma."
+   },
+   "s6c": {
+    "a": 23.60140589569161,
+    "duree": 6.826666666666667,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.24,
+      "mots": [
+       [
+        0.01,
+        0.44
+       ],
+       [
+        0.44,
+        0.94
+       ],
+       [
+        1.46,
+        1.64
+       ],
+       [
+        1.64,
+        1.94
+       ],
+       [
+        1.94,
+        2.24
+       ]
+      ],
+      "texte": "Magma fluide : la lave coule."
+     },
+     {
+      "debut": 2.89,
+      "fin": 6.78,
+      "mots": [
+       [
+        2.89,
+        3.28
+       ],
+       [
+        3.28,
+        3.7
+       ],
+       [
+        4.09,
+        4.22
+       ],
+       [
+        4.22,
+        4.42
+       ],
+       [
+        4.42,
+        4.69
+       ],
+       [
+        4.75,
+        5.31
+       ],
+       [
+        5.74,
+        5.8
+       ],
+       [
+        5.92,
+        6.04
+       ],
+       [
+        6.04,
+        6.2
+       ],
+       [
+        6.2,
+        6.78
+       ]
+      ],
+      "texte": "Magma pâteux : le gaz reste piégé, et tout peut exploser."
+     }
+    ],
+    "texte": "Magma fluide : la lave coule. Magma pâteux : le gaz reste piégé, et tout peut exploser."
+   },
+   "s7c": {
+    "a": 30.528072562358275,
+    "duree": 6.058684807256236,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 3.03,
+      "mots": [
+       [
+        0.02,
+        0.12
+       ],
+       [
+        0.12,
+        0.3
+       ],
+       [
+        0.37,
+        0.62
+       ],
+       [
+        0.62,
+        0.98
+       ],
+       [
+        0.98,
+        1.18
+       ],
+       [
+        1.18,
+        1.5
+       ],
+       [
+        1.5,
+        1.64
+       ],
+       [
+        1.7,
+        2.06
+       ],
+       [
+        2.06,
+        2.24
+       ],
+       [
+        2.24,
+        2.56
+       ],
+       [
+        2.56,
+        2.68
+       ],
+       [
+        2.68,
+        3.03
+       ]
+      ],
+      "texte": "Un volcan se réveille donc quand la pression fait céder la roche."
+     },
+     {
+      "debut": 3.69,
+      "fin": 5.84,
+      "mots": [
+       [
+        3.69,
+        3.78
+       ],
+       [
+        3.78,
+        4
+       ],
+       [
+        4,
+        4.44
+       ],
+       [
+        4.49,
+        4.8
+       ],
+       [
+        4.8,
+        5.4
+       ],
+       [
+        5.4,
+        5.52
+       ],
+       [
+        5.56,
+        5.84
+       ]
+      ],
+      "texte": "Le moment exact reste difficile à prévoir."
+     }
+    ],
+    "texte": "Un volcan se réveille donc quand la pression fait céder la roche. Le moment exact reste difficile à prévoir."
+   },
+   "s8c": {
+    "a": 36.68675736961451,
+    "duree": 2.1333333333333333,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 1.96,
+      "mots": [
+       [
+        0.01,
+        0.08
+       ],
+       [
+        0.15,
+        0.39
+       ],
+       [
+        0.81,
+        0.94
+       ],
+       [
+        0.94,
+        1.36
+       ],
+       [
+        1.36,
+        1.72
+       ],
+       [
+        1.72,
+        1.96
+       ]
+      ],
+      "texte": "Et toi, quel volcan veux-tu voir ?"
+     }
+    ],
+    "texte": "Et toi, quel volcan veux-tu voir ?"
+   }
+  },
+  "vitesse": 1,
+  "voix": "pote"
+ },
+ "volume": 0.55,
+ "web": true
+}

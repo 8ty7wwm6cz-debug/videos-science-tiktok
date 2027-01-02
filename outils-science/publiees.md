@@ -10,7 +10,7 @@ Sujets à ne pas refaire, en plus de ceux encore présents dans l'application.
 5 janv. : coupure, ciel bleu, cerveau qui économise, sang rouge
 6 janv. : nuit blanche, galaxies plus rapides que la lumière, apnée, énergie des cellules
 7 janv. : mer salée, pieuvre, temps qui accélère avec l'âge, avion
-8 janv. : voix enregistrée, illusion de la Lune à l’horizon, ronronnement des chats (c), micro-ondes (d)
+8 janv. : voix enregistrée, illusion de la Lune à l’horizon, ronronnement des chats, micro-ondes
 
 ## Effacées de l'application
-Aucune.
+2 janv. (publiées ; vidéo sm-<id>.mp4 et fiche fiches/<id>.json gardées ici) : rêves oubliés (nuit26), Pluton (nuit32), volcan (nuit13), aimant (nuit43), galaxies (nuit35), cœur (nuit01), intrication (complexe1)

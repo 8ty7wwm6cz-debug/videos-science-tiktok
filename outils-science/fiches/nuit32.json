@@ -1,0 +1,1013 @@
+{
+ "accroche": "",
+ "animeLe": 1798593027144,
+ "bruitages": true,
+ "categorie": "Espace et univers",
+ "cloud": {
+  "ancien": "48c02d976a74aee77d13b1a7423008a3",
+  "demandeLe": 1798519482745,
+  "etape": "export",
+  "etat": "termine",
+  "majLe": 1798594087151,
+  "mode": "creer",
+  "note": ""
+ },
+ "codec": "avc",
+ "creeLe": 1798519482745,
+ "duree": 45,
+ "dureeReelle": 46.32875283446713,
+ "faits": [
+  {
+   "note": "C'est une convention adoptée par un vote, pas une découverte sur la nature de Pluton. La règle vise le système solaire.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "NASA NSSDCA",
+     "titre": "Résolution de l'UAI du 24 août 2006 sur la définition d'une planète",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/text/pluto_iau_res_20060824.txt"
+    },
+    {
+     "confirme": true,
+     "organisme": "Union astronomique internationale",
+     "titre": "iau0603 — Press Release",
+     "url": "https://www.iau.org/news/pressreleases/detail/iau0603"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "En août 2006, l'Union astronomique internationale a défini une planète du système solaire par trois conditions : tourner autour du Soleil, avoir assez de masse pour être presque ronde, avoir fait le ménage dans le voisinage de son orbite. Pluton ne remplit pas la troisième et devient une planète naine."
+  },
+  {
+   "note": "",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "Pluto Facts",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+    },
+    {
+     "confirme": true,
+     "organisme": "American Physical Society",
+     "titre": "This Month in Physics History : Tombaugh, 1930",
+     "url": "https://www.aps.org/apsnews/2009/03/tombaugh-discovery-pluto-1930"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Découverte en 1930, Pluton a longtemps été considérée comme la neuvième planète. Elle a été reclassée après la découverte de mondes semblables dans la ceinture de Kuiper, au-delà de Neptune."
+  },
+  {
+   "note": "",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "NASA",
+     "titre": "Pluto Facts",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts"
+    },
+    {
+     "confirme": true,
+     "organisme": "The Planetary Society",
+     "titre": "Pluto, the Kuiper Belt's most famous dwarf planet",
+     "url": "https://www.planetary.org/worlds/pluto"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Pluton mesure environ 2 377 kilomètres de diamètre, soit à peu près deux tiers de celui de la Lune."
+  },
+  {
+   "note": "Sa masse a été mesurée en 2007, après le vote. Éris est plus massive, mais très légèrement plus petite en diamètre.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "NASA Hubble",
+     "titre": "Astronomers Measure Mass of Largest Dwarf Planet",
+     "url": "https://science.nasa.gov/missions/hubble/astronomers-measure-mass-of-largest-dwarf-planet/"
+    },
+    {
+     "confirme": true,
+     "organisme": "Caltech",
+     "titre": "Dwarf planet known as Eris is more massive than Pluto",
+     "url": "https://www.pma.caltech.edu/news/dwarf-planet-known-eris-more-massive-pluto-new-data-shows-1293"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Éris, dont la découverte a été annoncée en 2005, est environ 1,27 fois plus massive que Pluton."
+  },
+  {
+   "note": "Avec une telle définition, le système solaire compterait environ 110 planètes. La définition officielle n'a pas changé.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "University of Central Florida",
+     "titre": "Pluto planet research",
+     "url": "https://www.ucf.edu/news/pluto-planet-research/"
+    },
+    {
+     "confirme": true,
+     "organisme": "Johns Hopkins University",
+     "titre": "Make Pluto a planet again",
+     "url": "https://hub.jhu.edu/2017/03/16/make-pluto-a-planet-again"
+    }
+   ],
+   "statut": "debattu",
+   "texte": "Des chercheurs contestent la règle du voisinage et proposent de définir une planète par ses propriétés propres, notamment une forme ronde due à sa gravité."
+  }
+ ],
+ "fichiers": {
+  "tiktok": {
+   "id": "1c1dd0976f959afc9b4dc0025c805940",
+   "ips": 60,
+   "le": 1798594087151,
+   "taille": 10992048
+  }
+ },
+ "garde": "Pluton n'a ni disparu ni changé : c'est la définition du mot planète qui a été fixée par un vote en 2006. Ce choix est officiel, mais des chercheurs le contestent encore.",
+ "id": "nuit32",
+ "majLe": 1798594087151,
+ "modifLe": 0,
+ "momentCle": true,
+ "momentLe": 30.61,
+ "musique": true,
+ "piste": "emotion",
+ "plateforme": "tiktok",
+ "plateformes": {
+  "tiktok": {
+   "commentaire": "Huit ou neuf planètes : tu es dans quelle équipe ?",
+   "description": "Pluton n'a pas changé, c'est notre définition qui a changé. En 2006, les astronomes ont voté trois conditions, et Pluton n'en remplit que deux. Un choix officiel, mais encore débattu.",
+   "hashtags": [
+    "#pluton",
+    "#espace",
+    "#astronomie",
+    "#science",
+    "#apprendresurtiktok"
+   ],
+   "titre": "Pourquoi Pluton n'est-elle plus une planète ?"
+  }
+ },
+ "rythme": 100,
+ "scenes": [
+  {
+   "anim": "particules",
+   "dessin": "Pluton et sa grande plaine claire en forme de cœur",
+   "ecran": "Pluton, rayée de la liste ?",
+   "faits": [
+    0
+   ],
+   "id": "s0c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "accroche",
+   "source": "NASA NSSDCA",
+   "svg": true,
+   "texte": "Pluton n'a pas changé. Pourquoi n'est-elle plus une planète ?",
+   "verdict": "confirme",
+   "visuel": "Pluton et sa grande plaine claire en forme de cœur"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Le système solaire, puis le Soleil",
+   "ecran": "La neuvième planète",
+   "faits": [
+    1
+   ],
+   "id": "s1c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NASA",
+   "svg": true,
+   "texte": "Longtemps, elle fut la neuvième planète du système solaire.",
+   "verdict": "confirme",
+   "visuel": "Le système solaire, puis le Soleil"
+  },
+  {
+   "anim": "particules",
+   "dessin": "La Lune et Pluton côte à côte, à la même échelle",
+   "ecran": "Plus petite que la Lune",
+   "faits": [
+    2
+   ],
+   "id": "s2c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NASA",
+   "svg": true,
+   "texte": "Pourtant, elle est minuscule : plus petite que notre Lune.",
+   "verdict": "confirme",
+   "visuel": "La Lune et Pluton côte à côte, à la même échelle"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Neptune, puis des corps glacés",
+   "ecran": "Une foule de mondes glacés",
+   "faits": [
+    1
+   ],
+   "id": "s3c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NASA",
+   "svg": true,
+   "texte": "Puis, au-delà de Neptune, on découvre une foule de corps glacés.",
+   "verdict": "confirme",
+   "visuel": "Neptune, puis des corps glacés"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Éris, blanche, et Pluton, à la même échelle",
+   "ecran": "Éris, plus massif que Pluton",
+   "faits": [
+    3
+   ],
+   "id": "s4c",
+   "note": "La masse d'Éris a été mesurée en 2007, un an après le vote.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NASA Hubble",
+   "svg": true,
+   "texte": "L'un d'eux, Éris, est même plus massif que Pluton.",
+   "verdict": "confirme",
+   "visuel": "Éris, blanche, et Pluton, à la même échelle"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Des astronomes votent, carton levé",
+   "ecran": "Le vote de 2006",
+   "faits": [
+    0
+   ],
+   "id": "s5c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NASA NSSDCA",
+   "svg": true,
+   "texte": "En deux mille six, les astronomes votent trois conditions.",
+   "verdict": "confirme",
+   "visuel": "Des astronomes votent, carton levé"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Le Soleil, des planètes rondes, une planète maîtresse de son orbite",
+   "ecran": "Trois conditions",
+   "faits": [
+    0
+   ],
+   "id": "s6c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NASA NSSDCA",
+   "svg": true,
+   "texte": "Tourner autour du Soleil. Être ronde. Et avoir fait le ménage sur son orbite.",
+   "verdict": "confirme",
+   "visuel": "Le Soleil, des planètes rondes, une planète maîtresse de son orbite"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Pluton au milieu de corps glacés",
+   "ecran": "Une planète naine",
+   "faits": [
+    0
+   ],
+   "id": "s7c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "conclusion",
+   "source": "NASA NSSDCA",
+   "svg": true,
+   "texte": "Pluton est ronde, mais son orbite est encombrée de voisins. C'est donc une planète naine.",
+   "verdict": "confirme",
+   "visuel": "Pluton au milieu de corps glacés"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Des astres ronds, puis des corps voisins",
+   "ecran": "Un choix encore débattu",
+   "faits": [
+    4
+   ],
+   "id": "s8c",
+   "note": "La définition officielle de 2006 reste en vigueur.",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Central Florida",
+   "svg": true,
+   "texte": "Ce choix reste débattu : certains chercheurs voudraient ne juger que la forme des astres.",
+   "verdict": "nuance",
+   "visuel": "Des astres ronds, puis des corps voisins"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Une personne regarde le ciel, puis des planètes",
+   "ecran": "Huit ou neuf ?",
+   "faits": [],
+   "id": "s9c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "question",
+   "source": "",
+   "svg": true,
+   "texte": "Et toi, tu comptes huit planètes, ou neuf ?",
+   "verdict": "confirme",
+   "visuel": "Une personne regarde le ciel, puis des planètes"
+  }
+ ],
+ "score": {
+  "accroche": {
+   "conseil": "Question connue mais efficace, le paradoxe est posé dès la première phrase.",
+   "note": 16
+  },
+  "clarte": {
+   "conseil": "Trois conditions simples, puis le verdict.",
+   "note": 17
+  },
+  "interet": {
+   "conseil": "Sujet populaire, avec un attachement réel à Pluton.",
+   "note": 16
+  },
+  "partage": {
+   "conseil": "La question huit ou neuf invite au débat.",
+   "note": 15
+  },
+  "retention": {
+   "conseil": "La découverte d'Éris relance l'intérêt au milieu.",
+   "note": 15
+  }
+ },
+ "statut": "terminee",
+ "style": "cinema",
+ "sujet": "Pourquoi Pluton n'est-elle plus une planète ?",
+ "tailleMax": 14500000,
+ "titre": "Pourquoi Pluton n'est-elle plus une planète ?",
+ "vignette": "data:image/jpeg;base64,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",
+ "vitesse": 1,
+ "voix": "pote",
+ "voixPrete": {
+  "id": "897be7b08cff67f8bb8cf0c96b67689f",
+  "scenes": {
+   "s0c": {
+    "a": 0.1,
+    "duree": 3.1253514739229025,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 1.09,
+      "mots": [
+       [
+        0.01,
+        0.38
+       ],
+       [
+        0.38,
+        0.48
+       ],
+       [
+        0.56,
+        0.64
+       ],
+       [
+        0.64,
+        1.09
+       ]
+      ],
+      "texte": "Pluton n'a pas changé."
+     },
+     {
+      "debut": 1.75,
+      "fin": 2.96,
+      "mots": [
+       [
+        1.75,
+        1.98
+       ],
+       [
+        1.98,
+        2.36
+       ],
+       [
+        2.36,
+        2.52
+       ],
+       [
+        2.52,
+        2.66
+       ],
+       [
+        2.66,
+        2.96
+       ]
+      ],
+      "texte": "Pourquoi n'est-elle plus une planète ?"
+     }
+    ],
+    "texte": "Pluton n'a pas changé. Pourquoi n'est-elle plus une planète ?"
+   },
+   "s1c": {
+    "a": 3.3253514739229026,
+    "duree": 3.242675736961451,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 3.2,
+      "mots": [
+       [
+        0.01,
+        0.54
+       ],
+       [
+        1.01,
+        1.1
+       ],
+       [
+        1.1,
+        1.32
+       ],
+       [
+        1.32,
+        1.44
+       ],
+       [
+        1.44,
+        1.86
+       ],
+       [
+        1.86,
+        2.25
+       ],
+       [
+        2.25,
+        2.4
+       ],
+       [
+        2.4,
+        2.7
+       ],
+       [
+        2.7,
+        3.2
+       ]
+      ],
+      "texte": "Longtemps, elle fut la neuvième planète du système solaire."
+     }
+    ],
+    "texte": "Longtemps, elle fut la neuvième planète du système solaire."
+   },
+   "s2c": {
+    "a": 6.668027210884354,
+    "duree": 3.7013378684807257,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 3.58,
+      "mots": [
+       [
+        0.01,
+        0.3
+       ],
+       [
+        0.85,
+        0.96
+       ],
+       [
+        0.96,
+        1.08
+       ],
+       [
+        1.08,
+        1.78
+       ],
+       [
+        2.47,
+        2.6
+       ],
+       [
+        2.6,
+        2.88
+       ],
+       [
+        2.88,
+        3.08
+       ],
+       [
+        3.08,
+        3.24
+       ],
+       [
+        3.24,
+        3.58
+       ]
+      ],
+      "texte": "Pourtant, elle est minuscule : plus petite que notre Lune."
+     }
+    ],
+    "texte": "Pourtant, elle est minuscule : plus petite que notre Lune."
+   },
+   "s3c": {
+    "a": 10.46936507936508,
+    "duree": 4.4373469387755105,
+    "phrases": [
+     {
+      "debut": 0.37,
+      "fin": 4.38,
+      "mots": [
+       [
+        0.37,
+        0.52
+       ],
+       [
+        1.05,
+        1.42
+       ],
+       [
+        1.42,
+        1.5
+       ],
+       [
+        1.5,
+        1.88
+       ],
+       [
+        2.55,
+        2.62
+       ],
+       [
+        2.62,
+        3.14
+       ],
+       [
+        3.14,
+        3.24
+       ],
+       [
+        3.24,
+        3.52
+       ],
+       [
+        3.52,
+        3.64
+       ],
+       [
+        3.64,
+        3.88
+       ],
+       [
+        3.88,
+        4.38
+       ]
+      ],
+      "texte": "Puis, au-delà de Neptune, on découvre une foule de corps glacés."
+     }
+    ],
+    "texte": "Puis, au-delà de Neptune, on découvre une foule de corps glacés."
+   },
+   "s4c": {
+    "a": 15.00671201814059,
+    "duree": 3.0026757369614514,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.98,
+      "mots": [
+       [
+        0.01,
+        0.26
+       ],
+       [
+        0.26,
+        0.59
+       ],
+       [
+        0.88,
+        1.22
+       ],
+       [
+        1.52,
+        1.6
+       ],
+       [
+        1.6,
+        1.78
+       ],
+       [
+        1.78,
+        2.02
+       ],
+       [
+        2.02,
+        2.48
+       ],
+       [
+        2.48,
+        2.62
+       ],
+       [
+        2.62,
+        2.98
+       ]
+      ],
+      "texte": "L'un d'eux, Éris, est même plus massif que Pluton."
+     }
+    ],
+    "texte": "L'un d'eux, Éris, est même plus massif que Pluton."
+   },
+   "s5c": {
+    "a": 18.10938775510204,
+    "duree": 2.88,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.56,
+      "mots": [
+       [
+        0.01,
+        0.1
+       ],
+       [
+        0.1,
+        0.26
+       ],
+       [
+        0.26,
+        0.52
+       ],
+       [
+        0.52,
+        0.68
+       ],
+       [
+        1.13,
+        1.22
+       ],
+       [
+        1.22,
+        1.78
+       ],
+       [
+        1.78,
+        2.04
+       ],
+       [
+        2.12,
+        2.32
+       ],
+       [
+        2.38,
+        2.56
+       ]
+      ],
+      "texte": "En deux mille six, les astronomes votent trois conditions."
+     }
+    ],
+    "texte": "En deux mille six, les astronomes votent trois conditions."
+   },
+   "s6c": {
+    "a": 21.08938775510204,
+    "duree": 4.7680045351473925,
+    "phrases": [
+     {
+      "debut": 0,
+      "fin": 1.2,
+      "mots": [
+       [
+        0,
+        0.32
+       ],
+       [
+        0.32,
+        0.48
+       ],
+       [
+        0.48,
+        0.72
+       ],
+       [
+        0.72,
+        1.2
+       ]
+      ],
+      "texte": "Tourner autour du Soleil."
+     },
+     {
+      "debut": 1.81,
+      "fin": 2.42,
+      "mots": [
+       [
+        1.81,
+        2.04
+       ],
+       [
+        2.04,
+        2.42
+       ]
+      ],
+      "texte": "Être ronde."
+     },
+     {
+      "debut": 3,
+      "fin": 4.68,
+      "mots": [
+       [
+        3,
+        3.06
+       ],
+       [
+        3.06,
+        3.24
+       ],
+       [
+        3.24,
+        3.52
+       ],
+       [
+        3.52,
+        3.6
+       ],
+       [
+        3.6,
+        3.96
+       ],
+       [
+        3.96,
+        4.08
+       ],
+       [
+        4.08,
+        4.24
+       ],
+       [
+        4.24,
+        4.68
+       ]
+      ],
+      "texte": "Et avoir fait le ménage sur son orbite."
+     }
+    ],
+    "texte": "Tourner autour du Soleil. Être ronde. Et avoir fait le ménage sur son orbite."
+   },
+   "s7c": {
+    "a": 25.957392290249434,
+    "duree": 5.12,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 3.06,
+      "mots": [
+       [
+        0.01,
+        0.4
+       ],
+       [
+        0.4,
+        0.54
+       ],
+       [
+        0.54,
+        0.86
+       ],
+       [
+        1.38,
+        1.48
+       ],
+       [
+        1.48,
+        1.62
+       ],
+       [
+        1.62,
+        1.99
+       ],
+       [
+        2.04,
+        2.18
+       ],
+       [
+        2.18,
+        2.64
+       ],
+       [
+        2.64,
+        2.72
+       ],
+       [
+        2.72,
+        3.06
+       ]
+      ],
+      "texte": "Pluton est ronde, mais son orbite est encombrée de voisins."
+     },
+     {
+      "debut": 3.9,
+      "fin": 5,
+      "mots": [
+       [
+        3.9,
+        4.08
+       ],
+       [
+        4.08,
+        4.22
+       ],
+       [
+        4.22,
+        4.4
+       ],
+       [
+        4.4,
+        4.71
+       ],
+       [
+        4.8,
+        5
+       ]
+      ],
+      "texte": "C'est donc une planète naine."
+     }
+    ],
+    "texte": "Pluton est ronde, mais son orbite est encombrée de voisins. C'est donc une planète naine."
+   },
+   "s8c": {
+    "a": 31.177392290249433,
+    "duree": 4.992018140589569,
+    "phrases": [
+     {
+      "debut": 0.03,
+      "fin": 4.93,
+      "mots": [
+       [
+        0.03,
+        0.2
+       ],
+       [
+        0.2,
+        0.46
+       ],
+       [
+        0.46,
+        0.73
+       ],
+       [
+        0.78,
+        1.42
+       ],
+       [
+        2.07,
+        2.31
+       ],
+       [
+        2.36,
+        2.94
+       ],
+       [
+        2.94,
+        3.34
+       ],
+       [
+        3.34,
+        3.4
+       ],
+       [
+        3.4,
+        3.78
+       ],
+       [
+        3.78,
+        3.9
+       ],
+       [
+        3.9,
+        4.04
+       ],
+       [
+        4.04,
+        4.34
+       ],
+       [
+        4.34,
+        4.55
+       ],
+       [
+        4.55,
+        4.93
+       ]
+      ],
+      "texte": "Ce choix reste débattu : certains chercheurs voudraient ne juger que la forme des astres."
+     }
+    ],
+    "texte": "Ce choix reste débattu : certains chercheurs voudraient ne juger que la forme des astres."
+   },
+   "s9c": {
+    "a": 36.269410430839,
+    "duree": 2.709342403628118,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.55,
+      "mots": [
+       [
+        0.01,
+        0.08
+       ],
+       [
+        0.14,
+        0.37
+       ],
+       [
+        0.9,
+        1
+       ],
+       [
+        1.06,
+        1.3
+       ],
+       [
+        1.33,
+        1.52
+       ],
+       [
+        1.52,
+        1.97
+       ],
+       [
+        2.29,
+        2.36
+       ],
+       [
+        2.36,
+        2.55
+       ]
+      ],
+      "texte": "Et toi, tu comptes huit planètes, ou neuf ?"
+     }
+    ],
+    "texte": "Et toi, tu comptes huit planètes, ou neuf ?"
+   }
+  },
+  "vitesse": 1,
+  "voix": "pote"
+ },
+ "volume": 0.55,
+ "web": true
+}

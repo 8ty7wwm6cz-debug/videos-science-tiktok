@@ -1,0 +1,978 @@
+{
+ "accroche": "",
+ "animeLe": 1798577241914,
+ "bruitages": true,
+ "categorie": "Cerveau et psychologie",
+ "cloud": {
+  "ancien": "c777e784a9e7088700fa031f25d90ca5",
+  "demandeLe": 1798518168361,
+  "etape": "export",
+  "etat": "termine",
+  "majLe": 1798584531043,
+  "mode": "creer",
+  "note": ""
+ },
+ "codec": "avc",
+ "creeLe": 1798518168361,
+ "duree": 45,
+ "dureeReelle": 47.881405895691614,
+ "faits": [
+  {
+   "note": "On rêve aussi, moins souvent, hors du sommeil paradoxal.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "NINDS (NIH, États-Unis)",
+     "titre": "Brain Basics: Understanding Sleep",
+     "url": "https://www.ninds.nih.gov/Disorders/patient-caregiver-education/understanding-sleep"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Réveillés en sommeil paradoxal, les dormeurs racontent souvent un rêve ; l'activité cérébrale de ce stade est proche de l'éveil."
+  },
+  {
+   "note": "Établi surtout chez l'animal.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Frontiers in Neurology",
+     "titre": "Revue de Gottesmann (2011) sur la noradrénaline et le sommeil",
+     "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2011.00081/full"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Les neurones à noradrénaline deviennent silencieux en sommeil paradoxal : la libération de noradrénaline y est la plus basse."
+  },
+  {
+   "note": "Proposition théorique, non démontrée directement chez l'humain.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Behavioral and Brain Sciences, notice Université de Milan-Bicocca",
+     "titre": "Why we forget our dreams: Acetylcholine and norepinephrine in wakefulness and REM sleep (2016)",
+     "url": "https://boa.unimib.it/handle/10281/141159"
+    }
+   ],
+   "statut": "hypothese",
+   "texte": "Le manque de noradrénaline en sommeil paradoxal empêcherait la formation de souvenirs durables des rêves."
+  },
+  {
+   "note": "Chez la souris, et sur des souvenirs d'apprentissage, pas sur des rêves.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Science, notice PubMed",
+     "titre": "REM sleep-active MCH neurons are involved in forgetting hippocampus-dependent memories (2019)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31604241/"
+    },
+    {
+     "confirme": true,
+     "organisme": "NINDS (NIH, États-Unis)",
+     "titre": "The brain may actively forget during dream sleep",
+     "url": "https://www.ninds.nih.gov/News-Events/News-and-Press-Releases/Press-Releases/brain-may-actively-forget-during-dream-sleep"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Chez la souris, des neurones à MCH actifs pendant le sommeil paradoxal favorisent l'oubli ; les inactiver pendant ce stade améliore la mémoire."
+  },
+  {
+   "note": "Petits groupes (41 volontaires en imagerie) ; un lien, pas la preuve d'une cause. Peut-être rêvent-elles aussi davantage.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Inserm",
+     "titre": "Why Does the Brain Remember Dreams?",
+     "url": "https://presse.inserm.fr/en/why-does-the-brain-remember-dreams/53057/"
+    },
+    {
+     "confirme": true,
+     "organisme": "Neuropsychopharmacology",
+     "titre": "Resting brain activity varies with dream recall frequency between subjects (2014)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24549103/"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Les personnes qui se souviennent souvent de leurs rêves passent environ deux fois plus de temps éveillées pendant la nuit."
+  },
+  {
+   "note": "Étude de 1973 citée par un article récent ; d'autres travaux sur l'interférence donnent des résultats moins nets.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "International Journal of Dream Research",
+     "titre": "A diary study of dream recall: successful dream recall and contentless dreams (cite Cohen et Wolfe, 1973)",
+     "url": "https://journals.ub.uni-heidelberg.de/index.php/IJoDR/article/download/70982/65361/200171"
+    }
+   ],
+   "statut": "debattu",
+   "texte": "Téléphoner à la météo dès le réveil a donné quarante-trois pour cent de rêves « sans contenu », contre dix-huit pour cent en restant allongé au calme."
+  }
+ ],
+ "fichiers": {
+  "tiktok": {
+   "id": "e2d97868a23e5cc99437e99d952c5273",
+   "ips": 60,
+   "le": 1798584531043,
+   "taille": 12000246
+  }
+ },
+ "garde": "La cause exacte de l'oubli des rêves n'est pas tranchée : la piste de la noradrénaline est une hypothèse, et l'étude sur l'oubli actif porte sur des souris.",
+ "id": "nuit26",
+ "majLe": 1798584531043,
+ "modifLe": 0,
+ "momentCle": true,
+ "momentLe": 39.91,
+ "musique": true,
+ "piste": "emotion",
+ "plateforme": "tiktok",
+ "plateformes": {
+  "tiktok": {
+   "commentaire": "Quel rêve n'as-tu jamais oublié ? Raconte-le en une phrase.",
+   "description": "Un rêve intense, et plus rien après le réveil. Ce que l'on sait, ce que l'on suppose, et pourquoi la question reste ouverte. Sources : NINDS, Science, Inserm, Frontiers in Neurology, International Journal of Dream Research.",
+   "hashtags": [
+    "#science",
+    "#reves",
+    "#sommeil",
+    "#cerveau",
+    "#apprendresurtiktok"
+   ],
+   "titre": "Pourquoi oublies-tu tes rêves ?"
+  }
+ },
+ "rythme": 100,
+ "scenes": [
+  {
+   "anim": "particules",
+   "dessin": "Un dormeur et son rêve qui se défait",
+   "ecran": "Où part ton rêve ?",
+   "faits": [
+    0
+   ],
+   "id": "s0c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "accroche",
+   "source": "NINDS (NIH, États-Unis)",
+   "svg": true,
+   "texte": "Pourquoi ton rêve s'efface-t-il, à peine les yeux ouverts ?",
+   "verdict": "confirme",
+   "visuel": "Un dormeur et son rêve qui se défait"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Tracé du sommeil paradoxal et cerveau actif",
+   "ecran": "Sommeil paradoxal",
+   "faits": [
+    0
+   ],
+   "id": "s1c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "NINDS (NIH, États-Unis)",
+   "svg": true,
+   "texte": "La nuit, en sommeil paradoxal, ton cerveau est presque aussi actif qu'à l'éveil.",
+   "verdict": "confirme",
+   "visuel": "Tracé du sommeil paradoxal et cerveau actif"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Synapse et messagers chimiques",
+   "ecran": "Un messager se tait",
+   "faits": [
+    1
+   ],
+   "id": "s2c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Frontiers in Neurology",
+   "svg": true,
+   "texte": "Mais la noradrénaline, un messager entre neurones, y tombe au plus bas.",
+   "verdict": "confirme",
+   "visuel": "Synapse et messagers chimiques"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Neurones, synapse, cerveau",
+   "ecran": "Mal enregistré ? Hypothèse",
+   "faits": [
+    2
+   ],
+   "id": "s3c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Behavioral and Brain Sciences, notice Université de Milan-Bicocca",
+   "svg": true,
+   "texte": "Or elle aide à fixer les souvenirs. Hypothèse : sans elle, tes rêves s'enregistreraient mal.",
+   "verdict": "nuance",
+   "visuel": "Neurones, synapse, cerveau"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Une souris endormie dans son nid",
+   "ecran": "Chez la souris, l'oubli est actif",
+   "faits": [
+    3
+   ],
+   "id": "s4c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Science, notice PubMed",
+   "svg": true,
+   "texte": "Chez la souris, des neurones actifs pendant ce sommeil favorisent l'oubli. Chez toi, on l'ignore encore.",
+   "verdict": "nuance",
+   "visuel": "Une souris endormie dans son nid"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Une personne éveillée dans son lit, la nuit",
+   "ecran": "Plus de réveils, plus de souvenirs",
+   "faits": [
+    4
+   ],
+   "id": "s5c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "Inserm",
+   "svg": true,
+   "texte": "Autre piste : ceux qui se souviennent de leurs rêves passent plus de temps éveillés la nuit.",
+   "verdict": "confirme",
+   "visuel": "Une personne éveillée dans son lit, la nuit"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Une main tient un téléphone, la bulle du rêve est vide",
+   "ecran": "Le téléphone brouille le rêve",
+   "faits": [
+    5
+   ],
+   "id": "s6c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "International Journal of Dream Research",
+   "svg": true,
+   "texte": "Dans une ancienne expérience, téléphoner dès le réveil laissait plus de rêves sans contenu.",
+   "verdict": "nuance",
+   "visuel": "Une main tient un téléphone, la bulle du rêve est vide"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Cerveau endormi puis œil qui s'ouvre",
+   "ecran": "Mal enregistré",
+   "faits": [
+    2,
+    5
+   ],
+   "id": "s7c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "conclusion",
+   "source": "Behavioral and Brain Sciences, notice Université de Milan-Bicocca",
+   "svg": true,
+   "texte": "Ton rêve serait donc mal enregistré, puis vite brouillé au réveil.",
+   "verdict": "nuance",
+   "visuel": "Cerveau endormi puis œil qui s'ouvre"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Une silhouette face au ciel de nuit",
+   "ecran": "Et ton rêve inoubliable ?",
+   "faits": [],
+   "id": "s8c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "question",
+   "source": "",
+   "svg": true,
+   "texte": "Et toi, quel rêve n'as-tu jamais oublié ?",
+   "verdict": "confirme",
+   "visuel": "Une silhouette face au ciel de nuit"
+  }
+ ],
+ "score": {
+  "accroche": {
+   "conseil": "Question précise et vécue par tous.",
+   "note": 16
+  },
+  "clarte": {
+   "conseil": "Garder la distinction entre hypothèse et observation.",
+   "note": 16
+  },
+  "interet": {
+   "conseil": "Sujet universel.",
+   "note": 17
+  },
+  "partage": {
+   "conseil": "La question finale invite à raconter.",
+   "note": 15
+  },
+  "retention": {
+   "conseil": "La partie chimique demande un peu d'attention.",
+   "note": 15
+  }
+ },
+ "statut": "terminee",
+ "style": "cinema",
+ "sujet": "Pourquoi oublie-t-on ses rêves ?",
+ "tailleMax": 14500000,
+ "titre": "Pourquoi oublie-t-on ses rêves ?",
+ "vignette": "data:image/jpeg;base64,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",
+ "vitesse": 1,
+ "voix": "pote",
+ "voixPrete": {
+  "id": "f2f523968d51c784289ef93d425d5bce",
+  "scenes": {
+   "s0c": {
+    "a": 0.1,
+    "duree": 2.7840136054421767,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.64,
+      "mots": [
+       [
+        0.01,
+        0.22
+       ],
+       [
+        0.22,
+        0.46
+       ],
+       [
+        0.46,
+        0.7
+       ],
+       [
+        0.7,
+        1.36
+       ],
+       [
+        1.74,
+        1.82
+       ],
+       [
+        1.89,
+        2
+       ],
+       [
+        2,
+        2.16
+       ],
+       [
+        2.16,
+        2.36
+       ],
+       [
+        2.36,
+        2.64
+       ]
+      ],
+      "texte": "Pourquoi ton rêve s'efface-t-il, à peine les yeux ouverts ?"
+     }
+    ],
+    "texte": "Pourquoi ton rêve s'efface-t-il, à peine les yeux ouverts ?"
+   },
+   "s1c": {
+    "a": 2.984013605442177,
+    "duree": 5.15734693877551,
+    "phrases": [
+     {
+      "debut": 0.43,
+      "fin": 5.08,
+      "mots": [
+       [
+        0.43,
+        0.56
+       ],
+       [
+        0.56,
+        0.76
+       ],
+       [
+        1.12,
+        1.2
+       ],
+       [
+        1.2,
+        1.58
+       ],
+       [
+        1.65,
+        2.31
+       ],
+       [
+        2.82,
+        2.92
+       ],
+       [
+        2.92,
+        3.38
+       ],
+       [
+        3.38,
+        3.46
+       ],
+       [
+        3.52,
+        3.74
+       ],
+       [
+        3.74,
+        4.05
+       ],
+       [
+        4.05,
+        4.54
+       ],
+       [
+        4.54,
+        4.72
+       ],
+       [
+        4.72,
+        5.08
+       ]
+      ],
+      "texte": "La nuit, en sommeil paradoxal, ton cerveau est presque aussi actif qu'à l'éveil."
+     }
+    ],
+    "texte": "La nuit, en sommeil paradoxal, ton cerveau est presque aussi actif qu'à l'éveil."
+   },
+   "s2c": {
+    "a": 8.241360544217686,
+    "duree": 4.16,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 4.05,
+      "mots": [
+       [
+        0.02,
+        0.16
+       ],
+       [
+        0.16,
+        0.26
+       ],
+       [
+        0.26,
+        1.1
+       ],
+       [
+        1.49,
+        1.58
+       ],
+       [
+        1.58,
+        2.1
+       ],
+       [
+        2.1,
+        2.31
+       ],
+       [
+        2.31,
+        2.88
+       ],
+       [
+        3.26,
+        3.33
+       ],
+       [
+        3.42,
+        3.66
+       ],
+       [
+        3.66,
+        3.71
+       ],
+       [
+        3.77,
+        3.88
+       ],
+       [
+        3.88,
+        4.05
+       ]
+      ],
+      "texte": "Mais la noradrénaline, un messager entre neurones, y tombe au plus bas."
+     }
+    ],
+    "texte": "Mais la noradrénaline, un messager entre neurones, y tombe au plus bas."
+   },
+   "s3c": {
+    "a": 12.501360544217688,
+    "duree": 6.336009070294785,
+    "phrases": [
+     {
+      "debut": 0.35,
+      "fin": 1.99,
+      "mots": [
+       [
+        0.35,
+        0.48
+       ],
+       [
+        0.48,
+        0.66
+       ],
+       [
+        0.66,
+        0.8
+       ],
+       [
+        0.8,
+        0.92
+       ],
+       [
+        0.92,
+        1.38
+       ],
+       [
+        1.38,
+        1.46
+       ],
+       [
+        1.46,
+        1.99
+       ]
+      ],
+      "texte": "Or elle aide à fixer les souvenirs."
+     },
+     {
+      "debut": 2.79,
+      "fin": 6.16,
+      "mots": [
+       [
+        2.79,
+        3.34
+       ],
+       [
+        3.91,
+        4.08
+       ],
+       [
+        4.08,
+        4.38
+       ],
+       [
+        4.38,
+        4.96
+       ],
+       [
+        4.96,
+        5.2
+       ],
+       [
+        5.2,
+        6.04
+       ],
+       [
+        6.04,
+        6.16
+       ]
+      ],
+      "texte": "Hypothèse : sans elle, tes rêves s'enregistreraient mal."
+     }
+    ],
+    "texte": "Or elle aide à fixer les souvenirs. Hypothèse : sans elle, tes rêves s'enregistreraient mal."
+   },
+   "s4c": {
+    "a": 18.937369614512473,
+    "duree": 6.72,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 3.86,
+      "mots": [
+       [
+        0.02,
+        0.3
+       ],
+       [
+        0.3,
+        0.38
+       ],
+       [
+        0.38,
+        0.81
+       ],
+       [
+        1.25,
+        1.4
+       ],
+       [
+        1.4,
+        1.76
+       ],
+       [
+        1.76,
+        2.14
+       ],
+       [
+        2.23,
+        2.36
+       ],
+       [
+        2.36,
+        2.58
+       ],
+       [
+        2.58,
+        3
+       ],
+       [
+        3,
+        3.6
+       ],
+       [
+        3.6,
+        3.86
+       ]
+      ],
+      "texte": "Chez la souris, des neurones actifs pendant ce sommeil favorisent l'oubli."
+     },
+     {
+      "debut": 4.72,
+      "fin": 6.46,
+      "mots": [
+       [
+        4.72,
+        4.94
+       ],
+       [
+        4.99,
+        5.22
+       ],
+       [
+        5.73,
+        5.82
+       ],
+       [
+        5.82,
+        6.24
+       ],
+       [
+        6.24,
+        6.46
+       ]
+      ],
+      "texte": "Chez toi, on l'ignore encore."
+     }
+    ],
+    "texte": "Chez la souris, des neurones actifs pendant ce sommeil favorisent l'oubli. Chez toi, on l'ignore encore."
+   },
+   "s5c": {
+    "a": 25.75736961451247,
+    "duree": 4.245351473922902,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 4.13,
+      "mots": [
+       [
+        0.02,
+        0.26
+       ],
+       [
+        0.26,
+        0.58
+       ],
+       [
+        1.03,
+        1.22
+       ],
+       [
+        1.22,
+        1.38
+       ],
+       [
+        1.38,
+        1.52
+       ],
+       [
+        1.52,
+        1.98
+       ],
+       [
+        1.98,
+        2.12
+       ],
+       [
+        2.12,
+        2.25
+       ],
+       [
+        2.25,
+        2.63
+       ],
+       [
+        2.75,
+        2.93
+       ],
+       [
+        3.02,
+        3.1
+       ],
+       [
+        3.1,
+        3.27
+       ],
+       [
+        3.35,
+        3.48
+       ],
+       [
+        3.48,
+        3.88
+       ],
+       [
+        3.88,
+        3.98
+       ],
+       [
+        3.98,
+        4.13
+       ]
+      ],
+      "texte": "Autre piste : ceux qui se souviennent de leurs rêves passent plus de temps éveillés la nuit."
+     }
+    ],
+    "texte": "Autre piste : ceux qui se souviennent de leurs rêves passent plus de temps éveillés la nuit."
+   },
+   "s6c": {
+    "a": 30.102721088435374,
+    "duree": 5.056009070294785,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 4.97,
+      "mots": [
+       [
+        0.02,
+        0.1
+       ],
+       [
+        0.1,
+        0.28
+       ],
+       [
+        0.28,
+        0.64
+       ],
+       [
+        0.64,
+        1.26
+       ],
+       [
+        1.68,
+        2.2
+       ],
+       [
+        2.2,
+        2.38
+       ],
+       [
+        2.38,
+        2.54
+       ],
+       [
+        2.54,
+        3
+       ],
+       [
+        3,
+        3.66
+       ],
+       [
+        3.66,
+        3.9
+       ],
+       [
+        3.9,
+        4.09
+       ],
+       [
+        4.09,
+        4.4
+       ],
+       [
+        4.4,
+        4.54
+       ],
+       [
+        4.54,
+        4.97
+       ]
+      ],
+      "texte": "Dans une ancienne expérience, téléphoner dès le réveil laissait plus de rêves sans contenu."
+     }
+    ],
+    "texte": "Dans une ancienne expérience, téléphoner dès le réveil laissait plus de rêves sans contenu."
+   },
+   "s7c": {
+    "a": 35.25873015873016,
+    "duree": 3.4293424036281177,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 3.4,
+      "mots": [
+       [
+        0.01,
+        0.1
+       ],
+       [
+        0.1,
+        0.44
+       ],
+       [
+        0.44,
+        0.62
+       ],
+       [
+        0.62,
+        0.86
+       ],
+       [
+        0.88,
+        1.1
+       ],
+       [
+        1.1,
+        1.76
+       ],
+       [
+        2.22,
+        2.34
+       ],
+       [
+        2.34,
+        2.58
+       ],
+       [
+        2.58,
+        2.92
+       ],
+       [
+        2.92,
+        3.02
+       ],
+       [
+        3.02,
+        3.4
+       ]
+      ],
+      "texte": "Ton rêve serait donc mal enregistré, puis vite brouillé au réveil."
+     }
+    ],
+    "texte": "Ton rêve serait donc mal enregistré, puis vite brouillé au réveil."
+   },
+   "s8c": {
+    "a": 38.78807256235827,
+    "duree": 2.2933333333333334,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.26,
+      "mots": [
+       [
+        0.01,
+        0.09
+       ],
+       [
+        0.14,
+        0.39
+       ],
+       [
+        0.82,
+        0.9
+       ],
+       [
+        0.9,
+        1.26
+       ],
+       [
+        1.26,
+        1.52
+       ],
+       [
+        1.52,
+        1.7
+       ],
+       [
+        1.7,
+        2.26
+       ]
+      ],
+      "texte": "Et toi, quel rêve n'as-tu jamais oublié ?"
+     }
+    ],
+    "texte": "Et toi, quel rêve n'as-tu jamais oublié ?"
+   }
+  },
+  "vitesse": 1,
+  "voix": "pote"
+ },
+ "volume": 0.55,
+ "web": true
+}

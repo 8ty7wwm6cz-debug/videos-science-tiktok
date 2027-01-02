@@ -1,0 +1,962 @@
+{
+ "accroche": "",
+ "animeLe": 1798593390331,
+ "bruitages": true,
+ "categorie": "Phénomènes physiques",
+ "cloud": {
+  "ancien": "be3e195d0f9a6f3f44d9b3bcaa25894a",
+  "demandeLe": 1798520973484,
+  "etape": "export",
+  "etat": "termine",
+  "majLe": 1798593536705,
+  "mode": "creer",
+  "note": ""
+ },
+ "codec": "avc",
+ "creeLe": 1798520973484,
+ "duree": 45,
+ "dureeReelle": 44.61675736961452,
+ "faits": [
+  {
+   "note": "Le spin n'est pas une bille qui tourne sur elle-même.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "University of Illinois, département de physique",
+     "titre": "How do Magnets Work?",
+     "url": "https://van.physics.illinois.edu/qa/listing.php?id=434"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Chaque électron se comporte comme un minuscule aimant, à cause d'une propriété quantique, le spin. Dans les paires d'électrons d'une même orbitale, les spins opposés s'annulent."
+  },
+  {
+   "note": "",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "University of Central Florida (OpenStax)",
+     "titre": "Ferromagnets and Electromagnets",
+     "url": "https://pressbooks.online.ucf.edu/phy2053bc/chapter/ferromagnets-and-electromagnets/"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Dans un matériau ferromagnétique, les atomes s'alignent par régions appelées domaines. Dans un fer non aimanté, elles sont orientées au hasard et l'effet global est presque nul."
+  },
+  {
+   "note": "Dans un fer doux, l'essentiel de cet effet disparaît quand l'aimant s'éloigne.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "University of Central Florida (OpenStax)",
+     "titre": "Ferromagnets and Electromagnets",
+     "url": "https://pressbooks.online.ucf.edu/phy2053bc/chapter/ferromagnets-and-electromagnets/"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Un champ magnétique extérieur fait grandir et s'aligner les domaines du fer, qui devient alors aimant à son tour."
+  },
+  {
+   "note": "D'autres aimants perdent leur force à des températures différentes.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "University of Central Florida (OpenStax)",
+     "titre": "Ferromagnets and Electromagnets",
+     "url": "https://pressbooks.online.ucf.edu/phy2053bc/chapter/ferromagnets-and-electromagnets/"
+    },
+    {
+     "confirme": true,
+     "organisme": "University of Illinois, département de physique",
+     "titre": "Heating Magnet",
+     "url": "https://van.physics.illinois.edu/qa/listing.php?id=2744"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Au-dessus d'environ 770 °C, sa température de Curie, le fer perd son aimantation : l'agitation thermique détruit l'alignement."
+  },
+  {
+   "note": "",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "Trinity College Dublin",
+     "titre": "Understanding at last",
+     "url": "https://www.tcd.ie/physics/research/groups/magnetism/facts/the-seven-magnetic-moments/understanding-at-last/"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "La physique classique seule ne peut pas expliquer l'aimantation des matériaux : l'alignement des spins relève de la physique quantique (interaction d'échange)."
+  },
+  {
+   "note": "Des théories prévoient l'existence de pôles isolés (monopôles) ; on les cherche encore.",
+   "sources": [
+    {
+     "confirme": true,
+     "organisme": "University of Illinois, département de physique",
+     "titre": "You Cannot Split a Magnet Into Separate Monopoles",
+     "url": "https://van.physics.illinois.edu/ask/listing/12384"
+    },
+    {
+     "confirme": true,
+     "organisme": "Texas A&M University",
+     "titre": "Magnet Broken but No Monopole",
+     "url": "https://plc.tamu.edu/demo/magnet-broken-but-no-monopole"
+    }
+   ],
+   "statut": "etabli",
+   "texte": "Couper un aimant en deux donne deux aimants complets, chacun avec un nord et un sud. Aucun pôle isolé n'a été observé."
+  }
+ ],
+ "fichiers": {
+  "tiktok": {
+   "id": "4f67d8eabe4768eba5e7743eae6a508d",
+   "ips": 60,
+   "le": 1798593536705,
+   "taille": 10675367
+  }
+ },
+ "garde": "",
+ "id": "nuit43",
+ "majLe": 1798593536705,
+ "modifLe": 0,
+ "momentCle": true,
+ "momentLe": 37,
+ "musique": true,
+ "piste": "emotion",
+ "plateforme": "tiktok",
+ "plateformes": {
+  "tiktok": {
+   "commentaire": "Réponse : tu obtiens deux aimants entiers, chacun avec son nord et son sud. Personne n'a encore observé de pôle isolé !",
+   "description": "Au cœur du métal, chaque électron est un minuscule aimant. Dans le fer, ils s'alignent par zones, les domaines, et un clou ordinaire devient aimant à son tour. Alors, que se passe-t-il si tu coupes un aimant en deux ?",
+   "hashtags": [
+    "#aimant",
+    "#physique",
+    "#science",
+    "#magnetisme",
+    "#apprendresurtiktok"
+   ],
+   "titre": "Comment un aimant attire sans toucher 🧲"
+  }
+ },
+ "rythme": 100,
+ "scenes": [
+  {
+   "anim": "particules",
+   "dessin": "Un aimant en fer à cheval attire un clou",
+   "ecran": "Attirer sans toucher ?",
+   "faits": [
+    2
+   ],
+   "id": "s0c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "accroche",
+   "source": "University of Central Florida (OpenStax)",
+   "svg": true,
+   "texte": "Comment un aimant attire-t-il un clou sans même le toucher ?",
+   "verdict": "confirme",
+   "visuel": "Un aimant en fer à cheval attire un clou"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Réseau d'atomes du métal",
+   "ecran": "Au cœur du métal",
+   "faits": [
+    1
+   ],
+   "id": "s1c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Central Florida (OpenStax)",
+   "svg": true,
+   "texte": "Plonge dans le métal : des atomes sagement rangés.",
+   "verdict": "confirme",
+   "visuel": "Réseau d'atomes du métal"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Atome : noyau et électrons",
+   "ecran": "Des électrons partout",
+   "faits": [
+    0
+   ],
+   "id": "s2c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Illinois, département de physique",
+   "svg": true,
+   "texte": "Autour de chaque noyau, des électrons.",
+   "verdict": "confirme",
+   "visuel": "Atome : noyau et électrons"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Un électron aimant ; une paire opposée ; un groupe aligné",
+   "ecran": "Le spin de l'électron",
+   "faits": [
+    0,
+    4
+   ],
+   "id": "s3c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Illinois, département de physique",
+   "svg": true,
+   "texte": "Chaque électron est un minuscule aimant. Souvent, deux voisins s'annulent ; dans le fer, certains s'alignent.",
+   "verdict": "confirme",
+   "visuel": "Un électron aimant ; une paire opposée ; un groupe aligné"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Domaines désordonnés du clou, alignés dans l'aimant",
+   "ecran": "Les domaines magnétiques",
+   "faits": [
+    1
+   ],
+   "id": "s4c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Central Florida (OpenStax)",
+   "svg": true,
+   "texte": "Ils forment des domaines : en désordre dans un clou, alignés dans un aimant.",
+   "verdict": "confirme",
+   "visuel": "Domaines désordonnés du clou, alignés dans l'aimant"
+  },
+  {
+   "anim": "particules",
+   "dessin": "L'aimant oriente les domaines du clou",
+   "ecran": "Le clou devient aimant",
+   "faits": [
+    2
+   ],
+   "id": "s5c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Central Florida (OpenStax)",
+   "svg": true,
+   "texte": "Approche l'aimant : les domaines du clou s'orientent. Il devient aimant à son tour.",
+   "verdict": "confirme",
+   "visuel": "L'aimant oriente les domaines du clou"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Flammes",
+   "ecran": "Fer : 770 °C",
+   "faits": [
+    3
+   ],
+   "id": "s6c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Central Florida (OpenStax)",
+   "svg": true,
+   "texte": "Mais chauffe le fer à sept cent soixante-dix degrés.",
+   "verdict": "confirme",
+   "visuel": "Flammes"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Atomes du métal agités",
+   "ecran": "L'ordre se brise",
+   "faits": [
+    3
+   ],
+   "id": "s7c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "contenu",
+   "source": "University of Central Florida (OpenStax)",
+   "svg": true,
+   "texte": "L'agitation des atomes brise l'ordre : l'aimantation disparaît.",
+   "verdict": "confirme",
+   "visuel": "Atomes du métal agités"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Champ de l'aimant et électrons",
+   "ecran": "Des électrons alignés",
+   "faits": [
+    0,
+    1
+   ],
+   "id": "s8c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "conclusion",
+   "source": "University of Illinois, département de physique",
+   "svg": true,
+   "texte": "Un aimant, ce sont des électrons qui tirent ensemble.",
+   "verdict": "confirme",
+   "visuel": "Champ de l'aimant et électrons"
+  },
+  {
+   "anim": "particules",
+   "dessin": "Une scie entame un aimant rouge et bleu",
+   "ecran": "Coupé en deux ?",
+   "faits": [
+    5
+   ],
+   "id": "s9c",
+   "note": "",
+   "plans": [
+    {
+     "c": "large",
+     "m": "dessin",
+     "v": "-"
+    }
+   ],
+   "role": "question",
+   "source": "University of Illinois, département de physique",
+   "svg": true,
+   "texte": "Et coupé en deux, que deviennent ses pôles ?",
+   "verdict": "confirme",
+   "visuel": "Une scie entame un aimant rouge et bleu"
+  }
+ ],
+ "score": {
+  "accroche": {
+   "conseil": "Question concrète ; un vrai clou filmé la renforcerait.",
+   "note": 15
+  },
+  "clarte": {
+   "conseil": "L'image des domaines alignés fait comprendre l'essentiel.",
+   "note": 15
+  },
+  "interet": {
+   "conseil": "Le lien entre objet du quotidien et physique quantique porte le sujet.",
+   "note": 15
+  },
+  "partage": {
+   "conseil": "La question de l'aimant coupé invite à commenter.",
+   "note": 13
+  },
+  "retention": {
+   "conseil": "Le passage sur les électrons est le plus dense.",
+   "note": 14
+  }
+ },
+ "statut": "terminee",
+ "style": "cinema",
+ "sujet": "Comment fonctionne un aimant ?",
+ "tailleMax": 14500000,
+ "titre": "Comment fonctionne un aimant ?",
+ "vignette": "data:image/jpeg;base64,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",
+ "vitesse": 1,
+ "voix": "pote",
+ "voixPrete": {
+  "id": "66ca46577fe5525334996afc70eefb0b",
+  "scenes": {
+   "s0c": {
+    "a": 0.1,
+    "duree": 2.72,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.66,
+      "mots": [
+       [
+        0.01,
+        0.2
+       ],
+       [
+        0.2,
+        0.42
+       ],
+       [
+        0.42,
+        0.76
+       ],
+       [
+        0.76,
+        1.28
+       ],
+       [
+        1.28,
+        1.4
+       ],
+       [
+        1.4,
+        1.7
+       ],
+       [
+        1.7,
+        1.88
+       ],
+       [
+        1.88,
+        2.14
+       ],
+       [
+        2.14,
+        2.27
+       ],
+       [
+        2.27,
+        2.66
+       ]
+      ],
+      "texte": "Comment un aimant attire-t-il un clou sans même le toucher ?"
+     }
+    ],
+    "texte": "Comment un aimant attire-t-il un clou sans même le toucher ?"
+   },
+   "s1c": {
+    "a": 2.92,
+    "duree": 3.04,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 2.99,
+      "mots": [
+       [
+        0.02,
+        0.32
+       ],
+       [
+        0.32,
+        0.48
+       ],
+       [
+        0.48,
+        0.6
+       ],
+       [
+        0.6,
+        1
+       ],
+       [
+        1.53,
+        1.7
+       ],
+       [
+        1.7,
+        2.16
+       ],
+       [
+        2.16,
+        2.54
+       ],
+       [
+        2.54,
+        2.99
+       ]
+      ],
+      "texte": "Plonge dans le métal : des atomes sagement rangés."
+     }
+    ],
+    "texte": "Plonge dans le métal : des atomes sagement rangés."
+   },
+   "s2c": {
+    "a": 6.06,
+    "duree": 2.122675736961451,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.06,
+      "mots": [
+       [
+        0.01,
+        0.38
+       ],
+       [
+        0.38,
+        0.5
+       ],
+       [
+        0.5,
+        0.72
+       ],
+       [
+        0.72,
+        1.24
+       ],
+       [
+        1.42,
+        1.58
+       ],
+       [
+        1.58,
+        2.06
+       ]
+      ],
+      "texte": "Autour de chaque noyau, des électrons."
+     }
+    ],
+    "texte": "Autour de chaque noyau, des électrons."
+   },
+   "s3c": {
+    "a": 8.282675736961451,
+    "duree": 6.709342403628118,
+    "phrases": [
+     {
+      "debut": 0.02,
+      "fin": 1.76,
+      "mots": [
+       [
+        0.02,
+        0.34
+       ],
+       [
+        0.34,
+        0.74
+       ],
+       [
+        0.74,
+        0.88
+       ],
+       [
+        0.88,
+        0.98
+       ],
+       [
+        0.98,
+        1.54
+       ],
+       [
+        1.54,
+        1.76
+       ]
+      ],
+      "texte": "Chaque électron est un minuscule aimant."
+     },
+     {
+      "debut": 2.65,
+      "fin": 6.65,
+      "mots": [
+       [
+        2.65,
+        3.02
+       ],
+       [
+        3.26,
+        3.46
+       ],
+       [
+        3.46,
+        3.82
+       ],
+       [
+        3.82,
+        4.24
+       ],
+       [
+        4.79,
+        4.92
+       ],
+       [
+        4.92,
+        5.05
+       ],
+       [
+        5.05,
+        5.32
+       ],
+       [
+        5.76,
+        6.06
+       ],
+       [
+        6.06,
+        6.65
+       ]
+      ],
+      "texte": "Souvent, deux voisins s'annulent ; dans le fer, certains s'alignent."
+     }
+    ],
+    "texte": "Chaque électron est un minuscule aimant. Souvent, deux voisins s'annulent ; dans le fer, certains s'alignent."
+   },
+   "s4c": {
+    "a": 15.09201814058957,
+    "duree": 4.458684807256236,
+    "phrases": [
+     {
+      "debut": 0.17,
+      "fin": 4.4,
+      "mots": [
+       [
+        0.17,
+        0.32
+       ],
+       [
+        0.32,
+        0.66
+       ],
+       [
+        0.66,
+        0.8
+       ],
+       [
+        0.8,
+        1.27
+       ],
+       [
+        1.64,
+        1.74
+       ],
+       [
+        1.74,
+        2.22
+       ],
+       [
+        2.22,
+        2.44
+       ],
+       [
+        2.44,
+        2.64
+       ],
+       [
+        2.71,
+        2.94
+       ],
+       [
+        3.43,
+        3.84
+       ],
+       [
+        3.84,
+        3.96
+       ],
+       [
+        3.96,
+        4.13
+       ],
+       [
+        4.13,
+        4.4
+       ]
+      ],
+      "texte": "Ils forment des domaines : en désordre dans un clou, alignés dans un aimant."
+     }
+    ],
+    "texte": "Ils forment des domaines : en désordre dans un clou, alignés dans un aimant."
+   },
+   "s5c": {
+    "a": 19.650702947845804,
+    "duree": 4.8960090702947845,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.97,
+      "mots": [
+       [
+        0.01,
+        0.45
+       ],
+       [
+        0.47,
+        0.75
+       ],
+       [
+        1.5,
+        1.62
+       ],
+       [
+        1.62,
+        2.04
+       ],
+       [
+        2.04,
+        2.14
+       ],
+       [
+        2.2,
+        2.4
+       ],
+       [
+        2.4,
+        2.97
+       ]
+      ],
+      "texte": "Approche l'aimant : les domaines du clou s'orientent."
+     },
+     {
+      "debut": 3.36,
+      "fin": 4.79,
+      "mots": [
+       [
+        3.36,
+        3.46
+       ],
+       [
+        3.46,
+        3.8
+       ],
+       [
+        3.8,
+        4.28
+       ],
+       [
+        4.28,
+        4.38
+       ],
+       [
+        4.38,
+        4.51
+       ],
+       [
+        4.51,
+        4.79
+       ]
+      ],
+      "texte": "Il devient aimant à son tour."
+     }
+    ],
+    "texte": "Approche l'aimant : les domaines du clou s'orientent. Il devient aimant à son tour."
+   },
+   "s6c": {
+    "a": 24.64671201814059,
+    "duree": 2.8160090702947844,
+    "phrases": [
+     {
+      "debut": 0.28,
+      "fin": 2.77,
+      "mots": [
+       [
+        0.28,
+        0.44
+       ],
+       [
+        0.44,
+        0.84
+       ],
+       [
+        0.84,
+        0.9
+       ],
+       [
+        0.9,
+        1.2
+       ],
+       [
+        1.2,
+        1.5
+       ],
+       [
+        1.5,
+        1.74
+       ],
+       [
+        1.74,
+        1.96
+       ],
+       [
+        1.96,
+        2.46
+       ],
+       [
+        2.46,
+        2.77
+       ]
+      ],
+      "texte": "Mais chauffe le fer à sept cent soixante-dix degrés."
+     }
+    ],
+    "texte": "Mais chauffe le fer à sept cent soixante-dix degrés."
+   },
+   "s7c": {
+    "a": 27.562721088435374,
+    "duree": 4.138684807256236,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 4.08,
+      "mots": [
+       [
+        0.01,
+        0.66
+       ],
+       [
+        0.66,
+        0.9
+       ],
+       [
+        0.9,
+        1.48
+       ],
+       [
+        1.48,
+        1.82
+       ],
+       [
+        1.82,
+        2.19
+       ],
+       [
+        2.82,
+        3.46
+       ],
+       [
+        3.46,
+        4.08
+       ]
+      ],
+      "texte": "L'agitation des atomes brise l'ordre : l'aimantation disparaît."
+     }
+    ],
+    "texte": "L'agitation des atomes brise l'ordre : l'aimantation disparaît."
+   },
+   "s8c": {
+    "a": 31.80140589569161,
+    "duree": 3.1253514739229025,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.76,
+      "mots": [
+       [
+        0.01,
+        0.18
+       ],
+       [
+        0.18,
+        0.54
+       ],
+       [
+        1.06,
+        1.18
+       ],
+       [
+        1.18,
+        1.36
+       ],
+       [
+        1.36,
+        1.48
+       ],
+       [
+        1.48,
+        2.02
+       ],
+       [
+        2.02,
+        2.16
+       ],
+       [
+        2.16,
+        2.56
+       ],
+       [
+        2.56,
+        2.76
+       ]
+      ],
+      "texte": "Un aimant, ce sont des électrons qui tirent ensemble."
+     }
+    ],
+    "texte": "Un aimant, ce sont des électrons qui tirent ensemble."
+   },
+   "s9c": {
+    "a": 35.026757369614515,
+    "duree": 2.24,
+    "phrases": [
+     {
+      "debut": 0.01,
+      "fin": 2.16,
+      "mots": [
+       [
+        0.01,
+        0.08
+       ],
+       [
+        0.16,
+        0.46
+       ],
+       [
+        0.46,
+        0.57
+       ],
+       [
+        0.57,
+        0.8
+       ],
+       [
+        1.24,
+        1.32
+       ],
+       [
+        1.32,
+        1.64
+       ],
+       [
+        1.64,
+        1.84
+       ],
+       [
+        1.84,
+        2.16
+       ]
+      ],
+      "texte": "Et coupé en deux, que deviennent ses pôles ?"
+     }
+    ],
+    "texte": "Et coupé en deux, que deviennent ses pôles ?"
+   }
+  },
+  "vitesse": 1,
+  "voix": "pote"
+ },
+ "volume": 0.55,
+ "web": true
+}
