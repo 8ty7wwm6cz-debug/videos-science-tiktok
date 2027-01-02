@@ -9,6 +9,7 @@ from faster_whisper.audio import pad_or_trim
 fiche, medias, modeles = sys.argv[1:4]; ICI = os.path.dirname(os.path.abspath(__file__)); v = json.load(open(fiche)); T0 = time.time()
 REF = {'malice': "Bon, écoute bien, parce que c'est complètement idiot. Chez moi, il y a un monsieur qui range ses chaussures dans le frigo. Pourquoi ? Pour avoir le pied frais ! Voilà. Et le pire, tu sais quoi ? Ça marche. Maintenant, tout l'immeuble fait pareil... et moi, je cherche encore mon fromage.",
        'pote': "Tu savais que ton cerveau ne s'arrête jamais ? Même quand tu dors, il bosse ! Il trie tes souvenirs, il range ta journée... et parfois, il invente des histoires complètement folles. Alors, comment il fait ? Attends, tu vas voir, c'est vraiment dingue.",
+       **dict.fromkeys(("jeune", "clair"), "Dans ma ville, il y a un feu rouge qui n'est jamais passé au vert. Jamais. Le premier monsieur attend depuis onze ans. Il a fêté son mariage dans sa voiture. Et hier soir, le feu est passé au vert. Personne n'a bougé."),
        'narrateur': "Au centre de notre galaxie, il existe un endroit où le temps lui-même ralentit. Et pourtant... personne n'en est jamais revenu."}
 dire = lambda *a: print(f'{time.time() - T0:.0f} s', *a, flush=True)
 def lettres(t):  # « 8000 » entendu = « huit mille » écrit
