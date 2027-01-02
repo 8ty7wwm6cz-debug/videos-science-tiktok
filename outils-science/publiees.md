@@ -11,7 +11,7 @@ Sujets à ne pas refaire, en plus de ceux encore présents dans l'application.
 6 janv. : nuit blanche, galaxies plus rapides que la lumière, apnée, énergie des cellules
 7 janv. : mer salée, pieuvre, temps qui accélère avec l'âge, avion
 8 janv. : voix enregistrée, illusion de la Lune à l’horizon, ronronnement des chats, micro-ondes
-9 janv. : miroir gauche-droite, pourquoi on pleure, chemin des fourmis (c), doigts plissés (d)
+9 janv. : miroir gauche-droite, pourquoi on pleure, chemin des fourmis, doigts plissés
 
 ## Effacées de l'application
 2 janv. (publiées ; vidéo sm-<id>.mp4 et fiche fiches/<id>.json gardées ici) : rêves oubliés (nuit26), Pluton (nuit32), volcan (nuit13), aimant (nuit43), galaxies (nuit35), cœur (nuit01), intrication (complexe1)
