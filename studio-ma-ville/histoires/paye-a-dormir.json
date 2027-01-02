@@ -1,0 +1,565 @@
+{
+ "titre": "Payés à dormir",
+ "troupe": {
+  "banquier": {
+   "nom": "Le banquier",
+   "peau": "#e8b48c",
+   "haut": "#2c3e66",
+   "bas": "#1f2a44",
+   "cheveux": "#6b5a48",
+   "coiffure": "courte",
+   "tenue": "simple",
+   "lunettes": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, on est payé à dormir.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "gros": "ON EST PAYÉ",
+   "couleur": "vert",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Cent euros de l'heure.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "banquier",
+     "fait": "lit",
+     "air": "content"
+    }
+   ],
+   "gros": "100 €",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le travail, c'est gratuit.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "porte",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Du coup, plus personne ne travaille.",
+   "lieu": "magasin",
+   "plan": "large",
+   "acteurs": [],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Le boulanger dort dans son pain.",
+   "lieu": "boulangerie",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le docteur s'endort pendant l'opération.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "dort"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il touche une prime.",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "dort"
+    }
+   ],
+   "gros": "PRIME",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "À l'école, on punit ceux qui écoutent.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "lit",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "papier"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Les voleurs attaquent la banque en pyjama.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "court",
+     "air": "dort"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un jour, le maire s'est endormi en réunion.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "dort",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il ne voulait pas dire : « J'ai dormi. »",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors, il a dit : « J'ai travaillé. »",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "clin",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "TRAVAILLÉ",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Et il a fait une loi.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Depuis, c'est l'homme le plus riche de la ville.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "MILLIARDAIRE",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Il dort vingt-trois heures par jour.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "gros": "23 H",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai un problème.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Je suis insomniaque.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "PAUVRE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "J'ai compté les moutons.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Ils m'ont envoyé la facture.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "papier"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, je suis allé demander conseil au maire.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "content"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Chez lui, ça ronflait très fort.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "J'ai poussé la porte.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le ronflement, c'était une cassette.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "UNE CASSETTE",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Et le maire était debout.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il n'a pas dormi depuis trente ans.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "30 ANS",
+   "couleur": "rouge",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a peur du noir.",
+   "lieu": "chambre",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Toute la ville l'a su.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "pointe",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il a dû tout rembourser.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Nouvelle loi : dormir, c'est payant.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "gros": "PAYANT",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Et ce soir-là, pour la première fois,",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "dort"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "je me suis endormi.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Je dois huit mille euros.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "papier"
+   ],
+   "gros": "8 000 €",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  }
+ ]
+}

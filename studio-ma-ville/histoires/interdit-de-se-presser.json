@@ -1,0 +1,563 @@
+{
+ "titre": "Interdit de se presser",
+ "troupe": {
+  "juge": {
+   "nom": "La juge",
+   "peau": "#8d5a3a",
+   "haut": "#1d1d28",
+   "bas": "#1d1d28",
+   "cheveux": "#f2f2f2",
+   "coiffure": "bigoudis",
+   "tenue": "robe",
+   "lunettes": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, il est interdit de se presser.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "marche",
+     "air": "dort"
+    }
+   ],
+   "gros": "DOUCEMENT",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Vitesse maximum : deux à l'heure.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "gros": "2 KM/H",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Hier, un escargot m'a doublé.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Il a pris une amende.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "lit",
+     "air": "fâché"
+    }
+   ],
+   "panneau": "AMENDE",
+   "objets": [
+    "papier"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Je suis parti chercher du pain mardi.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "content"
+    }
+   ],
+   "gros": "MARDI",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Je suis arrivé jeudi.",
+   "lieu": "boulangerie",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "gros": "JEUDI",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il était dur.",
+   "lieu": "boulangerie",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "fâché"
+    }
+   ],
+   "objets": [
+    "baguette"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Les pompiers viennent à pied.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "marche",
+     "air": "dort"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Quand ils arrivent, c'est un parking.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "TROP TARD",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire a perdu une course.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "court",
+     "air": "choqué"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Contre sa grand-mère.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "court",
+     "air": "rire"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "SA GRAND-MÈRE",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Elle portait ses courses.",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "porte",
+     "air": "clin"
+    }
+   ],
+   "temps": "souvenir",
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et lui avec.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché",
+     "taille": 0.7
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Depuis, il déteste la vitesse.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "À l'école, la récréation dure trois semaines.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "dort"
+    }
+   ],
+   "gros": "3 SEMAINES",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le docteur m'a dit : « C'est urgent. »",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "parle",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "On se revoit au printemps.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "salue",
+     "air": "dort"
+    }
+   ],
+   "gros": "AU PRINTEMPS",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Mais samedi, tout a changé.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "J'ai vu passer un truc vert.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "court",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Très, très vite.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "TRÈS VITE",
+   "couleur": "rouge",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "C'était le maire.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "court",
+     "air": "choqué"
+    }
+   ],
+   "gros": "LE MAIRE ?!",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Le radar a explosé.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "tombe",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "explosion"
+   ]
+  },
+  {
+   "texte": "Toute la ville l'a poursuivi.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "marche",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "À deux à l'heure.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "marche",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "On l'a rattrapé dimanche.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "gros": "DIMANCHE",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il était aux toilettes.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "assis",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "toilettes"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il a dit : « C'était une urgence. »",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "La juge a dit : « Alors, c'est autorisé. »",
+   "lieu": "tribunal",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "juge",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "gros": "AUTORISÉ",
+   "couleur": "vert",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Depuis, pour courir, il faut une bonne raison.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Ce matin, toute la ville est passée en courant.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "court",
+     "air": "choqué"
+    }
+   ],
+   "gros": "URGENCE",
+   "couleur": "rouge",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Le maire a invité tout le monde à manger.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Des pruneaux.",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "clin"
+    }
+   ],
+   "gros": "DES PRUNEAUX",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  }
+ ]
+}

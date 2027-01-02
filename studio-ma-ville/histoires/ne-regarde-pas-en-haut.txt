@@ -1,0 +1,35 @@
+# Interdit de regarder en haut
+!touriste {"nom":"Le touriste","peau":"#f0c29b","haut":"#ff8a3c","bas":"#e9dcae","cheveux":"#d9b45a","coiffure":"courte","tenue":"simple","lunettes":true}
+Dans ma ville, il est interdit de regarder en haut. | rue, large | foule:marche:inquiet | g=INTERDIT/rouge s=boum
+Jamais. | rue, serré | policier:pointe:fâché | s=suspense
+Même si un pigeon te vise. | rue, moyen | moi:attend:inquiet | o=pigeon-tete s=raté
+Du coup, je connais tout le monde par ses chaussures. | rue, plongée | moi:marche:content | s=pop
+Ma voisine, c'est les roses. | rue, moyen | voisine:salue:content | g=LES ROSES/jaune s=pop
+Ma propre mère, je l'ai saluée deux fois. | rue, serré | moi:salue:inquiet | s=raté
+Elle a changé de baskets. | rue, moyen | moi:attend:choqué | s=boum
+Les avions atterrissent quand ils veulent. | place, large | foule:court:choqué | s=whoosh
+Personne n'est au courant. | parc, large | amie:attend:content | s=pop
+Un touriste a dit : « Oh, le beau ciel ! » | place, moyen | touriste:regarde en haut:content | s=suspense
+On ne l'a jamais revu. | place, large | | g=ADIEU/rouge s=boum
+Mais pourquoi ? | place, moyen | moi:attend:blasé | s=pop
+Le maire dit que le ciel est fragile. | bureau, serré | maire:parle:content@0,3.4 | g=FRAGILE/jaune s=suspense
+Qu'à force de le regarder, ça l'use. | bureau, contre-plongée | maire:pointe:clin@0,3.4 | s=pop
+Le docteur a confirmé. | hopital, moyen | docteur:parle:inquiet | s=pop
+Il n'a pas levé la tête. | hopital, serré | docteur:attend:blasé | s=raté
+Mais hier, je suis tombé. | rue, large | moi:tombe:choqué | s=boum e=secousse
+Sur le dos. | rue, plongée | moi:couché:choqué | g=SUR LE DOS/rouge s=suspense
+Et là, j'ai tout vu. | rue, plongée | moi:couché:choqué | s=suspense
+Au balcon de la mairie, il y avait un fil. | place, contre-plongée | moi:regarde en haut:choqué | s=suspense
+Et sur le fil, le slip du maire. | place, moyen | | o=slip g=LE SLIP/rouge s=boum
+À petits pois. | place, serré | | o=slip g=À PETITS POIS/jaune s=pop
+Il n'a jamais eu de sèche-linge. | bureau, moyen, souvenir | maire:se cache:inquiet@0,3.4 | s=raté
+Il avait préféré changer la loi. | bureau, serré, souvenir | maire:parle:clin@0,3.4 | s=suspense
+Alors, j'ai crié : « Levez la tête ! » | place, moyen | moi:crie:rire | s=boum
+Toute la ville a regardé. | place, large | foule:regarde en haut:choqué | s=suspense
+On a pleuré. | place, serré | voisine:regarde en haut:inquiet | s=pop
+Le ciel était magnifique. | place, ciel | | g=WAOUH/vert s=applaudissements
+Le slip, un peu moins. | place, large | | o=slip | s=raté
+Nouvelle loi : interdit de regarder en bas. | estrade, contre-plongée | maire:crie:fâché | g=EN BAS/rouge s=boum
+J'ai demandé pourquoi. | estrade, moyen | moi:parle:inquiet | s=pop
+Il a dit : « Pour rien. » | estrade, serré | maire:parle:inquiet | s=suspense
+Il ne portait pas de pantalon. | place, large | foule:regarde en haut:rire | g=POUR RIEN/jaune s=boum

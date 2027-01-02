@@ -1,0 +1,576 @@
+{
+ "titre": "Tout le monde est célèbre sauf moi",
+ "troupe": {
+  "garde": {
+   "nom": "Le garde du corps",
+   "peau": "#8d5a3a",
+   "haut": "#16161c",
+   "bas": "#16161c",
+   "cheveux": "#111111",
+   "coiffure": "chauve",
+   "tenue": "simple",
+   "lunettes": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, tout le monde est célèbre.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "CÉLÈBRES",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Sauf moi.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Ma voisine signe des autographes pour acheter du pain.",
+   "lieu": "boulangerie",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le plombier a trois gardes du corps.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "marche",
+     "air": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "garde",
+     "fait": "marche",
+     "air": "fâché",
+     "x": -3.6
+    },
+    {
+     "qui": "policier",
+     "fait": "marche",
+     "air": "fâché",
+     "x": 3.6
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Pour déboucher un évier.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le docteur te soigne uniquement si tu l'as vu en concert.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "gros": "EN CONCERT",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire voulait des fans.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il n'en avait qu'un.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "1 FAN",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Son miroir.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, il a fait une loi : tout le monde est une star.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "crie",
+     "air": "content"
+    }
+   ],
+   "gros": "TOUS STARS",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le jour des inscriptions, j'avais piscine.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "PISCINE",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Depuis, je suis le seul inconnu.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le problème, c'est qu'une star a besoin de public.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et le public, c'est moi.",
+   "lieu": "place",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "C'EST MOI",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Tout seul.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "applaudit",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Lundi, j'ai eu quatre cents concerts.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "applaudit",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "400 CONCERTS",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Mardi, j'ai demandé douze mille photos.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "12 000 PHOTOS",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Mercredi, j'ai dit : « Je suis fatigué. »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "La ville s'est arrêtée.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Ils ont campé devant chez moi.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Ils criaient mon nom.",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "crie",
+     "air": "content"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Enfin, presque.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "crie",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "MACHIN !",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire m'a offert un château.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "content",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Juste pour que je lui demande l'heure.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Les journalistes me suivent partout.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "court",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "« Monsieur ! Ça fait quoi, d'être inconnu ? »",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "micro"
+   ],
+   "gros": "EXCLUSIF",
+   "couleur": "rouge",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Je suis en photo sur tous les murs.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Et hier, c'est arrivé.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Je suis devenu célèbre.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "gros": "CÉLÈBRE",
+   "couleur": "vert",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il n'y a plus de public.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "La ville a fermé.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [],
+   "temps": "nuit",
+   "gros": "FERMÉ",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "On cherche un inconnu.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Tu fais quoi, demain ?",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "pointe",
+     "air": "clin"
+    }
+   ],
+   "temps": "nuit",
+   "gros": "TOI ?",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  }
+ ]
+}

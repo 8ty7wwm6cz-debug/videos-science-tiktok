@@ -1,0 +1,36 @@
+# Tout le monde est célèbre sauf moi
+!garde {"nom":"Le garde du corps","peau":"#8d5a3a","haut":"#16161c","bas":"#16161c","cheveux":"#111111","coiffure":"chauve","tenue":"simple","lunettes":true}
+Dans ma ville, tout le monde est célèbre. | place, large | foule:salue:content | g=CÉLÈBRES/jaune s=applaudissements
+Sauf moi. | rue, serré | moi:attend:blasé | s=raté
+Ma voisine signe des autographes pour acheter du pain. | boulangerie, moyen | voisine:salue:content | s=pop
+Le plombier a trois gardes du corps. | rue, large | plombier:marche:content@0 ; garde:marche:fâché@-3.6 ; policier:marche:fâché@3.6 | s=whoosh
+Pour déboucher un évier. | rue, serré | plombier:salue:clin | s=pop
+Le docteur te soigne uniquement si tu l'as vu en concert. | hopital, moyen | docteur:danse:rire | g=EN CONCERT/jaune s=applaudissements
+Mais pourquoi ? | place, contre-plongée | moi:attend:blasé | s=pop
+Le maire voulait des fans. | bureau, moyen, souvenir | maire:attend:inquiet@0,3.4 | s=suspense
+Il n'en avait qu'un. | bureau, serré, souvenir | maire:attend:inquiet@0,3.4 | g=1 FAN/rouge s=raté
+Son miroir. | bureau, contre-plongée, souvenir | maire:salue:content@0,3.4 | s=boum
+Alors, il a fait une loi : tout le monde est une star. | estrade, large | maire:crie:content | g=TOUS STARS/jaune s=applaudissements
+Le jour des inscriptions, j'avais piscine. | rue, moyen | moi:attend:choqué | g=PISCINE/rouge s=raté
+Depuis, je suis le seul inconnu. | rue, large | moi:marche:blasé | s=suspense
+Le problème, c'est qu'une star a besoin de public. | place, serré | voisine:attend:inquiet | s=suspense
+Et le public, c'est moi. | place, moyen | moi:attend:choqué | g=C'EST MOI/rouge s=boum
+Tout seul. | place, large | moi:applaudit:blasé | s=applaudissements
+Lundi, j'ai eu quatre cents concerts. | estrade, moyen | moi:applaudit:inquiet | g=400 CONCERTS/rouge s=boum
+Mardi, j'ai demandé douze mille photos. | rue, serré | moi:crie:inquiet | g=12 000 PHOTOS/jaune s=pop
+Mercredi, j'ai dit : « Je suis fatigué. » | rue, moyen | moi:parle:blasé | s=suspense
+La ville s'est arrêtée. | place, large | foule:attend:choqué | s=boum
+Ils ont campé devant chez moi. | rue, large, nuit | foule:attend:inquiet | s=suspense
+Ils criaient mon nom. | rue, contre-plongée, nuit | foule:crie:content | s=applaudissements
+Enfin, presque. | rue, serré, nuit | voisine:crie:inquiet | g=MACHIN !/jaune s=pop
+Le maire m'a offert un château. | bureau, moyen | maire:parle:content@0,3.4 | s=suspense
+Juste pour que je lui demande l'heure. | bureau, serré | maire:attend:inquiet@0,3.4 | s=raté
+Les journalistes me suivent partout. | rue, large | foule:court:choqué | s=whoosh
+« Monsieur ! Ça fait quoi, d'être inconnu ? » | rue, moyen | amie:parle:content | o=micro g=EXCLUSIF/rouge s=pop
+Je suis en photo sur tous les murs. | place, contre-plongée | moi:salue:inquiet | s=suspense
+Et hier, c'est arrivé. | rue, serré | moi:attend:choqué | s=suspense
+Je suis devenu célèbre. | estrade, contre-plongée | moi:tremble:choqué | g=CÉLÈBRE/vert s=boum
+Il n'y a plus de public. | place, large | | s=suspense
+La ville a fermé. | rue, large, nuit | | g=FERMÉ/rouge s=boum
+On cherche un inconnu. | place, serré, nuit | maire:parle:inquiet | s=suspense
+Tu fais quoi, demain ? | place, serré, nuit | moi:pointe:clin | g=TOI ?/jaune s=pop

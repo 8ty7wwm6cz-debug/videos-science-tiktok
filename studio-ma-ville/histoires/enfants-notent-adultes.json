@@ -1,0 +1,593 @@
+{
+ "titre": "Les enfants notent les adultes",
+ "troupe": {
+  "lea": {
+   "nom": "Léa, six ans",
+   "peau": "#f0c29b",
+   "haut": "#ef6fa8",
+   "bas": "#4a5fb0",
+   "cheveux": "#6b3d1e",
+   "coiffure": "longue",
+   "tenue": "simple"
+  },
+  "tom": {
+   "nom": "Tom, sept ans",
+   "peau": "#a9714b",
+   "haut": "#36a852",
+   "bas": "#2b3350",
+   "cheveux": "#1c1410",
+   "coiffure": "afro",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, ce sont les enfants qui notent les adultes.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "lea",
+     "fait": "pointe",
+     "air": "fâché",
+     "taille": 0.65
+    }
+   ],
+   "gros": "2 SUR 20",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Chaque soir, on a un bulletin.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "inquiet"
+    }
+   ],
+   "panneau": "BULLETIN",
+   "objets": [
+    "papier"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le plombier a eu zéro en coloriage.",
+   "lieu": "ecole",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "gros": "0 SUR 20",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il dépasse.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "tremble",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il redouble la maternelle.",
+   "lieu": "ecole",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 1.5
+    },
+    {
+     "qui": "lea",
+     "fait": "salue",
+     "air": "content",
+     "x": -1.9,
+     "taille": 0.65
+    }
+   ],
+   "gros": "REDOUBLE",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il a quarante-trois ans.",
+   "lieu": "ecole",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le docteur a perdu cinq points.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "– 5",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Pas de sucette après la piqûre.",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "tom",
+     "fait": "pointe",
+     "air": "fâché",
+     "taille": 0.7
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai dix-neuf.",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "19 SUR 20",
+   "couleur": "vert",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Je fais très bien le cheval.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Un jour, le maire a dit : « Un enfant pourrait faire mon travail. »",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Léa a levé la main.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "lea",
+     "fait": "salue",
+     "air": "content",
+     "taille": 0.65
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "MOI",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "En une semaine, elle a réparé toutes les routes.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "lea",
+     "fait": "marche",
+     "air": "content",
+     "taille": 0.65
+    }
+   ],
+   "objets": [
+    "camion"
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Elle a supprimé les épinards.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "lea",
+     "fait": "crie",
+     "air": "fâché",
+     "taille": 0.65
+    }
+   ],
+   "gros": "SUPPRIMÉS",
+   "couleur": "vert",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Et la sieste est devenue obligatoire pour les adultes.",
+   "lieu": "parc",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le maire, lui, a eu deux sur vingt.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "gros": "2 SUR 20",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Motif : « Parle la bouche pleine. »",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "lit",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "panneau": "BAVARD",
+   "objets": [
+    "papier"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il a fait signer son bulletin par sa maman.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "marche",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle a quatre-vingt-dix-sept ans.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "gros": "97 ANS",
+   "couleur": "jaune",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il est privé de mairie.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "pointe",
+     "air": "fâché",
+     "x": -1.8
+    },
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 1.8
+    }
+   ],
+   "gros": "PRIVÉ",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, il a triché.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "marche",
+     "air": "clin"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il s'est déguisé en enfant.",
+   "lieu": "ecole",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "saute",
+     "air": "content",
+     "taille": 0.6
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Avec la moustache.",
+   "lieu": "ecole",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "clin",
+     "taille": 0.6
+    }
+   ],
+   "temps": "nuit",
+   "gros": "LA MOUSTACHE",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Et il s'est mis vingt sur vingt.",
+   "lieu": "ecole",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "rire",
+     "taille": 0.7
+    }
+   ],
+   "gros": "20 SUR 20",
+   "couleur": "vert",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le lendemain, la maîtresse l'a cru.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Depuis, il est en CP.",
+   "lieu": "ecole",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 1.3,
+     "taille": 0.6
+    },
+    {
+     "qui": "tom",
+     "fait": "attend",
+     "air": "content",
+     "x": -1.5,
+     "taille": 0.65
+    }
+   ],
+   "gros": "EN CP",
+   "couleur": "jaune",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il ne peut plus le dire.",
+   "lieu": "ecole",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "choqué",
+     "taille": 0.6
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Hier, il m'a glissé un petit mot.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "choqué"
+    }
+   ],
+   "panneau": "AU SECOURS",
+   "objets": [
+    "papier"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "J'ai corrigé les fautes.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "gros": "4 FAUTES",
+   "couleur": "rouge",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Huit sur vingt.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "taille": 0.6
+    }
+   ],
+   "gros": "8 SUR 20",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Il progresse.",
+   "lieu": "rue",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  }
+ ]
+}

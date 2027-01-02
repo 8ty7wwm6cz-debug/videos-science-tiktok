@@ -33,5 +33,9 @@ for n, l in enumerate(open(sys.argv[1], encoding='utf8'), 1):
     scenes.append(s)
 if err: sys.exit('\n'.join(err))
 nb = sum(len(re.findall(r"[\w’']+", s['texte'])) for s in scenes)
-out = sys.argv[1].replace('.txt', '.json'); json.dump(dict(titre=titre, troupe=troupe, scenes=scenes), open(out, 'w'), ensure_ascii=False, indent=1)
+out = sys.argv[1].replace('.txt', '.json'); h = dict(titre=titre, troupe=troupe, scenes=scenes)
+if os.path.exists(out):  # mêmes phrases : la voix déjà calée est gardée, seule l'image change
+    v = json.load(open(out))
+    if [x['texte'] for x in v['scenes']] == [x['texte'] for x in scenes]: h.update({k: v[k] for k in ('voix', 'duree', 'debuts', 'mots') if k in v})
+json.dump(h, open(out, 'w'), ensure_ascii=False, indent=1)
 print(out, len(scenes), 'plans', nb, 'mots')

@@ -210,7 +210,7 @@ const OBJETS = {
   toilettes: () => groupe(doux(1.7, .4, 2, '#fff', 0, 1.5, .1, .18), cyl(.85, .55, 1.3, '#ff9ec4', 0, .65, .1), doux(2.3, 2.1, .7, '#ff9ec4', 0, 2.5, -1.15, .15), cyl(.12, .12, .2, '#c9d2da', 0, 3.62, -1.1), place(groupe(cyl(.35, .35, .5, '#fff', 0, 0, 0)), 1.9, .3, .6)),
   valise: () => groupe(doux(1.8, 1.4, .7, '#b5562e', 0, .75, 0, .12), boite(.2, 1.42, .74, '#f7c93b', -.5, .75, 0), boite(.2, 1.42, .74, '#f7c93b', .5, .75, 0), place(tore(.28, .07, '#5b2a22'), 0, 1.5, 0)),
   colis: () => groupe(doux(1.9, 1.5, 1.5, '#d19a5b', 0, .75, 0, .05), boite(.35, 1.52, 1.53, '#f3dcae', 0, .75, 0), enseigne('FRAGILE', .8, .3, '#e8402a', '#fff', .5, .9, .78)),
-  papier: () => groupe(boite(2.2, 1.7, .04, '#fffbe6', 0, 0, 0), enseigne('VOUS ÉTIEZ ABSENTS', 2, .45, null, '#d92b26', 0, .45, .03), [0, -.25, -.5].map((y) => boite(1.6, .06, .01, '#9aa3b5', 0, y, .03))),
+  papier: (txt = 'VOUS ÉTIEZ ABSENTS') => groupe(boite(2.2, 1.7, .04, '#fffbe6', 0, 0, 0), enseigne(txt, 2, .45, null, '#d92b26', 0, .45, .03), [0, -.25, -.5].map((y) => boite(1.6, .06, .01, '#9aa3b5', 0, y, .03))),
   telephone: () => groupe(doux(.45, .9, .12, '#1b1d2a', 0, 0, 0, .04), boite(.36, .7, .02, lueur('#7fd6ff', .7), 0, 0, .07)),
   meteorite,
   pigeon: () => pigeon(), chat: () => chat(), pigeons: () => groupe(Array.from({ length: 11 }, (_, i) => place(pigeon(i), (i % 4 - 1.5) * 2.1 + (i % 3) * .3, 0, Math.floor(i / 4) * 1.9 - 1, (hasard(i) - .5) * .9, .8))),
@@ -220,6 +220,8 @@ const OBJETS = {
   chaise: () => groupe(doux(2.1, .3, 2, '#e8402a', 0, 1.5, .1, .1), doux(2.1, 2.6, .3, '#e8402a', 0, 2.9, -1.05, .1), [-.85, .85].map((x) => [-.75, .95].map((z) => boite(.22, 1.4, .22, '#7a4a2a', x, .7, z)))),
   micro: () => groupe(cyl(.05, .05, 3.4, '#28304a', 0, 1.7, 0), cyl(.5, .6, .12, '#28304a', 0, .06, 0), boule(.3, '#3a4055', 0, 3.6, 0)),
   poteau: () => groupe(cyl(.2, .26, 3, '#7a4a2a', 0, 1.5, 0), boite(1.6, .16, 1.6, '#5b3a22', 0, 2.95, 0)),
+  slip: () => { const pois = [[-.95, .15], [-.35, -.2], [.3, .2], [.95, -.05], [-.65, .5], [.65, .55], [0, .6], [0, -.65]].map(([x, y]) => { const p = cyl(.13, .13, .06, '#e5342b', x, 3.5 + y, .2); p.rotation.x = Math.PI / 2; return p; });
+    return groupe(cyl(.12, .12, 5.4, '#8a8f99', -3.4, 2.7, 0), cyl(.12, .12, 5.4, '#8a8f99', 3.4, 2.7, 0), boite(6.8, .05, .05, '#f4f4f4', 0, 4.6, 0), doux(2.8, 1.25, .34, '#ffffff', 0, 3.85, 0), doux(1.25, .95, .34, '#ffffff', 0, 3, 0), boite(2.84, .2, .38, '#e5342b', 0, 4.42, 0), boite(.14, .45, .5, '#e8b04a', -1.1, 4.6, 0), boite(.14, .45, .5, '#e8b04a', 1.1, 4.6, 0), ...pois); },
   panneau: () => groupe(boite(.25, 3, .25, '#7a4a2a', 0, 1.5, 0), doux(3.4, 1.8, .2, '#fff', 0, 3.6, 0)),
   lit: () => lit('#ff7fb0'), voiture: () => voiture('#e8402a'),
   camion: () => groupe(doux(7, 3, 2.8, '#d92b26', -.4, 2.3, 0, .15), doux(2.2, 2.4, 2.7, '#d92b26', 4, 2, 0, .15), boite(1.2, 1, 2.75, '#9fd0f5', 4.2, 2.6, 0), boite(7.2, .3, 2.9, '#fff', -.4, 1.7, 0), boule(.3, lueur('#3aa0ff', 1.3), 3.8, 3.5, 0), boite(7, .2, .9, '#dfe6ec', -.4, 4.1, 0), [-2.6, 1, 4].map((x) => [-1.3, 1.3].map((z) => { const r = cyl(.65, .65, .4, '#23252e', x, .65, z); r.rotation.x = Math.PI / 2; return r; }))),
@@ -243,7 +245,7 @@ const AIDE = {
   airs: ['content', 'choqué', 'inquiet', 'fâché', 'clin', 'rire', 'dort', 'blasé'],
   plans: ['moyen', 'serré', 'large', 'très large', 'contre-plongée', 'plongée', 'profil', 'ciel'],
   temps: ['jour', 'nuit', 'pluie', 'éclipse', 'souvenir', 'couchant'],
-  sons: ['pouf', 'boum', 'ding', 'whoosh', 'pop', 'applaudissements', 'téléphone', 'sirène', 'suspense', 'raté'],
+  sons: ['pouf', 'boum', 'whoosh', 'pop', 'applaudissements', 'téléphone', 'sirène', 'suspense', 'raté'],
   effets: ['pouf', 'secousse', 'explosion'],
   coiffures: ['courte', 'pics', 'longue', 'bigoudis', 'afro', 'chignon', 'chauve'],
   chapeaux: ['aucun', 'casquette', 'maire', 'pompier', 'police', 'chantier', 'docteur', 'serviette', 'couronne', 'caisse'],
@@ -370,7 +372,7 @@ class Moteur {
     // Objets
     const pr = solo[0] && this.persos[solo[0].qui + '1'];
     for (const o of ob) {
-      const [k, mode] = String(o).split('-'); if (!OBJETS[k]) continue; const g = this.objet(k); g.visible = true; g.rotation.set(0, 0, 0); g.scale.setScalar(1);
+      const [k, mode] = String(o).split('-'); if (!OBJETS[k]) continue; const g = k === 'papier' && sc.panneau ? this.objets['papier:' + sc.panneau] ||= (() => { const p = OBJETS.papier(sc.panneau); this.s.add(p); return p; })() : this.objet(k); g.visible = true; g.rotation.set(0, 0, 0); g.scale.setScalar(1);
       const px = pr ? pr.position.x : 0;
       if (k === 'meteorite') {
         const f = g.userData.flammes, tr = mode === 'part' ? -1 : 1; let y = 26 - q * 9, z = -12, x = 3 - q * 3, feu = 1;
@@ -390,12 +392,13 @@ class Moteur {
       else if (k === 'croissant' && mode === 'tombe') g.children.length && (g.position.set(px + Math.sin(u * 2) * .4, Math.max(.2, 8 - u * 7), 2), g.rotation.set(u * 3, u * 2, 0), g.scale.setScalar(1.8));
       else if (k === 'pigeon' && mode === 'tete' && pr) { pr.updateMatrixWorld(true); const v = new THREE.Vector3(0, 1.35, 0); pr.userData.j.tete.localToWorld(v); g.position.copy(v); g.scale.setScalar(.8); g.rotation.y = pr.rotation.y; }
       else if ((k === 'pigeon' || k === 'chat') && !pr) { const poteau = this.objet('poteau'); poteau.visible = true; poteau.position.set(0, ys, 0); g.position.set(0, ys + 3, 0); g.rotation.y = Math.sin(u * 2.4) * .3; g.scale.setScalar(1.1); }
+      else if (k === 'slip') { g.position.set(0, ys, pr ? -2.5 : 0); g.rotation.x = Math.sin(u * 2.2) * .03; }
       else if (k === 'micro') g.position.set(px + .9, ys, (solo[0]?.z ?? 0) + 1.7);
       else if (n === 1 && pr && (sc.plan || 'moyen') === 'moyen') { g.position.set(px + 1.25, ys, (solo[0].z ?? 0) + 2.2); g.scale.setScalar(.75); g.rotation.y = -.35; }
       else g.position.set(px + 2.6, ys, .9);
     }
     // Panneau écrit : « panneau » contient le texte, posé à côté du premier personnage ou au centre
-    if (sc.panneau) { const k = 'ecrit:' + sc.panneau; if (!this.objets[k]) { const w = Math.min(5.4, 2 + sc.panneau.length * .2); this.objets[k] = groupe(boite(.25, 3, .25, '#7a4a2a', 0, 1.5, 0), doux(w, 1.5, .2, '#fff', 0, 3.5, 0), enseigne(sc.panneau, w - .3, 1.1, null, '#d92b26', 0, 3.5, .12)); this.s.add(this.objets[k]); } const g = this.objets[k]; g.visible = true; g.position.set(pr ? pr.position.x + 3 : 0, ys, pr ? -.6 : 0); }
+    if (sc.panneau && !ob.some((o) => String(o).startsWith('papier'))) { const k = 'ecrit:' + sc.panneau; if (!this.objets[k]) { const w = Math.min(5.4, 2 + sc.panneau.length * .2); this.objets[k] = groupe(boite(.25, 3, .25, '#7a4a2a', 0, 1.5, 0), doux(w, 1.5, .2, '#fff', 0, 3.5, 0), enseigne(sc.panneau, w - .3, 1.1, null, '#d92b26', 0, 3.5, .12)); this.s.add(this.objets[k]); } const g = this.objets[k]; g.visible = true; g.position.set(pr ? pr.position.x + 3 : 0, ys, pr ? -.6 : 0); }
     // Effets
     const fx = sc.effets || [], cible = pr ? pr.position : new THREE.Vector3(0, 0, 0);
     this.fumee.visible = fx.includes('pouf') && u < .75;
@@ -433,7 +436,6 @@ function joue(ctx, dest, nom, t0) {
   ({
     pouf: () => { bruit(.35, 'lowpass', 2400, 200, .5); note(420, 90, .22, .35); },
     boum: () => { bruit(1.6, 'lowpass', 900, 50, .8); note(110, 28, 1.3, .8); },
-    ding: () => { note(880, 878, .9, .32); note(1760, 1758, .5, .1); note(698, 696, 1.2, .32, 'sine', .42); note(1396, 1394, .6, .1, 'sine', .42); },
     whoosh: () => bruit(.4, 'bandpass', 300, 3200, .4, .18),
     pop: () => note(320, 940, .09, .35),
     applaudissements: () => { for (let k = 0; k < 46; k++) { const n = 900, b = ctx.createBuffer(1, n, ctx.sampleRate), x = b.getChannelData(0); for (let i = 0; i < n; i++) x[i] = (Math.random() * 2 - 1) * Math.exp(-i / 130); const s = ctx.createBufferSource(), g = ctx.createGain(); g.gain.value = .08 + Math.random() * .1; s.buffer = b; s.connect(g); g.connect(dest); s.start(t0 + Math.random() * 1.5); } },

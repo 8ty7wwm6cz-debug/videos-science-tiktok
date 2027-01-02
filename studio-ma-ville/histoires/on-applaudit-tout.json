@@ -1,0 +1,610 @@
+{
+ "titre": "On applaudit tout",
+ "troupe": {
+  "voleur": {
+   "nom": "Le voleur",
+   "peau": "#e0a87c",
+   "haut": "#2b2b33",
+   "bas": "#1d1d24",
+   "cheveux": "#1c1410",
+   "coiffure": "courte",
+   "chapeau": "casquette",
+   "tenue": "simple",
+   "moustache": true
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, on doit applaudir tout ce que font les gens.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "content"
+    }
+   ],
+   "gros": "BRAVO !",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Absolument tout.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "applaudit",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Ce matin, j'ai mis une chaussette.",
+   "lieu": "chambre",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Ma voisine a pleuré.",
+   "lieu": "chambre",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "applaudit",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "J'ai mis la deuxième.",
+   "lieu": "chambre",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "LA DEUXIÈME",
+   "couleur": "vert",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Elle s'est évanouie.",
+   "lieu": "chambre",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "sons": [
+    "boum"
+   ],
+   "effets": [
+    "secousse"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "À six ans, le maire a joué de la flûte.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "content",
+     "taille": 0.6
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Personne n'a applaudi.",
+   "lieu": "ecole",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "taille": 0.6
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Même sa mère a dit : « Moyen. »",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "MOYEN",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Hier, le docteur a raté une opération.",
+   "lieu": "hopital",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Standing ovation.",
+   "lieu": "hopital",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "docteur",
+     "fait": "salue",
+     "air": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire",
+     "x": 0.0,
+     "z": -2.0
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Le patient applaudissait aussi.",
+   "lieu": "hopital",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "plombier",
+     "fait": "applaudit",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le soir, un voleur est entré chez moi.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "marche",
+     "air": "clin",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a pris ma télé.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "porte",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "colis"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "J'ai applaudi.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "applaudit",
+     "air": "blasé",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "C'est la loi.",
+   "lieu": "salon",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "applaudit",
+     "air": "fâché",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il a salué.",
+   "lieu": "salon",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "salue",
+     "air": "content",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Et il est revenu pour un rappel.",
+   "lieu": "salon",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "danse",
+     "air": "rire",
+     "x": 0.0,
+     "z": 1.0
+    }
+   ],
+   "temps": "nuit",
+   "gros": "RAPPEL",
+   "couleur": "jaune",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Il a pris le canapé.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "voleur",
+     "fait": "court",
+     "air": "content"
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Et le maire ?",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire, lui, se fait applaudir quand il respire.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Et le premier qui arrête va en prison.",
+   "lieu": "prison",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "policier",
+     "fait": "pointe",
+     "air": "fâché"
+    }
+   ],
+   "gros": "PRISON",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Alors, mardi, personne n'a arrêté.",
+   "lieu": "estrade",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Pendant neuf heures.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "9 HEURES",
+   "couleur": "rouge",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "On avait les mains comme des steaks.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "applaudit",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors, j'ai crié : « Stop ! »",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "crie",
+     "air": "fâché"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "STOP",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Silence.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le maire est devenu tout pâle.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il a sorti sa flûte.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il a joué.",
+   "lieu": "estrade",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "C'était atroce.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "se cache",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors, il a démissionné.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "marche",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "FINI",
+   "couleur": "vert",
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Et là, pour la première fois, on a applaudi pour de vrai.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Du coup, il est revenu.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "gros": "RAPPEL",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  }
+ ]
+}

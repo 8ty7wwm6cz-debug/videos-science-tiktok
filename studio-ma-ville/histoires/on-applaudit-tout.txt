@@ -1,0 +1,37 @@
+# On applaudit tout
+!voleur {"nom":"Le voleur","peau":"#e0a87c","haut":"#2b2b33","bas":"#1d1d24","cheveux":"#1c1410","coiffure":"chauve","tenue":"simple","moustache":true}
+Dans ma ville, on doit applaudir tout ce que font les gens. | place, large | foule:applaudit:content | g=BRAVO !/jaune s=applaudissements
+Absolument tout. | rue, serré | voisine:applaudit:content | s=pop
+Ce matin, j'ai mis une chaussette. | chambre, moyen | moi:attend:content | s=pop
+Ma voisine a pleuré. | chambre, serré | voisine:applaudit:inquiet | s=applaudissements
+J'ai mis la deuxième. | chambre, contre-plongée | moi:salue:content | g=LA DEUXIÈME/vert s=suspense
+Elle s'est évanouie. | chambre, plongée | voisine:couché:dort | s=boum e=secousse
+Mais pourquoi ? | place, contre-plongée | moi:attend:blasé | s=pop
+À six ans, le maire a joué de la flûte. | ecole, moyen, souvenir | maire:parle:content*0.6 | s=whoosh
+Personne n'a applaudi. | ecole, serré, souvenir | maire:attend:inquiet*0.6 | s=raté
+Même sa mère a dit : « Moyen. » | ecole, moyen, souvenir | voisine:parle:blasé | g=MOYEN/rouge s=boum
+Hier, le docteur a raté une opération. | hopital, moyen | docteur:attend:inquiet | s=raté
+Standing ovation. | hopital, large | docteur:salue:content@0 ; foule:applaudit:rire@0,-2 | s=applaudissements
+Le patient applaudissait aussi. | hopital, serré | plombier:applaudit:content | s=pop
+Le soir, un voleur est entré chez moi. | salon, moyen, nuit | voleur:marche:clin@0,1 | s=suspense
+Il a pris ma télé. | salon, serré, nuit | voleur:porte:content@0,1 | o=colis s=whoosh
+J'ai applaudi. | salon, moyen, nuit | moi:applaudit:blasé@0,1 | s=applaudissements
+C'est la loi. | salon, serré, nuit | moi:applaudit:fâché@0,1 | s=pop
+Il a salué. | salon, contre-plongée, nuit | voleur:salue:content@0,1 | s=applaudissements
+Et il est revenu pour un rappel. | salon, moyen, nuit | voleur:danse:rire@0,1 | g=RAPPEL/jaune s=whoosh
+Il a pris le canapé. | rue, large, nuit | voleur:court:content | s=raté
+Et le maire ? | place, serré | moi:attend:inquiet | s=pop
+Le maire, lui, se fait applaudir quand il respire. | estrade, contre-plongée | maire:salue:content | s=applaudissements
+Et le premier qui arrête va en prison. | prison, moyen | policier:pointe:fâché | g=PRISON/rouge s=boum
+Alors, mardi, personne n'a arrêté. | estrade, large | foule:applaudit:inquiet | s=applaudissements
+Pendant neuf heures. | place, large, couchant | foule:applaudit:choqué | g=9 HEURES/rouge s=suspense
+On avait les mains comme des steaks. | place, serré, couchant | pompier:applaudit:choqué | s=raté
+Alors, j'ai crié : « Stop ! » | place, contre-plongée, couchant | moi:crie:fâché | g=STOP/rouge s=boum
+Silence. | place, large, couchant | foule:attend:choqué | s=suspense
+Le maire est devenu tout pâle. | estrade, serré, couchant | maire:tremble:choqué | s=suspense
+Il a sorti sa flûte. | estrade, moyen, couchant | maire:attend:inquiet | s=pop
+Il a joué. | estrade, serré, couchant | maire:parle:inquiet | s=whoosh
+C'était atroce. | place, large, couchant | foule:se cache:choqué | s=raté
+Alors, il a démissionné. | estrade, moyen, couchant | maire:marche:inquiet | g=FINI/vert s=pop
+Et là, pour la première fois, on a applaudi pour de vrai. | place, large, couchant | foule:applaudit:rire | s=applaudissements
+Du coup, il est revenu. | estrade, contre-plongée, couchant | maire:salue:rire | g=RAPPEL/rouge s=boum

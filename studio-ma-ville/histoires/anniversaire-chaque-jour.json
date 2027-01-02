@@ -1,0 +1,510 @@
+{
+ "titre": "C'est ton anniversaire tous les jours",
+ "troupe": {
+  "bebe": {
+   "nom": "Le petit Léo",
+   "peau": "#f0c29b",
+   "haut": "#f2c230",
+   "bas": "#3a66b0",
+   "cheveux": "#8a5a2b",
+   "coiffure": "courte",
+   "tenue": "salopette"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, c'est ton anniversaire tous les jours.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "gros": "JOYEUX ANNIVERSAIRE",
+   "couleur": "jaune",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Sauf que tu prends un an à chaque fois.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "gros": "+ 1 AN",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Lundi, j'avais vingt-cinq ans.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "danse",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Dimanche, j'en avais trente et un.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "gros": "31 ANS",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "À la fin du mois, j'avais mal au dos.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "tremble",
+     "air": "fâché"
+    }
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le petit Léo est entré à l'école mardi.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "saute",
+     "air": "content",
+     "taille": 0.6
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Vendredi, il passait le permis.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "salue",
+     "air": "clin"
+    }
+   ],
+   "objets": [
+    "voiture"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "En mars, il était à la retraite.",
+   "lieu": "parc",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "gros": "RETRAITÉ",
+   "couleur": "jaune",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Mais pourquoi ?",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le maire adore le gâteau.",
+   "lieu": "restaurant",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Mais il n'y avait droit qu'une fois par an.",
+   "lieu": "restaurant",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "fâché"
+    }
+   ],
+   "temps": "souvenir",
+   "gros": "1 FOIS",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Alors, il a changé la loi.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "clin",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "souvenir",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Depuis, il mange un gâteau par jour.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "danse",
+     "air": "rire",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Ma voisine a trois cent douze ans.",
+   "lieu": "rue",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "312 ANS",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Il faut les pompiers pour éteindre ses bougies.",
+   "lieu": "rue",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "pompier",
+     "fait": "court",
+     "air": "choqué"
+    },
+    {
+     "qui": "voisine",
+     "fait": "attend",
+     "air": "content",
+     "x": -3.0
+    }
+   ],
+   "objets": [
+    "camion"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Mais un truc m'a paru bizarre.",
+   "lieu": "place",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le maire, lui, ne vieillit pas.",
+   "lieu": "place",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "gros": "BIZARRE",
+   "couleur": "rouge",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "J'ai fouillé son bureau.",
+   "lieu": "bureau",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "marche",
+     "air": "inquiet",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "nuit",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "J'ai trouvé sa carte d'identité.",
+   "lieu": "bureau",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "lit",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "papier"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Il n'a jamais soufflé une seule bougie.",
+   "lieu": "bureau",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "choqué",
+     "x": 0.0,
+     "z": 3.4
+    }
+   ],
+   "temps": "nuit",
+   "gros": "JAMAIS",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Officiellement, le maire a quatre ans.",
+   "lieu": "estrade",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "tremble",
+     "air": "choqué"
+    }
+   ],
+   "gros": "4 ANS",
+   "couleur": "rouge",
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le policier l'a ramené à l'école.",
+   "lieu": "ecole",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 1.0
+    },
+    {
+     "qui": "policier",
+     "fait": "pointe",
+     "air": "fâché",
+     "x": -1.6
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "À midi, il a fait la sieste.",
+   "lieu": "ecole",
+   "plan": "plongée",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "couché",
+     "air": "dort"
+    }
+   ],
+   "sons": [
+    "pouf"
+   ]
+  },
+  {
+   "texte": "Alors, on a inversé la loi.",
+   "lieu": "estrade",
+   "plan": "contre-plongée",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "content"
+    }
+   ],
+   "gros": "– 1 AN",
+   "couleur": "vert",
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Maintenant, on perd un an par jour.",
+   "lieu": "place",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "danse",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Ma voisine refait du skate.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "voisine",
+     "fait": "saute",
+     "air": "rire"
+    }
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Moi, j'ai de nouveau vingt-cinq ans.",
+   "lieu": "rue",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Le petit Léo avait un an hier.",
+   "lieu": "parc",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "bebe",
+     "fait": "salue",
+     "air": "content",
+     "taille": 0.45
+    }
+   ],
+   "gros": "1 AN",
+   "couleur": "jaune",
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "On le cherche.",
+   "lieu": "parc",
+   "plan": "large",
+   "acteurs": [],
+   "temps": "couchant",
+   "gros": "LÉO ?",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  }
+ ]
+}

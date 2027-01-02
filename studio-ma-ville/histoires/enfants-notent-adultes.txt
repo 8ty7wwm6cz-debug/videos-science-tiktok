@@ -1,0 +1,35 @@
+# Les enfants notent les adultes
+!lea {"nom":"Léa, six ans","peau":"#f0c29b","haut":"#ef6fa8","bas":"#4a5fb0","cheveux":"#6b3d1e","coiffure":"longue","tenue":"simple"}
+!tom {"nom":"Tom, sept ans","peau":"#a9714b","haut":"#36a852","bas":"#2b3350","cheveux":"#1c1410","coiffure":"afro","tenue":"simple"}
+Dans ma ville, ce sont les enfants qui notent les adultes. | ecole, moyen | lea:pointe:fâché*0.65 | g=2 SUR 20/rouge s=boum
+Chaque soir, on a un bulletin. | rue, moyen | moi:lit:inquiet | p=BULLETIN o=papier s=suspense
+Le plombier a eu zéro en coloriage. | ecole, serré | plombier:attend:inquiet | g=0 SUR 20/rouge s=raté
+Il dépasse. | ecole, moyen | plombier:tremble:inquiet | s=pop
+Il redouble la maternelle. | ecole, large | plombier:attend:blasé@1.5 ; lea:salue:content@-1.9*0.65 | g=REDOUBLE/rouge s=boum
+Il a quarante-trois ans. | ecole, serré | plombier:attend:fâché | s=raté
+Le docteur a perdu cinq points. | hopital, moyen | docteur:attend:choqué | g=– 5/rouge s=boum
+Pas de sucette après la piqûre. | hopital, serré | tom:pointe:fâché*0.7 | s=pop
+Moi, j'ai dix-neuf. | rue, contre-plongée | moi:salue:content | g=19 SUR 20/vert s=applaudissements
+Je fais très bien le cheval. | parc, moyen | moi:saute:rire | s=whoosh
+Mais pourquoi ? | place, contre-plongée | moi:attend:blasé | s=pop
+Un jour, le maire a dit : « Un enfant pourrait faire mon travail. » | estrade, moyen, souvenir | maire:parle:content | s=suspense
+Léa a levé la main. | ecole, moyen, souvenir | lea:salue:content*0.65 | g=MOI/jaune s=pop
+En une semaine, elle a réparé toutes les routes. | rue, large | lea:marche:content*0.65 | o=camion s=applaudissements
+Elle a supprimé les épinards. | restaurant, moyen | lea:crie:fâché*0.65 | g=SUPPRIMÉS/vert s=boum
+Et la sieste est devenue obligatoire pour les adultes. | parc, plongée | policier:couché:dort | s=suspense
+Le maire, lui, a eu deux sur vingt. | bureau, serré | maire:attend:fâché@0,3.4 | g=2 SUR 20/rouge s=raté
+Motif : « Parle la bouche pleine. » | bureau, moyen | maire:lit:choqué@0,3.4 | p=BAVARD o=papier s=pop
+Il a fait signer son bulletin par sa maman. | rue, large | maire:marche:inquiet | s=suspense
+Elle a quatre-vingt-dix-sept ans. | rue, serré | voisine:attend:fâché | g=97 ANS/jaune s=pop
+Il est privé de mairie. | rue, moyen | voisine:pointe:fâché@-1.8 ; maire:attend:inquiet@1.8 | g=PRIVÉ/rouge s=boum
+Alors, il a triché. | ecole, moyen, nuit | maire:marche:clin | s=suspense
+Il s'est déguisé en enfant. | ecole, large, nuit | maire:saute:content*0.6 | s=pouf
+Avec la moustache. | ecole, serré, nuit | maire:attend:clin*0.6 | g=LA MOUSTACHE/jaune s=raté
+Et il s'est mis vingt sur vingt. | ecole, contre-plongée | maire:salue:rire*0.7 | g=20 SUR 20/vert s=applaudissements
+Le lendemain, la maîtresse l'a cru. | ecole, moyen | amie:salue:content | s=pop
+Depuis, il est en CP. | ecole, large | maire:attend:inquiet@1.3*0.6 ; tom:attend:content@-1.5*0.65 | g=EN CP/jaune s=boum
+Il ne peut plus le dire. | ecole, serré | maire:attend:choqué*0.6 | s=suspense
+Hier, il m'a glissé un petit mot. | rue, moyen | moi:lit:choqué | p=AU SECOURS o=papier s=suspense
+J'ai corrigé les fautes. | rue, serré | moi:parle:content | g=4 FAUTES/rouge s=pop
+Huit sur vingt. | ecole, moyen | maire:attend:inquiet*0.6 | g=8 SUR 20/jaune s=raté
+Il progresse. | rue, contre-plongée | moi:salue:clin | s=applaudissements

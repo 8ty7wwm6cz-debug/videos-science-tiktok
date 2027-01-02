@@ -33,6 +33,7 @@
   "chaise",
   "micro",
   "poteau",
+  "slip",
   "panneau",
   "lit",
   "voiture",
@@ -90,7 +91,6 @@
  "sons": [
   "pouf",
   "boum",
-  "ding",
   "whoosh",
   "pop",
   "applaudissements",

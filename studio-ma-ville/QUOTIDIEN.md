@@ -1,7 +1,7 @@
 # Cinq vidéos « Dans ma ville » par jour, jusqu'au 30 janvier 2027
 
 Demandes du propriétaire (30 décembre 2026) : 5 nouvelles vidéos par jour, bien espacées, du 1er janvier au 30 janvier 2027 (date de fin décidée le 31 décembre, elle remplace « toute l'année »), préparées à l'avance, sur le TikTok relié à Zernio (nael.setiey, compte 6b341ce215cb529162dd3805), environ 1 minute et jamais plus, 60 images par seconde.
-Règles déjà données pour ses vidéos : voix 1 « Malice » (gratuite), **aucune musique** (décision du propriétaire, 30 décembre au soir : ne plus en proposer, sauf s'il le demande), « Contenu généré par IA. » avant les hashtags, ne rien acheter, ne rien supprimer sans son accord.
+Règles déjà données pour ses vidéos : voix 1 « Malice » (gratuite), **pas de bruit « ding-dong »** (retiré du moteur le 2 janvier à sa demande : « le petit bruit comme dans un ascenseur » ; éviter aussi `téléphone` et `sirène`, qui font « tut tut »), **aucune musique** (décision du propriétaire, 30 décembre au soir : ne plus en proposer, sauf s'il le demande), « Contenu généré par IA. » avant les hashtags, ne rien acheter, ne rien supprimer sans son accord.
 
 Style demandé le 30 décembre (exemple : la ville où le plus grand front est le plus riche) : une règle très visible à l'image et poussée trop loin, le maire est la vedette (il a toujours le plus gros, le plus haut, le pire), il se vexe, son secret ridicule est découvert, retournement, puis une nouvelle règle encore plus bête et une question au spectateur. S'en inspirer sans recopier l'histoire ni les phrases, et sans reprendre la musique d'un autre créateur.
 
@@ -45,9 +45,19 @@ Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seu
 - tous-en-maire : tout le monde ressemble au maire ; les impôts arrivent
 - mensonge-geant : mentir fait grandir ; le maire vit dans ma poche et ment sur le flan
 - dix-mots : dix mots par jour ; le discours économisé trente ans fait « euh »
+- on-applaudit-tout : on applaudit tout ; le maire démissionne, on applaudit, il revient saluer
+- paye-a-dormir : on est payé à dormir ; le maire a peur du noir, puis dormir devient payant
+- anniversaire-chaque-jour : un an de plus chaque jour ; on inverse la loi, on cherche le petit Léo
+- interdit-de-se-presser : deux à l'heure ; le maire courait aux toilettes, puis des pruneaux pour tous
+- pardon-aux-objets : on s'excuse auprès des objets ; la chaise est élue maire
+- enfants-notent-adultes : les enfants notent les adultes ; le maire se retrouve en CP
+- ne-regarde-pas-en-haut : interdit de lever la tête ; le slip à pois du maire, puis le pantalon
+- seul-inconnu : tout le monde est célèbre sauf moi ; il n'y a plus de public
 - à éviter aussi : une limite de taille (sujet de la vidéo donnée en exemple)
 
 Contrôle d'une vidéo finie : `bash outils/controle.sh videos/<nom>.mp4 planche.jpg`. Temps à prévoir : environ 25 minutes par vidéo.
+
+Le texte d'un papier tenu en main s'écrit avec `p=FACTURE o=papier`. Refaire `ecrire.py` garde la voix déjà calée tant que les phrases ne changent pas. Deux personnages côte à côte : donner un `@x` à chacun.
 
 ## Lumière de la ville (Blender)
 

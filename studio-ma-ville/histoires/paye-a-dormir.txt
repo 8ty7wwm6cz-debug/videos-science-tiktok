@@ -1,0 +1,35 @@
+# Payés à dormir
+!banquier {"nom":"Le banquier","peau":"#e8b48c","haut":"#2c3e66","bas":"#1f2a44","cheveux":"#6b5a48","coiffure":"courte","tenue":"simple","lunettes":true}
+Dans ma ville, on est payé à dormir. | chambre, plongée | moi:couché:dort | g=ON EST PAYÉ/vert s=suspense
+Cent euros de l'heure. | chambre, moyen | banquier:lit:content | g=100 €/vert s=pop
+Le travail, c'est gratuit. | rue, moyen | plombier:porte:fâché | o=colis s=raté
+Du coup, plus personne ne travaille. | magasin, large | | s=whoosh
+Le boulanger dort dans son pain. | boulangerie, plongée | plombier:couché:dort | s=pop
+Le docteur s'endort pendant l'opération. | hopital, moyen | docteur:attend:dort | s=suspense
+Il touche une prime. | hopital, serré | docteur:attend:dort | g=PRIME/vert s=pop
+À l'école, on punit ceux qui écoutent. | ecole, moyen | amie:lit:inquiet | p=PUNIE o=papier s=boum
+Les voleurs attaquent la banque en pyjama. | rue, large, nuit | foule:court:dort | s=whoosh
+Mais pourquoi ? | place, contre-plongée | moi:attend:blasé | s=pop
+Un jour, le maire s'est endormi en réunion. | bureau, moyen, souvenir | maire:attend:dort@0,3.4 | s=suspense
+Il ne voulait pas dire : « J'ai dormi. » | bureau, serré, souvenir | maire:parle:choqué@0,3.4 | s=raté
+Alors, il a dit : « J'ai travaillé. » | bureau, contre-plongée, souvenir | maire:parle:clin@0,3.4 | g=TRAVAILLÉ/jaune s=boum
+Et il a fait une loi. | bureau, serré | maire:salue:content@0,3.4 | s=applaudissements
+Depuis, c'est l'homme le plus riche de la ville. | place, contre-plongée | maire:salue:content | g=MILLIARDAIRE/jaune s=applaudissements
+Il dort vingt-trois heures par jour. | chambre, plongée | maire:couché:dort | g=23 H/jaune s=pop
+Moi, j'ai un problème. | rue, serré, nuit | moi:attend:inquiet | s=suspense
+Je suis insomniaque. | chambre, moyen, nuit | moi:attend:choqué | g=PAUVRE/rouge s=raté
+J'ai compté les moutons. | chambre, serré, nuit | moi:parle:blasé | s=pop
+Ils m'ont envoyé la facture. | chambre, moyen, nuit | moi:lit:choqué | p=FACTURE o=papier s=boum
+Alors, je suis allé demander conseil au maire. | rue, large, nuit | moi:marche:content | s=whoosh
+Chez lui, ça ronflait très fort. | place, contre-plongée, nuit | moi:attend:clin | s=suspense
+J'ai poussé la porte. | chambre, moyen, nuit | moi:marche:inquiet | s=suspense
+Le ronflement, c'était une cassette. | chambre, serré, nuit | moi:pointe:choqué | g=UNE CASSETTE/rouge s=boum
+Et le maire était debout. | chambre, moyen, nuit | maire:tremble:choqué | s=raté
+Il n'a pas dormi depuis trente ans. | chambre, serré, nuit | maire:parle:inquiet | g=30 ANS/rouge s=suspense
+Il a peur du noir. | chambre, contre-plongée, nuit | maire:tremble:inquiet | s=pop
+Toute la ville l'a su. | place, large | foule:pointe:choqué | s=boum
+Il a dû tout rembourser. | estrade, serré | maire:attend:fâché | s=raté
+Nouvelle loi : dormir, c'est payant. | estrade, contre-plongée | maire:crie:fâché | g=PAYANT/rouge s=boum
+Et ce soir-là, pour la première fois, | chambre, moyen, nuit | moi:attend:dort | s=suspense
+je me suis endormi. | chambre, plongée, nuit | moi:couché:dort | s=pouf
+Je dois huit mille euros. | rue, serré | moi:lit:choqué | p=FACTURE o=papier g=8 000 €/rouge s=raté

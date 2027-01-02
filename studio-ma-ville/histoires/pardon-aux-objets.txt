@@ -1,0 +1,35 @@
+# Pardon aux objets
+!juge {"nom":"La juge","peau":"#8d5a3a","haut":"#1d1d28","bas":"#1d1d28","cheveux":"#f2f2f2","coiffure":"bigoudis","tenue":"robe","lunettes":true}
+Dans ma ville, quand tu cognes un objet, tu dois t'excuser. | rue, moyen | moi:parle:inquiet@-1 | o=poteau g=PARDON/jaune s=boum
+Ce matin, j'ai marché sur une valise. | rue, large | moi:attend:choqué | o=valise s=raté
+On a parlé pendant deux heures. | rue, serré | moi:parle:inquiet | g=2 HEURES/jaune s=pop
+Elle ne m'a pas pardonné. | rue, moyen | moi:attend:blasé | o=valise s=suspense
+Ma voisine a claqué une porte. | rue, serré | voisine:attend:choqué | s=boum
+Elle lui paie des vacances à la mer. | rue, large | voisine:salue:content | o=voiture s=whoosh
+Mais pourquoi ? | place, contre-plongée | moi:attend:blasé | s=pop
+Un jour, le maire s'est cogné l'orteil contre une chaise. | bureau, moyen, souvenir | maire:saute:fâché@0,3.4 | o=chaise s=boum e=secousse
+Il l'a insultée pendant une heure. | bureau, serré, souvenir | maire:crie:fâché@0,3.4 | s=raté
+Le lendemain, il s'est assis dessus. | bureau, moyen, souvenir | maire:assis:content@0,3.4 | o=chaise s=suspense
+Elle s'est cassée. | bureau, plongée, souvenir | maire:couché:choqué@0,6 | g=CRAC/rouge s=boum e=secousse
+Il a dit : « Elle l'a fait exprès. » | bureau, serré, souvenir | maire:pointe:choqué@0,3.4 | s=suspense
+Depuis, tout le monde a peur des meubles. | salon, large | amie:tremble:inquiet@0,1 | s=suspense
+Mon amie dit merci à son canapé. | salon, moyen | amie:parle:content@0,1 | g=MERCI/vert s=pop
+Le plombier frappe avant d'ouvrir le frigo. | magasin, moyen | plombier:salue:inquiet | s=pop
+Et moi, lundi, j'ai reçu une lettre. | rue, moyen | moi:lit:choqué | p=CONVOCATION o=papier s=boum
+La chaise me fait un procès. | tribunal, moyen | | o=chaise g=PROCÈS/rouge s=suspense
+Je ne la connais même pas. | tribunal, serré | moi:attend:inquiet | s=raté
+La juge lui a demandé : « Vous confirmez ? » | tribunal, contre-plongée | juge:parle:fâché | s=suspense
+La chaise n'a rien dit. | tribunal, moyen | | o=chaise s=suspense
+La juge a dit : « C'est très clair. » | tribunal, serré | juge:parle:content | g=COUPABLE/rouge s=boum
+J'ai pris six mois. | prison, moyen | moi:attend:blasé | g=6 MOIS/rouge s=raté
+Avec un tabouret. | prison, large | moi:assis:inquiet | o=chaise s=pop
+Il ronfle. | prison, serré, nuit | moi:attend:fâché | s=suspense
+Entre-temps, il y a eu les élections. | place, large | foule:applaudit:content | s=applaudissements
+La chaise s'est présentée. | estrade, moyen | | o=chaise g=VOTEZ CHAISE/jaune s=suspense
+Elle n'a fait aucune promesse. | estrade, large | | o=chaise s=pop
+Donc, elle n'a pas menti. | place, serré | voisine:parle:clin | s=pop
+Elle a gagné. | place, large | foule:saute:rire | g=98 %/vert s=applaudissements
+Le maire était fou de rage. | bureau, serré | maire:crie:fâché@0,3.4 | s=boum
+Il est entré dans le bureau. | bureau, moyen | maire:marche:fâché@0,3.4 | s=suspense
+Et il s'est assis sur elle. | bureau, moyen | maire:assis:content@0,3.4 | o=chaise s=pop
+Il a pris dix ans. | prison, contre-plongée | maire:attend:choqué | g=10 ANS/rouge s=boum
