@@ -70,3 +70,5 @@ Si `ville.js` change (formes, ordre, subdivision), il faut la refaire, sinon les
 2. `python outils/cuisson.py DOSSIER 48 ville chambre restaurant hopital bureau salon ecole magasin boulangerie tribunal prison` avec un Python où `pip install bpy` est fait (environ 20 minutes)
 3. `python outils/cuisson-range.py DOSSIER ville chambre …` (mêmes noms)
 L'artifact « Dans ma ville » utilise les mêmes fichiers : republier `moteur.js`, `ville.js` et `lumiere/` ensemble.
+
+**Mémoire :** la voix prend 8 Go sur 15. Ne jamais lancer deux `voix.py` en même temps (le 2 janvier, la machine a tué les deux). Une voix et un rendu ensemble, ça passe.
