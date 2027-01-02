@@ -30,4 +30,4 @@ debuts[0] = 0; os.makedirs(R + '/voix', exist_ok=True)
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', wav, '-af', 'loudnorm=I=-15:TP=-1.5:LRA=9,aresample=44100,apad=pad_dur=0.5', '-ac', '1', '-b:a', '128k', f'{R}/voix/{nom}.mp3'], check=True)
 h.update(voix=f'voix/{nom}.mp3', duree=round(duree, 2), debuts=debuts, mots=mots); json.dump(h, open(f, 'w'), ensure_ascii=False, indent=1)
 print(nom, f'{duree:.1f} s', len(blocs), 'blocs, plan le plus court', round(min(b - a for a, b in zip(debuts, debuts[1:])), 2), 's')
-if duree > 62: print('TROP LONG : raccourcir le texte ou monter VITESSE (1.2 au plus)')
+if duree > 59.5: subprocess.run([sys.executable, R + '/outils/accelerer.py', f, '59'], check=True)  # jamais plus d'une minute
