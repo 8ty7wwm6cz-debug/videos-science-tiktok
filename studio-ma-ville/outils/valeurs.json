@@ -14,7 +14,8 @@
   "magasin",
   "boulangerie",
   "tribunal",
-  "prison"
+  "prison",
+  "feu rouge"
  ],
  "objets": [
   "toilettes",
@@ -37,7 +38,12 @@
   "panneau",
   "lit",
   "voiture",
-  "camion"
+  "camion",
+  "file",
+  "vie",
+  "arche",
+  "feu",
+  "camionnette"
  ],
  "gestes": [
   "attend",
@@ -78,7 +84,9 @@
   "contre-plongée",
   "plongée",
   "profil",
-  "ciel"
+  "ciel",
+  "survol",
+  "avance"
  ],
  "temps": [
   "jour",

@@ -7,6 +7,8 @@ Style demandé le 30 décembre (exemple : la ville où le plus grand front est l
 
 Image demandée le 31 décembre : tout en 3D, dans une vraie ville réaliste, rien de plat, toujours avec des personnages façon Roblox et une idée absurde. Le décor est dans `ville.js` (rues, place, mairie, parc, commerces, voitures, passants) : la caméra change de coin à chaque changement de lieu. Lieux dehors : rue, place, estrade, parc, horizon ; dedans : chambre, restaurant, hopital, bureau, salon, ecole, magasin, boulangerie, tribunal, prison. Varie les lieux et les plans (« large » et « très large » montrent la ville, au moins un plan sur trois) ; un plan sans acteur est un lieu vide. Sur la planche, refuse tout plan gris, tête coupée ou caméra dans un mur. Une image en grand : `node outils/rendu.js histoires/<nom>.json --image image.jpg 0,5,12`.
 
+**Style demandé le 2 janvier 2027 (prioritaire sur les précédents)** : « une vraie ville en 3D où il y a une vraie histoire, mais il y a juste la petite idée qui est absurde », réaliste, personnages Roblox, potentiel de percer. Donc : une seule idée absurde, prise au sérieux ; tout le reste est crédible. Une histoire suivie (un personnage, un problème, une rencontre, un choix, une fin qui boucle avec le début) dans un ou deux lieux, pas une liste de blagues. 22 à 28 plans de 2 à 3 secondes, peu de gros mots à l'écran, des objets 3D faits pour l'histoire, des plans lents (`avance`, `survol`). Modèle : `histoires/le-feu-rouge.txt`. Le propriétaire va envoyer des exemples : les étudier avant d'écrire la suite.
+
 Horaires, heure de Paris, toutes les 4 h 48, à la suite de la dernière vidéo Hugo du 31 décembre à 23 h : **3 h 48, 8 h 36, 13 h 24, 18 h 12, 23 h 00**. Premier créneau : 1er janvier 2027 à 3 h 48 ; dernier : 30 janvier 2027 à 23 h 00 ; ne rien programmer après. Quand le dernier créneau est rempli, demander au propriétaire la nouvelle date de fin (il l'a prévu, 31 décembre) ; sans réponse, ne rien publier de plus. D'abord les 5 vidéos du lendemain, puis, s'il reste du temps, jusqu'à 3 de plus pour prendre de l'avance (au plus 3 jours d'avance). La qualité passe avant l'avance : une vidéo ratée ne se programme pas.
 
 Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seulement « Dans ma ville ». Metricool et PostSyncer, @nal3609 = seulement les vidéos de science, gérées par une autre conversation. Si une vidéo de science est prévue sur Zernio, n'y touche pas et signale-le au propriétaire.
@@ -53,6 +55,7 @@ Les comptes sont séparés (demande du 30 décembre) : Zernio, nael.setiey = seu
 - enfants-notent-adultes : les enfants notent les adultes ; le maire se retrouve en CP
 - ne-regarde-pas-en-haut : interdit de lever la tête ; le slip à pois du maire, puis le pantalon
 - seul-inconnu : tout le monde est célèbre sauf moi ; il n'y a plus de public
+- le-feu-rouge : un feu rouge jamais passé au vert ; on y vit, personne n'ose partir ; le colis était pour la voiture de devant
 - à éviter aussi : une limite de taille (sujet de la vidéo donnée en exemple)
 
 Contrôle d'une vidéo finie : `bash outils/controle.sh videos/<nom>.mp4 planche.jpg`. Temps à prévoir : environ 25 minutes par vidéo.

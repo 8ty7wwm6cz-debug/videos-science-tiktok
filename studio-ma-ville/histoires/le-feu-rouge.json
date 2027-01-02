@@ -1,0 +1,525 @@
+{
+ "titre": "Le feu rouge",
+ "troupe": {
+  "dame": {
+   "nom": "La dame",
+   "peau": "#d9a273",
+   "haut": "#c9502f",
+   "bas": "#33415e",
+   "cheveux": "#2a1b14",
+   "coiffure": "chignon",
+   "tenue": "simple"
+  }
+ },
+ "scenes": [
+  {
+   "texte": "Dans ma ville, il y a un feu rouge qui n'est jamais passé au vert.",
+   "lieu": "feu rouge",
+   "plan": "avance",
+   "acteurs": [],
+   "objets": [
+    "feu"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Je suis arrivé devant un mardi, avec un colis urgent.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "porte",
+     "air": "content",
+     "x": 0.0,
+     "z": -1.0
+    }
+   ],
+   "objets": [
+    "colis",
+    "file",
+    "feu"
+   ]
+  },
+  {
+   "texte": "J'ai attendu une minute. Puis dix.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file"
+   ]
+  },
+  {
+   "texte": "Alors, j'ai demandé à la dame devant moi : « Il est long, non ? »",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "dame",
+     "fait": "attend",
+     "air": "blasé",
+     "x": 2.0
+    }
+   ],
+   "objets": [
+    "file"
+   ]
+  },
+  {
+   "texte": "Elle m'a répondu : « Onze ans. »",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "dame",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file"
+   ],
+   "gros": "11 ANS",
+   "couleur": "rouge",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "J'ai ri.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "rire"
+    }
+   ],
+   "objets": [
+    "file"
+   ]
+  },
+  {
+   "texte": "Pas elle.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "dame",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Derrière, entre les voitures, il y avait un marché, une école, et même un maire.",
+   "lieu": "feu rouge",
+   "plan": "survol",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Un vrai maire. Il était parti acheter du lait.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "salue",
+     "air": "content"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "J'ai demandé : « Mais pourquoi personne ne passe ? »",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Tout le monde m'a regardé.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "choqué"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "« Ben… parce que c'est rouge. »",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "raté"
+   ]
+  },
+  {
+   "texte": "Le premier soir, j'ai dormi dans ma camionnette.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "dort",
+     "x": 0.6
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "camionnette",
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Le deuxième, la voiture numéro quatre m'a invité à dîner.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "salue",
+     "air": "content",
+     "x": -2.2
+    },
+    {
+     "qui": "amie",
+     "fait": "salue",
+     "air": "content",
+     "x": 2.2
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "C'est là que j'ai rencontré Lina. Elle attendait depuis trois ans.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content"
+    }
+   ],
+   "temps": "nuit",
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Au printemps, on s'est mariés. Entre deux camions.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "content",
+     "x": -1.5
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "content",
+     "x": 1.5
+    }
+   ],
+   "objets": [
+    "arche",
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Et puis, un matin : clic.",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "Le feu est passé au vert.",
+   "lieu": "feu rouge",
+   "plan": "avance",
+   "acteurs": [],
+   "temps": "couchant",
+   "objets": [
+    "feu-passe"
+   ],
+   "gros": "VERT",
+   "couleur": "vert",
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Onze ans qu'on attendait ça.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "regarde en haut",
+     "air": "choqué"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Personne n'a bougé.",
+   "lieu": "feu rouge",
+   "plan": "survol",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "attend",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie",
+    "feu-vert"
+   ],
+   "sons": [
+    "suspense"
+   ]
+  },
+  {
+   "texte": "On avait nos amis, ici. Nos dimanches. Notre vie.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": -2.0
+    },
+    {
+     "qui": "amie",
+     "fait": "attend",
+     "air": "inquiet",
+     "x": 2.0
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Le maire pleurait. Il m'a dit : « Vas-y, toi. T'as un colis. »",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "maire",
+     "fait": "parle",
+     "air": "inquiet"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie"
+   ]
+  },
+  {
+   "texte": "Alors, j'ai démarré. J'ai avancé d'un mètre.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "amie",
+     "fait": "salue",
+     "air": "inquiet",
+     "x": 1.4
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "camionnette-avance",
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "whoosh"
+   ]
+  },
+  {
+   "texte": "Et le feu est repassé au rouge.",
+   "lieu": "feu rouge",
+   "plan": "avance",
+   "acteurs": [],
+   "temps": "couchant",
+   "objets": [
+    "feu-repasse"
+   ],
+   "sons": [
+    "boum"
+   ]
+  },
+  {
+   "texte": "Toute la ville a applaudi.",
+   "lieu": "feu rouge",
+   "plan": "large",
+   "acteurs": [
+    {
+     "qui": "foule",
+     "fait": "applaudit",
+     "air": "rire"
+    }
+   ],
+   "temps": "couchant",
+   "objets": [
+    "file",
+    "vie",
+    "feu"
+   ],
+   "sons": [
+    "applaudissements"
+   ]
+  },
+  {
+   "texte": "Ah, et le colis ?",
+   "lieu": "feu rouge",
+   "plan": "serré",
+   "acteurs": [
+    {
+     "qui": "moi",
+     "fait": "attend",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "pop"
+   ]
+  },
+  {
+   "texte": "Il était pour la voiture de devant.",
+   "lieu": "feu rouge",
+   "plan": "moyen",
+   "acteurs": [
+    {
+     "qui": "dame",
+     "fait": "porte",
+     "air": "blasé"
+    }
+   ],
+   "objets": [
+    "colis",
+    "file",
+    "vie"
+   ],
+   "sons": [
+    "boum"
+   ]
+  }
+ ]
+}

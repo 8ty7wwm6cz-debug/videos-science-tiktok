@@ -220,6 +220,15 @@ const OBJETS = {
   chaise: () => groupe(doux(2.1, .3, 2, '#e8402a', 0, 1.5, .1, .1), doux(2.1, 2.6, .3, '#e8402a', 0, 2.9, -1.05, .1), [-.85, .85].map((x) => [-.75, .95].map((z) => boite(.22, 1.4, .22, '#7a4a2a', x, .7, z)))),
   micro: () => groupe(cyl(.05, .05, 3.4, '#28304a', 0, 1.7, 0), cyl(.5, .6, .12, '#28304a', 0, .06, 0), boule(.3, '#3a4055', 0, 3.6, 0)),
   poteau: () => groupe(cyl(.2, .26, 3, '#7a4a2a', 0, 1.5, 0), boite(1.6, .16, 1.6, '#5b3a22', 0, 2.95, 0)),
+  // Embouteillage du feu rouge : deux files arrêtées, face à la caméra. « file-vie » ajoute ce que les gens y ont installé.
+  file: () => { const g = groupe(), c = ['#c93a2e', '#f0efe9', '#2f68b5', '#33363d', '#e0a526', '#3f8a63', '#8e99a5'].map((x) => VILLE.voiture(x)); for (let k = 0; k < 7; k++) for (const s of [-1, 1]) { const v = c[(k * 2 + (s > 0 ? 3 : 0)) % 7].clone(); v.position.set(s * 5.1 + (hasard(k * 3 + s) - .5) * .5, .05, -12.5 - k * 14.6 - (s > 0 ? 3.5 : 0)); v.rotation.y = Math.PI / 2 + (hasard(k + s * 9) - .5) * .05; g.add(v); } return g; },
+  vie: () => { const g = groupe(), para = (c, x, z, y = 0) => groupe(cyl(.09, .09, 4.6, '#f4f4f4', x, y + 2.3, z), (() => { const p = maille(new THREE.ConeGeometry(2.5, 1.1, 10), mat(c, { side: THREE.DoubleSide }), x, y + 4.8, z); return p; })());
+    g.add(para('#e5342b', -5.1, -12, 4.7), para('#2f8fd0', 5.4, -30, 4.7), para('#f2b52c', -5, -41, 4.7)); for (const z of [-7.5, -21.5, -36]) for (let i = 0; i < 13; i++) { const x = -9 + i * 1.5; g.add(boule(.2, lueur(['#ffd36a', '#ff8a5c', '#8fe0ff'][i % 3], 1.1), x, 7.6 + Math.pow((i - 6) / 6, 2) * 1.5, z)); }
+    for (let i = 0; i < 6; i++) g.add(doux(1.1, 1.5, .12, ['#ffffff', '#ff9fb8', '#8fd0f0', '#ffe08a'][i % 4], -3 + i * 1.25, 5.3, -19)); g.add(boite(9, .05, .05, '#eeeeee', 0, 6.1, -19));
+    g.add(doux(2.6, .2, 1.8, '#ffffff', -10.4, 2.4, -4), boite(.2, 2.3, .2, '#7a4a2a', -11.4, 1.2, -4), boite(.2, 2.3, .2, '#7a4a2a', -9.4, 1.2, -4), cyl(.3, .22, .6, '#e5342b', -10.8, 2.8, -4), cyl(.45, .45, .1, '#e8c98a', -10, 2.55, -4)); for (const [x, z] of [[9.6, -7], [9.6, -21]]) g.add(cyl(.7, .5, 1, '#b9693f', x, .5, z), boule(.9, mat('#4f8f45'), x, 1.6, z), boule(.28, mat('#ff6fa3'), x + .4, 2.2, z + .5), boule(.28, mat('#ffd23f'), x - .4, 2, z + .6)); return g; },
+  arche: () => { const g = groupe(); for (let i = 0; i <= 22; i++) { const a = Math.PI * i / 22; g.add(boule(.62, mat(i % 3 ? '#4f8f45' : '#5fa552'), Math.cos(a) * 4.4, 1 + Math.sin(a) * 6.6, 0), boule(.34, mat(['#ffffff', '#ff8fb5', '#ffd6e4'][i % 3]), Math.cos(a) * 4.4 + (hasard(i) - .5) * .7, 1 + Math.sin(a) * 6.6 + (hasard(i + 5) - .5) * .7, .5)); } return g; },
+  feu: () => { const l = (c, y) => { const m = lueur(c, 2.2), o = cyl(.62, .62, .2, m, 0, y, .62); o.rotation.x = Math.PI / 2; o.userData.m = m; return o; }, r = l('#ff2a1c', 9.4), o = l('#ffae1c', 7.9), v = l('#2bff6e', 6.4), vis = [9.4, 7.9, 6.4].map((y) => doux(1.7, .16, .9, '#15171a', 0, y + .74, .95)), g = groupe(cyl(.24, .32, 6, '#2b2e33', 0, 3, 0), cyl(.6, .7, .5, '#2b2e33', 0, .25, 0), doux(2.1, 4.9, 1.1, '#1b1d21', 0, 7.9, 0), r, o, v, ...vis); g.userData.l = { r, o, v }; return g; },
+  camionnette: () => { const g = groupe(doux(5.2, 5.6, 8.6, '#f3c62c', 0, 4.1, -1.6), doux(5.1, 3, 3.4, '#f3c62c', 0, 2.6, 4), doux(4.5, 1.9, .2, '#1f2a36', 0, 4.9, 2.76), boite(5.3, .5, 12, '#2a2c31', 0, 1.1, 0), boite(4, .5, .2, '#e7e7e7', 0, 1.6, 5.75), [-1.8, 1.8].map((x) => boite(.9, .6, .2, '#fff6d8', x, 2.7, 5.72)), boite(5.26, 1, .1, '#d92b26', 0, 4.4, 2.72)); for (const x of [-2.4, 2.4]) for (const z of [-3.6, 3.8]) { const r = cyl(1.12, 1.12, .7, '#1d1e22', x, 1.12, z); r.rotation.z = Math.PI / 2; g.add(r); } return g; },
   slip: () => { const pois = [[-.95, .15], [-.35, -.2], [.3, .2], [.95, -.05], [-.65, .5], [.65, .55], [0, .6], [0, -.65]].map(([x, y]) => { const p = cyl(.13, .13, .06, '#e5342b', x, 3.5 + y, .2); p.rotation.x = Math.PI / 2; return p; });
     return groupe(cyl(.12, .12, 5.4, '#8a8f99', -3.4, 2.7, 0), cyl(.12, .12, 5.4, '#8a8f99', 3.4, 2.7, 0), boite(6.8, .05, .05, '#f4f4f4', 0, 4.6, 0), doux(2.8, 1.25, .34, '#ffffff', 0, 3.85, 0), doux(1.25, .95, .34, '#ffffff', 0, 3, 0), boite(2.84, .2, .38, '#e5342b', 0, 4.42, 0), boite(.14, .45, .5, '#e8b04a', -1.1, 4.6, 0), boite(.14, .45, .5, '#e8b04a', 1.1, 4.6, 0), ...pois); },
   panneau: () => groupe(boite(.25, 3, .25, '#7a4a2a', 0, 1.5, 0), doux(3.4, 1.8, .2, '#fff', 0, 3.6, 0)),
@@ -243,7 +252,7 @@ const AIDE = {
   lieux: [...new Set([...Object.keys(VILLE.REPERES), ...Object.keys(LIEUX)])], objets: Object.keys(OBJETS),
   gestes: ['attend', 'parle', 'crie', 'téléphone', 'marche', 'court', 'saute', 'salue', 'applaudit', 'tremble', 'pointe', 'regarde en haut', 'assis', 'couché', 'tombe', 'se cache', 'lit', 'porte', 'danse'],
   airs: ['content', 'choqué', 'inquiet', 'fâché', 'clin', 'rire', 'dort', 'blasé'],
-  plans: ['moyen', 'serré', 'large', 'très large', 'contre-plongée', 'plongée', 'profil', 'ciel'],
+  plans: ['moyen', 'serré', 'large', 'très large', 'contre-plongée', 'plongée', 'profil', 'ciel', 'survol', 'avance'],
   temps: ['jour', 'nuit', 'pluie', 'éclipse', 'souvenir', 'couchant'],
   sons: ['pouf', 'boum', 'whoosh', 'pop', 'applaudissements', 'téléphone', 'sirène', 'suspense', 'raté'],
   effets: ['pouf', 'secousse', 'explosion'],
@@ -345,7 +354,7 @@ class Moteur {
     for (const [k, g] of Object.entries(this.lieux)) g.visible = k === lieu;
     for (const g of [...Object.values(this.persos), ...this.foule, ...Object.values(this.objets)]) if (g) g.visible = false;
     // Le coin de la ville, l'angle du regard et la lumière
-    const act = sc.acteurs || [], ob = sc.objets || [], monde = act.some((a) => a.qui === 'foule') || act.length > 2 || ob.some((o) => /^(voiture|camion|pigeons)/.test(o));
+    const act = sc.acteurs || [], ob = sc.objets || [], monde = act.some((a) => a.qui === 'foule') || act.length > 2 || ob.some((o) => /^(voiture|camion$|pigeons)/.test(o));
     const w = hasard(i * 1.7 + 3), repere = VILLE.REPERES[lieu], choix = lieu === 'rue' && monde ? .99 : lieu === 'rue' ? this.coins[i] * .83 : (lieu === 'place' && (monde || sc.plan === 'très large')) ? 0 : this.coins[i], hz = dehors ? VILLE.cadre(this.ville, lieu, choix, w, t) : (w - .5) * .62;
     if (!dehors) this.lieux[lieu].rotation.y = -hz;
     const ciel = this.ciel(temps), L = LUMIERE[temps], S = new THREE.Vector3(-.15, .92, .74).normalize().applyAxisAngle(new THREE.Vector3(0, 1, 0), dehors ? -hz : 0).multiplyScalar(130);
@@ -392,6 +401,10 @@ class Moteur {
       else if (k === 'croissant' && mode === 'tombe') g.children.length && (g.position.set(px + Math.sin(u * 2) * .4, Math.max(.2, 8 - u * 7), 2), g.rotation.set(u * 3, u * 2, 0), g.scale.setScalar(1.8));
       else if (k === 'pigeon' && mode === 'tete' && pr) { pr.updateMatrixWorld(true); const v = new THREE.Vector3(0, 1.35, 0); pr.userData.j.tete.localToWorld(v); g.position.copy(v); g.scale.setScalar(.8); g.rotation.y = pr.rotation.y; }
       else if ((k === 'pigeon' || k === 'chat') && !pr) { const poteau = this.objet('poteau'); poteau.visible = true; poteau.position.set(0, ys, 0); g.position.set(0, ys + 3, 0); g.rotation.y = Math.sin(u * 2.4) * .3; g.scale.setScalar(1.1); }
+      else if (k === 'file' || k === 'vie') { g.position.set(0, 0, 0); if (k === 'file') g.children[0].visible = !ob.some((o) => String(o).startsWith('camionnette')); }
+      else if (k === 'arche') g.position.set(0, .05, -2.6);
+      else if (k === 'feu') { const vert = mode === 'vert' || (mode === 'passe' && u > .5) || (mode === 'repasse' && u < .9), L = g.userData.l; L.r.userData.m.emissiveIntensity = vert ? .05 : 2.6; L.r.userData.m.color.set(vert ? '#3a0c08' : '#ff2a1c'); L.v.userData.m.emissiveIntensity = vert ? 2.6 : .05; L.v.userData.m.color.set(vert ? '#2bff6e' : '#06300f'); L.o.userData.m.emissiveIntensity = .05; L.o.userData.m.color.set('#3a2708'); if (act.length || ob.includes('file')) { g.position.set(sc.plan === 'moyen' ? -4.6 : -8.6, 0, -2.4); g.rotation.y = .3; } else { g.position.set(0, sc.plan === 'serré' ? -4 : -1.5, -3); g.rotation.y = .12; } }
+      else if (k === 'camionnette') { g.position.set(-4.4, .05, mode === 'avance' ? -8 + Math.min(1, Math.max(0, u - .4) / 1.1) * 3 : -8); }
       else if (k === 'slip') { g.position.set(0, ys, pr ? -2.5 : 0); g.rotation.x = Math.sin(u * 2.2) * .03; }
       else if (k === 'micro') g.position.set(px + .9, ys, (solo[0]?.z ?? 0) + 1.7);
       else if (n === 1 && pr && (sc.plan || 'moyen') === 'moyen') { g.position.set(px + 1.25, ys, (solo[0].z ?? 0) + 2.2); g.scale.setScalar(.75); g.rotation.y = -.35; }
@@ -413,6 +426,8 @@ class Moteur {
     cz *= .88; if (!dehors) { cz = Math.min(cz, 19); cy = Math.min(cy, 13); } const sens = i % 2 ? 1 : -1, choc = Math.max(0, 1 - u / .16), pres = 1.045 - q * .07 + choc * choc * .07;
     this.cam.position.set(mx * .8 + sens * (cx * 1.3 + q * .9), cy, cz * pres); let sx = 0, sy = 0;
     if (fx.includes('secousse') || fx.includes('explosion')) { const f = Math.max(0, 1 - u / 1.1) * .32; sx = Math.sin(u * 71) * f; sy = Math.sin(u * 93) * f; }
+    // Mouvements lents : « survol » descend sur la rue, « avance » s'approche en douceur
+    const dx = q * q * (3 - 2 * q); if (sc.plan === 'survol') { this.cam.position.set(7 - dx * 5, 27 - dx * 13, 33 - dx * 9); ly = 2; } else if (sc.plan === 'avance') { this.cam.position.set(mx + 1.6 - dx * 1.2, 5.4 - dx * .8, 21 - dx * 8); ly = 4; }
     this.cam.lookAt(mx + sx, ly + sy, solo[0]?.z && sc.plan !== 'large' ? solo[0].z : sc.plan === 'ciel' ? -4 : 0);
     this.fin.rend(this.s, this.cam, Math.max(26, cz * 2.2), L[4]);
     this.habille(t, i, sc, u, d, temps, dehors);

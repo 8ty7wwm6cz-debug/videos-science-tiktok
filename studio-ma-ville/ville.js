@@ -182,6 +182,7 @@ const PEINTURES = ['#c93a2e', '#2f68b5', '#f0efe9', '#33363d', '#e0a526', '#3f8a
 /* ---------- Repères : où se joue la scène ---------- */
 // m : endroit dans la ville ; h : [mini, maxi] du regard (0 = nord, négatif = est) ; va : sens de circulation visible
 const REPERES = {
+  'feu rouge': [{ m: [0, 44], h: [0, 0], cote: 0 }],
   rue: [
     { m: [14.6, 34], h: [-.78, -.3], cote: 1 }, { m: [-14.6, 4], h: [.3, .78], cote: -1 }, { m: [14.6, -16], h: [-.72, -.26], cote: 1 }, { m: [-14.6, 150], h: [.3, .78], cote: -1 }, { m: [14.6, 122], h: [-.78, -.3], cote: 1 }, { m: [0, 44], h: [-.16, .16], cote: 0 }],
   place: [{ m: [0, -98], h: [-.26, .26] }, { m: [-20, -96], h: [-.62, -.2] }, { m: [20, -96], h: [.2, .62] }],
@@ -272,7 +273,7 @@ const LIEUX = {
   tribunal: () => piece('#e2d2b4', '#6e4426', T('bois', '#a8683c'), '#f7eeda', place(groupe(boite(16, 1.2, 5, '#7a4728', 0, .6, 0), doux(12, 4.6, 1.2, '#8a5230', 0, 3.4, 1.4, .1), boite(12.6, .3, 1.8, '#5b3018', 0, 5.8, 1.3), [-4, 0, 4].map((x) => [boite(3.2, 3, .14, '#6e3f22', x, 3.4, 2.04), doux(2.4, 5, .6, '#8f2f33', x, 6, -1.4, .15)]), incline(cyl(.32, .32, .9, '#5b3018', 3, 6.3, 1.4, 12), 0, 0, PI / 2), cyl(.07, .07, 1.2, '#5b3018', 3, 6.1, 1.9, 6)), 0, 0, -6.6), mural(groupe(boite(.3, 5, .3, '#c9a23a', 0, 0, .3), boite(5.4, .25, .25, '#c9a23a', 0, 2, .3), [-2.5, 2.5].map((x) => [cyl(1, .5, .4, '#c9a23a', x, -.4, .6, 18), boite(.06, 2.4, .06, '#c9a23a', x - .5, .8, .6), boite(.06, 2.4, .06, '#c9a23a', x + .5, .8, .6)])), 0, 12.6), [-1, 1].map((s) => [0, 1].map((k) => place(groupe(boite(6, .4, 1.6, '#8a5230', 0, 1.8, 0), boite(6, 2.4, .3, '#8a5230', 0, 3, -.8), boite(.3, 1.8, 1.6, '#6e3f22', -2.7, .9, 0), boite(.3, 1.8, 1.6, '#6e3f22', 2.7, .9, 0)), s * 8, 0, 3 + k * 4, PI))), G(fenetreI(4, 8), 9.6, -1), D(fenetreI(4, 8), 9.6, -1), place(drapeau(), -8.6, 0, -7.4), boite(4, .12, 24, '#a33a2e', 0, .06, 8)),
   prison: () => piece('#9aa0a8', '#6d737c', T('dalles', '#a7aab0'), '#8b9098', Array.from({ length: 22 }, (_, i) => cyl(.16, .16, 13, metal, -11 + i * 1.05, 6.5, -4.4, 8)), boite(23, .5, .5, metal, 0, 4.4, -4.4), boite(23, .5, .5, metal, 0, 12.8, -4.4), [-6.5, 6.5].map((x) => mural(groupe(boite(4.4, 3, .3, '#5c626b', 0, 0, 0), boite(4, 2.6, .34, lueur('#cfeaf6', 1), 0, 0, .02), [-1.4, -.5, .5, 1.4].map((q) => boite(.2, 2.8, .5, metal, q, 0, .1))), x, 12)), [-1, 1].map((s) => place(groupe([1.8, 6.4].map((y) => [boite(7, .3, 3, metal, 0, y, 0), doux(6.8, .6, 2.8, '#c9cdd2', 0, y + .45, 0, .15), doux(1.6, .5, 2, '#fff', -2.4, y + .9, 0, .15)]), [-3.3, 3.3].map((x) => boite(.2, 8, .2, metal, x, 4, 1.3))), s * 7, 0, -6.9)), mural(groupe(boite(5, 1.5, .3, '#e0a526', 0, 0, 0), enseigne('PRISON', 4.4, 1.2, null, '#23262c', 0, 0, .17)), 0, 14.4, -4.2), [-4, 4].map((x) => boite(5, .25, 1.4, lueur('#f4fbff', .9), x, 16.6, 2)), G(groupe(boite(5, 9, .4, '#5c626b', 0, 4.5, 0), boite(2, 1.2, .5, '#23262c', 0, 7, 0)), 0, 3)),
 };
-const DEHORS = { rue: 1, place: 1, estrade: 1, horizon: 1, parc: 1 };
+const DEHORS = { 'feu rouge': 1, rue: 1, place: 1, estrade: 1, horizon: 1, parc: 1 };
 
 /* ---------- Ciel peint sur un dôme : dégradé et nuages par bruit ---------- */
 function ciel(haut, bas, nuage, force) {
