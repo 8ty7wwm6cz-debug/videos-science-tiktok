@@ -1,7 +1,7 @@
-"""Voix gratuite « Malice » (Qwen3-TTS, Apache 2.0), calculée sur la machine, sans clé ni quota : python outils/voix.py histoires/x.json
-Autre voix : VOIX=pote. Débit : VITESSE=1.15. Lance outils/humain.py, puis écrit voix/x.mp3 et cale chaque plan et chaque mot dans l'histoire."""
+"""Voix gratuite « jeune » (Qwen3-TTS, Apache 2.0), calculée sur la machine, sans clé ni quota : python outils/voix.py histoires/x.json
+Autre voix : VOIX=malice. Débit : VITESSE=1.15. Lance outils/humain.py, puis écrit voix/x.mp3 et cale chaque plan et chaque mot dans l'histoire."""
 import sys, json, os, re, subprocess, unicodedata, shutil
-f = os.path.abspath(sys.argv[1]); nom = os.path.basename(f)[:-5]; R = os.path.dirname(os.path.dirname(f)); T = os.path.expanduser('~/atelier/travail'); VIT = float(os.environ.get('VITESSE', 1.12)); VOIX = os.environ.get('VOIX', 'malice')
+f = os.path.abspath(sys.argv[1]); nom = os.path.basename(f)[:-5]; R = os.path.dirname(os.path.dirname(f)); T = os.path.expanduser('~/atelier/travail'); VIT = float(os.environ.get('VITESSE', 1.12)); VOIX = os.environ.get('VOIX', 'jeune')
 h = json.load(open(f)); dire = lambda t: re.sub(r'\bMme\b', 'Madame', re.sub(r'\bMlle\b', 'Mademoiselle', t)); n = lambda t: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', dire(t).lower().replace('œ', 'oe')).encode('ascii', 'ignore').decode())
 # Des groupes de phrases entières, pour une diction naturelle
 blocs, b = [], []
