@@ -408,7 +408,7 @@ class Moteur {
       else if (k === 'lit') g.position.set(px, 0, (solo[0]?.z ?? 0) + 1.2);
       else if (k === 'voiture' || k === 'camion') { g.position.set((u - d / 2) * -9, .05, -6.5); if (k === 'camion') { g.rotation.y = Math.PI; g.scale.setScalar(1.8); } }
       else if (k === 'pigeons' || k === 'croissants') { g.position.set(0, ys, pr ? 3.2 : 1); if (k === 'pigeons') g.children.forEach((b, m) => { b.position.y = Math.max(0, Math.sin(u * 9 + m * 2)) * .25; }); }
-      else if (k === 'croissant' && mode === 'tombe') g.children.length && (g.position.set(px + Math.sin(u * 2) * .4, Math.max(.2, 8 - u * 7), 2), g.rotation.set(u * 3, u * 2, 0), g.scale.setScalar(1.8));
+      else if (k === 'croissant' && mode === 'tombe') { const v = Math.min(u, 1.15), w = u - v; g.position.set(px + Math.sin(v * 2) * .4, 8 - v * 6.95 + Math.abs(Math.sin(w * 9)) * Math.exp(-w * 5), 2); g.rotation.set(v / 1.15 * 2 * Math.PI, v * 2, 0); g.scale.setScalar(1.8); }
       else if (k === 'pigeon' && mode === 'tete' && pr) { pr.updateMatrixWorld(true); const v = new THREE.Vector3(0, 1.35, 0); pr.userData.j.tete.localToWorld(v); g.position.copy(v); g.scale.setScalar(.8); g.rotation.y = pr.rotation.y; }
       else if ((k === 'pigeon' || k === 'chat') && !pr) { const poteau = this.objet('poteau'); poteau.visible = true; poteau.position.set(0, ys, 0); g.position.set(0, ys + 3, 0); g.rotation.y = Math.sin(u * 2.4) * .3; g.scale.setScalar(1.1); }
       else if (k === 'banc') { g.position.set(0, ys, (solo[0]?.fait === 'assis' ? solo[0].z ?? 0 : -2.2) - .25); }

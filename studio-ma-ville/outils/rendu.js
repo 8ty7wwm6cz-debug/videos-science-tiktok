@@ -15,8 +15,8 @@ const srv = http.createServer((q, r) => { const f = path.join(racine, decodeURIC
     const pages = await Promise.all(Array.from({ length: N }, ouvre)), info = (await Promise.all(pages.map(prepare)))[0], ts = info.debuts.map((a, i) => a + ((info.debuts[i + 1] ?? info.duree) - a) * .55), im = [];
     await Promise.all(pages.map(async (p, k) => { for (let i = k; i < ts.length; i += N) im[i] = await p.evaluate((t) => img(t, .8), ts[i]); }));
     const col = 9, f = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', '1', '-i', '-', '-vf', `scale=216:-1,tile=${col}x${Math.ceil(ts.length / col)}`, '-frames:v', '1', opt[0]]); im.forEach((b) => f.stdin.write(Buffer.from(b, 'base64'))); f.stdin.end(); await attend(f);
-  } else if (sortie === '--image') { // une image en grand : --image sortie.jpg numéroDuPlan
-    const p = await ouvre(), { debuts } = await prepare(p), d0 = Date.now(); for (const n of opt[1].split(',')) { fs.writeFileSync(opt[0].replace('.', `-${n}.`), Buffer.from(await p.evaluate((t) => img(t), debuts[+n] + .5), 'base64')); console.log(n, Date.now() - d0, 'ms'); }
+  } else if (sortie === '--image') { // une image en grand : --image sortie.jpg numéroDuPlan, ou t57.2 pour une seconde précise
+    const p = await ouvre(), { debuts } = await prepare(p), d0 = Date.now(); for (const n of opt[1].split(',')) { fs.writeFileSync(opt[0].replace('.', `-${n}.`), Buffer.from(await p.evaluate((t) => img(t), n[0] === 't' ? +n.slice(1) : debuts[+n] + .5), 'base64')); console.log(n, Date.now() - d0, 'ms'); }
   } else {
     const t0 = Date.now(), pages = await Promise.all(Array.from({ length: N }, ouvre)), { duree } = (await Promise.all(pages.map(prepare)))[0], total = Math.floor(duree * IPS), tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'rendu-'));
     // Le son : voix + bruitages, mixés par le même code que dans le studio
