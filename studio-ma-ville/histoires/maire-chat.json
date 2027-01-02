@@ -252,7 +252,7 @@
   {
    "texte": "Le chat est venu s'installer à côté de lui.",
    "lieu": "parc",
-   "plan": "moyen",
+   "plan": "large",
    "acteurs": [
     {
      "qui": "ancien",
@@ -283,7 +283,7 @@
   {
    "texte": "Et le chat a posé sa patte sur sa main.",
    "lieu": "parc",
-   "plan": "moyen",
+   "plan": "large",
    "acteurs": [
     {
      "qui": "ancien",
